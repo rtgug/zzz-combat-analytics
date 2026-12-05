@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+
+# 只读参考区：2.7 GB，永不入库
+_refs/
+
+# 可由脚本重建的产物
+data/processed/
+outputs/models/
