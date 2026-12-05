@@ -1,13 +1,14 @@
 # data/scenarios · 队伍、基础配装与采样网格
 
-这里的三份 YAML 是**原始场景**（人可读、可 diff），由 `src.etl.scenarios` 读成模型，
+这里的四份 YAML 是**原始场景**（人可读、可 diff），由 `src.etl.scenarios` 读成模型，
 再由 `python -m src.sim` 展开成 `data/processed/samples.csv`。
 
 | 文件 | 内容 | 消费方 |
 | :--- | :--- | :--- |
-| `teams.yaml` | 五支队伍的成员/主 C/排轴 + **队伍增益基线** | `load_teams` / `load_team_recipes` |
-| `loadouts.yaml` | 14 名角色的基础配装（每套 6 件盘） | `load_loadouts` |
-| `environments.yaml` | 敌防 7 档 × 抗性 3 剖面 × 天气 2 × 邦布 2 | `load_environment_grid` |
+| `teams.yaml` | 五支队伍的成员/主 C/排轴 + **队伍增益基线** + **邦布配置档** | `load_teams` / `load_team_configs` / `load_team_recipes` |
+| `loadouts.yaml` | 21 名角色的基础配装（每套 6 件盘） | `load_loadouts` |
+| `environments.yaml` | 敌防 7 档 × 抗性 3 剖面 × 天气 2 = **42 格**（不含邦布） | `load_environment_grid` |
+| `perturbations.yaml` | 三档实战扰动（轴损 + 覆盖率） | `load_perturbations` |
 
 ## 1. 基础配装（loadouts.yaml）
 
@@ -42,28 +43,46 @@
 > 这不是「拟合标签」：增益基线在三种 5 号盘之间保持不变，只影响各括号的稀释程度，
 > 它的敏感性要进 03 §8.1 的 E13（`Δcrossover` 对 `dmg_bonus` 的响应）。
 
-## 3. 采样网格（environments.yaml）
+## 3. 邦布配置档（teams.yaml 的 `bangboo` / `bangboo_alt`）
+
+邦布是**配队的一部分**，不是环境轴（02 §9.1，BACKLOG B4）：
+
+| 队伍 | 专属邦布 | 依据 |
+| :--- | :--- | :--- |
+| `t_miyabi` | `b_butler` | 用户指定（回能 +0.28、失衡 +3%） |
+| `t_yixuan` | `b_belion` | 命破/云岿山专属，唯一提供 `team_sheer` 的邦布 |
+| `t_ye` | `b_snap` | 用户指定（全队 +8.5% 增伤，本表最高） |
+| `t_remielle` | `b_prism` | 达识结社流明共振（+16% 流明积蓄、+30 精通） |
+| `t_wanchang` | `b_sleepwalker` | 用户指定（锋御专配，+4.5% 失衡、590% 连携） |
+| `t_yixuan_fufu` | `b_belion` | 命破/云岿山专属，与 `t_yixuan` 一致 |
+| `t_evelyn` | `b_rocketboo` | 用户指定（火阵容配火邦布） |
+| `t_clara` | `b_rocketboo` | 用户指定；注意克拉蕾是**电**属性，火积蓄捐进无人打的普通条，实际只兑现失衡与连携 |
+
+- 每队两个档：`bangboo`（专属）与 `bangboo_alt`（`none` = 不带，做消融）。两档共用成员/排轴/配装，只差邦布。
+- 配置档标识 `team_config_id = team_id#bangboo_id`（不带写 `none`），进 `sample_id` 与 `base_recipe_id`；`team_id` 仍只有 5 个取值。
+- 数值在 [`data/params/bangboos.yaml`](../params/bangboos.yaml)，五只邦布**覆盖全部八个通道**（这是 E8 消融的前提）。
+- 环境里**没有邦布维度**：`environments.yaml` 只有 敌防 × 抗性 × 天气。
+
+## 4. 采样网格（environments.yaml）
 
 - 敌防 7 档：600 / 952.8 / 1200 / 1588 / 2000 / 2500 / 3000（952.8 是 60 级首领基准，953 是取整）。
 - 抗性 3 剖面：弱点（全 −20%）/ 中立（0）/ 逆抗（+20%）；只列本实验覆盖的 5 种属性。
 - 天气 2 档：无 / 式舆剧变（全伤 +30%、暴伤 +40%、无视 20% 抗性），取自参考仓 `STAGE_BUFFS.shiyu_33_3`。
-- 邦布 2 档：无 / 罗宾（失衡 +3.5%、团队精通 +20），取自参考仓 `DEFAULT_BANGBOOS.b_robin`；
-  sim 只吃 `daze_bonus` / `team_ap` / `team_atk_flat`，邦布的独立伤害与积蓄**尚未建模**（02 §9）。
 
-## 4. 采样规模
+## 5. 采样规模
 
 ```
-5 队 × 7 敌防 × 3 抗性 × 2 天气 × 2 邦布 = 420 个底稿
-每个底稿 × 3 种 5 号盘 = 1260 行（当前）
-再加每底稿 3 个扰动样本 → 3780 行（扰动尚未实现，见 HANDOFF 下一步）
+16 个队伍配置（8 队 × 专属邦布 / 不带）× 7 敌防 × 3 抗性 × 2 天气 = 672 个底稿
+每个底稿 × 3 种 5 号盘 × 3 档扰动 = 6 048 行
 ```
 
-产物：`data/processed/samples.csv`（44 列）+ `run_meta.json`（行数、网格、参数表哈希）。
+产物：`data/processed/samples.csv`（**53 列**）+ `run_meta.json`（行数、网格、队伍配置档、参数表哈希）。
 复算：`python -m src.sim`。
 
-## 5. 已知缺口
+## 6. 已知缺口
 
-1. 扰动（受击/闪避轴损、Buff 覆盖率抖动）未实现，所以只有 1260 行、且同底稿三行只差 5 号盘；
-2. 队友增益用单一定标基线代替，逐角色的增益（千夏 +1050 攻、诺姆 +8% 锐利、卢西娅 +CD 等）尚未建模；
-3. 套装效果、音擎、邦布独立伤害、连携/支援入场时间都还没进 sim；
-4. `data/processed/` 已在 `.gitignore`：数据由脚本重建，不入库。
+1. 队友增益用单一定标基线代替，逐角色增益（千夏 +1050 攻、诺姆 +8% 锐利、卢西娅 +CD 等）尚未建模；
+2. 套装效果、音擎特殊效果、连携/支援入场时间还没进 sim；
+3. 邦布的 `er_flat` 按「能量点」一次性发放，是本国项目对上游「折算等效回能」的解释（`provisional`）；
+4. 邦布的积蓄捐赠只加条、不立即结算，因此单轮定轴内可能只改变触发**时刻**、不改变触发次数（长局里才会转成额外触发）；
+5. `data/processed/` 已在 `.gitignore`：数据由脚本重建，不入库。

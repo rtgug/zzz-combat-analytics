@@ -4,12 +4,22 @@
 #
 # buff 是**队伍增益基线**：队友/套装/音擎里还没有逐角色建模的那部分增益，
 # 用两个括号（增伤、攻击%）表示。数值是校准值（依据写在 source 里），不是实测值。
+#
+# 邦布由用户指定（2026-12-05）：星见雅→巴特勒、叶瞬光→咔嚓仔、挽昼→梦游布；
+# 仪玄→狮耶、蕾米埃尔→棱镜布（用户原本要「艾瑞儿」，3.4 参考数据里查无此邦布，暂保留棱镜布）。
+#
+# bangboo / bangboo_alt 是**队伍配置档**（specs/02 §9.1）：
+#   专属邦布 = bangboo，消融档 = bangboo_alt（none = 不带邦布）。
+#   两档共用成员/排轴/配装，只差邦布，因此数据集里是 5 队 × 2 档 = 10 个队伍配置。
+#   邦布数值在 data/params/bangboos.yaml；环境网格里**没有**邦布维度。
 
 schema_version: 1
 updated_on: 2026-12-05
 
 teams:
   - team_id: t_miyabi
+    bangboo: b_butler
+    bangboo_alt: none
     members: [miyabi, nangong, yuzuha]
     carry_id: miyabi
     rotation_id: r_miyabi
@@ -20,6 +30,8 @@ teams:
       source: "校准值：使属伤/穿透反超点落在 02 §13 的 1000–1300（953 属伤领先、1200 穿透反超）；队友/套装/音擎增益尚未逐角色建模"
 
   - team_id: t_yixuan
+    bangboo: b_belion
+    bangboo_alt: none
     members: [yixuan, dialyn, lucia]
     carry_id: yixuan
     rotation_id: r_yixuan
@@ -30,6 +42,8 @@ teams:
       source: "校准值：使属伤/穿透反超点落在 02 §13 的 1000–1300（953 属伤领先、1200 穿透反超）；队友/套装/音擎增益尚未逐角色建模"
 
   - team_id: t_ye
+    bangboo: b_snap
+    bangboo_alt: none
     members: [ye_shunguang, dialyn, chinatsu]
     carry_id: ye_shunguang
     rotation_id: r_ye
@@ -40,6 +54,8 @@ teams:
       source: "校准值：使属伤/穿透反超点落在 02 §13 的 1000–1300（953 属伤领先、1200 穿透反超）；队友/套装/音擎增益尚未逐角色建模"
 
   - team_id: t_remielle
+    bangboo: b_prism
+    bangboo_alt: none
     members: [remielle, promia, fione]
     carry_id: remielle
     rotation_id: r_remielle
@@ -50,9 +66,46 @@ teams:
       source: "校准值：使属伤/穿透反超点落在 02 §13 的 1000–1300（953 属伤领先、1200 穿透反超）；队友/套装/音擎增益尚未逐角色建模"
 
   - team_id: t_wanchang
+    bangboo: b_sleepwalker
+    bangboo_alt: none
     members: [wanchang, robin, norma]
     carry_id: wanchang
     rotation_id: r_wanchang
+    decibel_sync: aligned
+    buff:
+      dmg_bonus: 0.78
+      atk_pct: 0.44
+      source: "校准值：使属伤/穿透反超点落在 02 §13 的 1000–1300（953 属伤领先、1200 穿透反超）；队友/套装/音擎增益尚未逐角色建模"
+  - team_id: t_yixuan_fufu
+    bangboo: b_belion
+    bangboo_alt: none
+    members: [yixuan, fufu, dapan]
+    carry_id: yixuan
+    rotation_id: r_yixuan_fufu
+    decibel_sync: aligned
+    buff:
+      dmg_bonus: 0.78
+      atk_pct: 0.44
+      source: "校准值：使属伤/穿透反超点落在 02 §13 的 1000–1300（953 属伤领先、1200 穿透反超）；队友/套装/音擎增益尚未逐角色建模"
+
+  - team_id: t_evelyn
+    bangboo: b_rocketboo
+    bangboo_alt: none
+    members: [evelyn, fufu, astra]
+    carry_id: evelyn
+    rotation_id: r_evelyn
+    decibel_sync: aligned
+    buff:
+      dmg_bonus: 0.78
+      atk_pct: 0.44
+      source: "校准值：使属伤/穿透反超点落在 02 §13 的 1000–1300（953 属伤领先、1200 穿透反超）；队友/套装/音擎增益尚未逐角色建模"
+
+  - team_id: t_clara
+    bangboo: b_rocketboo
+    bangboo_alt: none
+    members: [clara, roxy, rina]
+    carry_id: clara
+    rotation_id: r_clara
     decibel_sync: aligned
     buff:
       dmg_bonus: 0.78

@@ -1,4 +1,4 @@
-# data/rotations · 五队循环排轴
+# data/rotations · 八队循环排轴
 
 本目录是**自编排轴**（不是游戏实测、也不是参考仓导出的排轴），一轮 = 一个 `cycle`。
 每个文件对应 `specs/03 §2` 的一支实验队伍，由 `src.etl.rotations.load_rotations()` 读入并 `model_validate()`。
@@ -10,6 +10,13 @@
 | `r_ye.yaml` | `t_ye` | 叶瞬光 | 19.40 s | 4233 / 4200 | 4000 |
 | `r_remielle.yaml` | `t_remielle` | 蕾米埃尔 | 19.50 s | 1601 / 4200 | 3940 |
 | `r_wanchang.yaml` | `t_wanchang` | 挽昼 | 18.80 s | 4290 / 4200 | 4000 |
+| `r_yixuan_fufu.yaml` | `t_yixuan_fufu` | 仪玄 | 19.60 s | 4277 / 4200 | 4000 |
+| `r_evelyn.yaml` | `t_evelyn` | 伊芙琳 | 19.40 s | 4233 / 4200 | 4000 |
+| `r_clara.yaml` | `t_clara` | 克拉蕾 | 18.80 s | 4290 / 4200 | 4000 |
+
+> **2026-12-05 新增的三条排轴是「同职业模板迁移」**：`r_yixuan_fufu` ← `r_yixuan`、`r_evelyn` ← `r_ye`、`r_clara` ← `r_wanchang`。
+> 动作序列、时长、能量/喧响预算逐项沿用模板，只换执行者；`daze` 按「模板角色 impact ÷ 新角色 impact」折算，**保持失衡预算不变**
+> （换算后 4 276 / 4 233 / 4 290，与三份模板一致）。这条迁移口径是自编的，报告第 5 部分要注明。
 
 `t_remielle` 没有击破位，一轮内**故意不触发失衡**——正好覆盖 03 §3.1 里 `first_stun_sec = NaN` 的掩码训练。
 

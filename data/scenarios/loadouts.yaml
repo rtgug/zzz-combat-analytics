@@ -138,3 +138,66 @@ loadouts:
       - {slot: 4, set_id: unmodeled_4pc, main_stat: cr, main_value: 0.24, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
       - {slot: 5, set_id: unmodeled_2pc, main_stat: elem, main_value: 0.30, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
       - {slot: 6, set_id: unmodeled_2pc, main_stat: imp, main_value: 0.18, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+  - agent_id: evelyn   # 强攻：暴伤 + 攻击%
+    engine: null
+    discs:
+      - {slot: 1, set_id: unmodeled_4pc, main_stat: hp_flat, main_value: 2200.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 2, set_id: unmodeled_4pc, main_stat: atk_flat, main_value: 316.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 3, set_id: unmodeled_4pc, main_stat: def_flat, main_value: 184.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 4, set_id: unmodeled_4pc, main_stat: cd, main_value: 0.48, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 5, set_id: unmodeled_2pc, main_stat: elem, main_value: 0.30, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 6, set_id: unmodeled_2pc, main_stat: atk_pct, main_value: 0.3, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+  - agent_id: fufu   # 击破：暴击 + 冲击
+    engine: null
+    discs:
+      - {slot: 1, set_id: unmodeled_4pc, main_stat: hp_flat, main_value: 2200.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 2, set_id: unmodeled_4pc, main_stat: atk_flat, main_value: 316.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 3, set_id: unmodeled_4pc, main_stat: def_flat, main_value: 184.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 4, set_id: unmodeled_4pc, main_stat: cr, main_value: 0.24, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 5, set_id: unmodeled_2pc, main_stat: elem, main_value: 0.30, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 6, set_id: unmodeled_2pc, main_stat: imp, main_value: 0.18, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+  - agent_id: roxy   # 击破：暴击 + 冲击
+    engine: null
+    discs:
+      - {slot: 1, set_id: unmodeled_4pc, main_stat: hp_flat, main_value: 2200.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 2, set_id: unmodeled_4pc, main_stat: atk_flat, main_value: 316.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 3, set_id: unmodeled_4pc, main_stat: def_flat, main_value: 184.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 4, set_id: unmodeled_4pc, main_stat: cr, main_value: 0.24, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 5, set_id: unmodeled_2pc, main_stat: elem, main_value: 0.30, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 6, set_id: unmodeled_2pc, main_stat: imp, main_value: 0.18, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+  - agent_id: rina   # 支援：攻击% + 回能
+    engine: null
+    discs:
+      - {slot: 1, set_id: unmodeled_4pc, main_stat: hp_flat, main_value: 2200.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 2, set_id: unmodeled_4pc, main_stat: atk_flat, main_value: 316.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 3, set_id: unmodeled_4pc, main_stat: def_flat, main_value: 184.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 4, set_id: unmodeled_4pc, main_stat: atk_pct, main_value: 0.3, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 5, set_id: unmodeled_2pc, main_stat: elem, main_value: 0.30, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 6, set_id: unmodeled_2pc, main_stat: er, main_value: 0.6, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+  - agent_id: astra   # 支援：攻击% + 回能
+    engine: null
+    discs:
+      - {slot: 1, set_id: unmodeled_4pc, main_stat: hp_flat, main_value: 2200.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 2, set_id: unmodeled_4pc, main_stat: atk_flat, main_value: 316.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 3, set_id: unmodeled_4pc, main_stat: def_flat, main_value: 184.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 4, set_id: unmodeled_4pc, main_stat: atk_pct, main_value: 0.3, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 5, set_id: unmodeled_2pc, main_stat: elem, main_value: 0.30, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 6, set_id: unmodeled_2pc, main_stat: er, main_value: 0.6, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+  - agent_id: dapan   # 防护：攻击% + 攻击%（HP 转伤未实现）
+    engine: null
+    discs:
+      - {slot: 1, set_id: unmodeled_4pc, main_stat: hp_flat, main_value: 2200.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 2, set_id: unmodeled_4pc, main_stat: atk_flat, main_value: 316.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 3, set_id: unmodeled_4pc, main_stat: def_flat, main_value: 184.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 4, set_id: unmodeled_4pc, main_stat: atk_pct, main_value: 0.3, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 5, set_id: unmodeled_2pc, main_stat: elem, main_value: 0.30, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 6, set_id: unmodeled_2pc, main_stat: atk_pct, main_value: 0.3, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+  - agent_id: clara   # 锋御：暴击 + 防御%
+    engine: null
+    discs:
+      - {slot: 1, set_id: unmodeled_4pc, main_stat: hp_flat, main_value: 2200.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 2, set_id: unmodeled_4pc, main_stat: atk_flat, main_value: 316.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 3, set_id: unmodeled_4pc, main_stat: def_flat, main_value: 184.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 4, set_id: unmodeled_4pc, main_stat: cr, main_value: 0.24, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 5, set_id: unmodeled_2pc, main_stat: elem, main_value: 0.30, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 6, set_id: unmodeled_2pc, main_stat: def_pct, main_value: 0.48, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}

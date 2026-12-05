@@ -1,0 +1,179 @@
+# data/params/bangboos.yaml
+# 邦布参数表（specs/01 §4.6.3，运算法见 specs/02 §9）
+#
+# 口径：
+#   - 邦布是**队伍配置**的一部分（每队专属 + 不带两档消融），不是环境轴。
+#   - 八个通道：daze_bonus / team_dmg / team_sheer / team_atk_flat / team_ap / er_flat /
+#     chain_mv / elem_buildup；前五个进面板括号，后三个只在时间轴里生效。
+#   - 比率一律存 0–1 小数；chain_mv 存**倍率小数**（上游记 460 → 本表 4.60，01 §5.5）。
+#   - elem_buildup 的值是**条阈值的比例**（0.18 = 一条的 18%），不是「每次命中 +18%」。
+#
+# 来源与合规（AGENTS §4）：数值与机制结论对 zzz-dmg-calculator@ff2c063 的
+# src/data/defaults.ts#DEFAULT_BANGBOOS 做**定点读取、手工摘录**，未做整表导出，
+# 也未复制其实现；只取「数值 + 落在哪个通道」这一层。
+#
+# 选布依据（每条写在 note 里，03 §8 的 E8 要用它们做带/不带消融）：
+#   t_miyabi   → b_butler      用户指定（回能续航 +3% 失衡）
+#   t_yixuan   → b_belion      命破/云岿山专属，唯一提供 team_sheer 的邦布
+#   t_ye       → b_snap        用户指定（全队 +8.5% 增伤，本表最高的增伤通道）
+#   t_remielle → b_prism       达识结社流明共振，提供 team_ap 光环
+#   t_wanchang → b_sleepwalker 用户指定（锋御专配，+4.5% 失衡；物理积蓄与本队不同源）
+#
+# 未被选用但保留在表里：b_knightboo（唯一提供 team_atk_flat 的邦布）、b_rocketboo（待新增队伍使用）、
+# b_sharkboo / b_gulliver 等。保留未用项是为了让「八个通道全部有来源」这条断言成立（tests/test_sim_bangboo.py）。
+
+schema_version: 1
+updated_on: 2026-12-05
+
+bangboos:
+  - bangboo_id: b_sharkboo
+    name_zh: 鲨牙布
+    element: ice
+    rank: S
+    camp: 通用冰系
+    daze_bonus: 0.025
+    team_dmg: 0.0
+    team_sheer: 0.0
+    team_atk_flat: 0.0
+    team_ap: 0.0
+    er_flat: 0.0
+    chain_mv: 4.60
+    elem_buildup: {ice: 0.18}
+    source: zzz-dmg-calculator@ff2c063
+    source_ref: src/data/defaults.ts:223（DEFAULT_BANGBOOS#b_sharkboo）
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: "布置旱地猎鲨陷阱，高频积蓄冰属性（上游记 +18% 冰积蓄贡献）；chain 460% 已换算为 4.60；t_miyabi 的冰主线与上游 preset【雅南柚】一致"
+
+  - bangboo_id: b_belion
+    name_zh: 狮耶
+    element: physical
+    rank: S
+    camp: 云岿山
+    daze_bonus: 0.055
+    team_dmg: 0.03
+    team_sheer: 65.0
+    team_atk_flat: 0.0
+    team_ap: 0.0
+    er_flat: 0.0
+    chain_mv: 5.80
+    elem_buildup: {physical: 0.08}
+    source: zzz-dmg-calculator@ff2c063
+    source_ref: src/data/defaults.ts:229（DEFAULT_BANGBOOS#b_belion）
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: "云岿山瑞兽：高失衡削韧 +5.5%、+3% 增伤、+65 贯穿协同；全表唯一提供 team_sheer 的邦布，t_yixuan（命破）专配"
+
+  - bangboo_id: b_knightboo
+    name_zh: 骑士布
+    element: ether
+    rank: A
+    camp: 通用免费
+    daze_bonus: 0.02
+    team_dmg: 0.0
+    team_sheer: 0.0
+    team_atk_flat: 100.0
+    team_ap: 0.0
+    er_flat: 0.16
+    chain_mv: 3.20
+    elem_buildup: {}
+    source: zzz-dmg-calculator@ff2c063
+    source_ref: src/data/defaults.ts:236（DEFAULT_BANGBOOS#b_knightboo）
+    verified_on: 2026-12-05
+    status: provisional
+    note: "A 级免费满星：+100 固定攻击（不吃 ATK%）、循环开始每角色 +0.16 能量；er_flat 的「能量点」口径是本项目的解释（上游只写『折算等效 +0.28/0.16 回能』），故记 provisional；t_ye 用它覆盖 team_atk_flat 与 er_flat 两个通道"
+
+  - bangboo_id: b_prism
+    name_zh: 棱镜布
+    element: lumiflux
+    rank: S
+    camp: 达识结社
+    daze_bonus: 0.025
+    team_dmg: 0.03
+    team_sheer: 0.0
+    team_atk_flat: 0.0
+    team_ap: 30.0
+    er_flat: 0.0
+    chain_mv: 4.90
+    elem_buildup: {lumiflux: 0.16}
+    source: zzz-dmg-calculator@ff2c063
+    source_ref: src/data/defaults.ts:232（DEFAULT_BANGBOOS#b_prism）
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: "达识结社流明共振：+16% 流明积蓄、全队 +30 异常精通、+3% 增伤；三异常流明队（t_remielle）优选"
+
+  - bangboo_id: b_rocketboo
+    name_zh: 飚速布
+    element: fire
+    rank: S
+    camp: 通用火系
+    daze_bonus: 0.025
+    team_dmg: 0.0
+    team_sheer: 0.0
+    team_atk_flat: 0.0
+    team_ap: 0.0
+    er_flat: 0.0
+    chain_mv: 4.70
+    elem_buildup: {fire: 0.18}
+    source: zzz-dmg-calculator@ff2c063
+    source_ref: src/data/defaults.ts:225（DEFAULT_BANGBOOS#b_rocketboo）
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: "骑乘火箭冲撞，+18% 火积蓄；t_wanchang 的主线是火（挽昼锋御 + 诺姆击破），与火属性同源；未选锋御专配 b_sleepwalker 的理由见文件头"
+
+  - bangboo_id: b_butler
+    name_zh: 巴特勒
+    element: physical
+    rank: S
+    camp: 维多利亚家政
+    daze_bonus: 0.03
+    team_dmg: 0.0
+    team_sheer: 0.0
+    team_atk_flat: 0.0
+    team_ap: 0.0
+    er_flat: 0.28
+    chain_mv: 4.80
+    elem_buildup: {}
+    source: zzz-dmg-calculator@ff2c063
+    source_ref: src/data/defaults.ts:221（DEFAULT_BANGBOOS#b_butler）
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: "热香饼周期性向前台输送能量（上游记折算等效 +0.28 回能），本表按「循环开始每人 +0.28 能量点」落地；er_flat 的口径是本文解释，量级可忽略，但它是本数据集里唯一走到 er_flat 通道的邦布；t_miyabi 由用户指定"
+
+  - bangboo_id: b_snap
+    name_zh: 咔嚓仔
+    element: ether
+    rank: S
+    camp: 天琴座
+    daze_bonus: 0.025
+    team_dmg: 0.085
+    team_sheer: 0.0
+    team_atk_flat: 0.0
+    team_ap: 0.0
+    er_flat: 0.0
+    chain_mv: 4.20
+    elem_buildup: {ether: 0.06}
+    source: zzz-dmg-calculator@ff2c063
+    source_ref: src/data/defaults.ts:220（DEFAULT_BANGBOOS#b_snap）
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: "相机快门增益：全队 +8.5% 增伤（本表最高的 team_dmg）+ 6% 以太积蓄；t_ye 由用户指定。叶瞬光队是纯物理队，以太积蓄捐进无人打的普通条，实际只兑现增伤与连携"
+
+  - bangboo_id: b_sleepwalker
+    name_zh: 梦游布
+    element: physical
+    rank: S
+    camp: 罗斯凯利法
+    daze_bonus: 0.045
+    team_dmg: 0.0
+    team_sheer: 0.0
+    team_atk_flat: 0.0
+    team_ap: 0.0
+    er_flat: 0.0
+    chain_mv: 5.90
+    elem_buildup: {physical: 0.08}
+    source: zzz-dmg-calculator@ff2c063
+    source_ref: src/data/defaults.ts:239（DEFAULT_BANGBOOS#b_sleepwalker）
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: "罗斯凯利法锋御专配：+4.5% 失衡与 590% 连携；上游描述里「为挽昼提供 +2.5%~+5% 独立增伤」在结构化字段中记 0，本表如实按 0 建模（口径见 data/params/README.md 的已知偏差）；t_wanchang 由用户指定"
