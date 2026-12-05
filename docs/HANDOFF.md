@@ -34,7 +34,7 @@
 | 扩样 | 场景目录（队伍/配装/网格/扰动）+ 数据集生成 CLI + **53 列**样本表（**6 048 行**，含 `is_outlier`） | `data/scenarios/`、`src/sim/dataset.py` |
 | 建模 | **48 维**设计矩阵、分组划分、M0 Ridge、M1 BPNN、指标、产物与 CLI | `src/models/` |
 | 分析 | E1 画像、E2/E4 对照、E3 多头消融、E5 归因、E6 反超点、E7 选盘决策、E8 环境敏感性、E9 边际收益、E10 词条寻优、E11 蒙特卡洛、E13 敏感性 | `src/analysis/` |
-| 报告 | 五部分（**27 页 / 15 表 / 19 图**，本机、不入库），图号连续；数字从 metrics JSON 读；图文下限已写进 AGENTS §5 | `report/`、`src/analysis/report.py`、`src/analysis/figures_extra.py` |
+| 报告 | 五部分（**25 页 / 15 表 / 19 图**，本机、不入库），图号连续；数字从 metrics JSON 读；图文下限已写进 AGENTS §5 | `report/`、`src/analysis/report.py`、`src/analysis/figures_extra.py` |
 | 测试 | G1–G15 + G12b/G12c + 契约 + 参数 + 异常条 + sim + 排轴 + 场景 + 数据集（含离群检测）+ 划分/建模 + 多头 + 分析 + 邦布 + 选盘 CLI（**219 passed**） | `tests/` |
 
 ## 关键决策（不要重新讨论）
@@ -78,7 +78,7 @@ C 组（队友增益 / 套装 / DoT 逐跳）工作量大且会重算全部数�
 
 > 参数表遗留：千夏核心 `+21%` 攻击未落表、仪玄核心 `+420` 生命已折叠进 `base_hp`、挽昼 CR 与 `L` 未标定；异常侧还差 02 §7.2 涡流表、`abloom.yaml`（§7.4 `mv_per_10_ap`）与异常条 debuff 文案（详见 `data/params/README.md`）。
 
-## 十八个坑
+## 十九个坑
 
 1. `_refs/` 是**双层目录**且 2.7 GB —— 已在 `.gitignore`，永远别 `git add -f`
 2. GPL 仓只提取数学关系与数值，**不许复制源码/结构/命名**
@@ -107,6 +107,8 @@ C 组（队友增益 / 套装 / DoT 逐跳）工作量大且会重算全部数�
     用户 2026-12-05 决定**暂不处理**；要彻底零残留只能删库同名重建或找 GitHub Support，重写历史/强推都不够。
 18. CI（`.github/workflows/tests.yml`）**只跑到测试**：先 `python -m src.sim`、**不训练**，模型类用例按 `skipif` 跳过，
     所以 CI 的 passed 数**少于本机 219**；别把 CI 当图表/报告生产线，也别因为 CI 少几条就以为漏测
+19. 生成报告时如果 **WPS / Word 正开着**同名 docx，`document.save()` 会抛 `PermissionError`（Windows 文件锁）；
+    先关文件再跑 `python -m src.analysis.report`（`run_all` 的第 5 步同理），否则前四步白跑
 
 ## 验收门（任何时候都成立）
 

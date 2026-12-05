@@ -52,7 +52,8 @@ def _style_paragraph(paragraph, *, size: float = 12.0, indent: bool = True) -> N
 def heading(document, text: str, *, level: int = 1) -> None:
     paragraph = document.add_paragraph()
     run = paragraph.add_run(text)
-    _set_run_font(run, 14.0 if level == 1 else 12.0, bold=True)
+    # 模板「课程设计格式要求」第 4 条：标题加粗，每节题目采用四号字（14 pt）
+    _set_run_font(run, 14.0 if level <= 2 else 12.0, bold=True)
     paragraph.paragraph_format.space_before = Pt(6)
     paragraph.paragraph_format.space_after = Pt(6)
     paragraph.paragraph_format.line_spacing = Pt(24)
@@ -88,7 +89,8 @@ def table(document, headers: list[str], rows: list[list[str]]) -> None:
     _style_paragraph(paragraph, size=10.5, indent=False)
 
 
-def figure(document, name: str, cap: str, *, width: float = 6.2) -> None:
+def figure(document, name: str, cap: str, *, width: float = 6.0) -> None:
+    # A4 + 左右各 2.5 cm + 装订线 0.5 cm → 版心宽 15.5 cm；6.0 in = 15.24 cm，留一点边
     path = FIGURES / name
     if not path.exists():
         para(document, f"（图 {name} 未生成）")
@@ -851,10 +853,15 @@ def _appendix(document) -> None:
 
 def _configure(document) -> None:
     section = document.sections[0]
+    # 模板要求 A4 纸（python-docx 默认是 Letter，必须显式改）
+    section.page_width = Cm(21.0)
+    section.page_height = Cm(29.7)
     section.top_margin = Cm(3.3)
     section.bottom_margin = Cm(2.7)
     section.left_margin = Cm(2.5)
     section.right_margin = Cm(2.5)
+    # 模板：左侧装订线 0.5 cm
+    section.gutter = Cm(0.5)
     section.header_distance = Cm(1.5)
     section.footer_distance = Cm(1.75)
     style = document.styles["Normal"]

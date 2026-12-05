@@ -55,7 +55,7 @@ pwsh -NoProfile -File scripts\run_all.ps1
 & "D:\miniconda3\envs\visomaster\python.exe" -m src.models.train      # 划分 + M0/M1 + 产物
 & "D:\miniconda3\envs\visomaster\python.exe" -m pytest tests -q       # 219 passed
 & "D:\miniconda3\envs\visomaster\python.exe" -m src.analysis          # E1–E11、E13 与全部图表
-& "D:\miniconda3\envs\visomaster\python.exe" -m src.analysis.report   # 课程报告 .docx（27 页）
+& "D:\miniconda3\envs\visomaster\python.exe" -m src.analysis.report   # 课程报告 .docx（25 页）
 
 # 选盘工具（C6）：给一支队伍在给定敌防下推荐 5 号盘
 & "D:\miniconda3\envs\visomaster\python.exe" -m src.analysis.recommend --list-teams
