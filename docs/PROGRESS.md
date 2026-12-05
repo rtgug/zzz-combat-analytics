@@ -826,3 +826,46 @@ E8 里「邦布带来 6.7% 增益」只是精通 + 失衡那部分，真实影�
 
 > 另：蕾米埃尔的「艾瑞儿」经用户确认**保持现状**（继续用棱镜布 `b_prism`），
 > 该条从「待补」改为「已决定」，不再列为阻塞项。
+
+## 2026-12-05 · P2 依赖清单 + P3 CI（推送即跑测试）
+
+**P2：`requirements.txt`**
+
+- 只锁 **9 个直接依赖**，不锁传递依赖（`pip freeze` 会把 `nvidia-*` 等平台包一起带进来）：
+  `numpy 2.4.4` / `pandas 3.1.2` / `pydantic 2.14.4` / `PyYAML 6.0.3` / `torch 2.11.0` /
+  `matplotlib 3.11.2` / `python-docx 1.2.0` / `lxml 6.2.1` / `pytest 9.2.0`。
+- torch 两条路径写进注释：本机 CUDA 12.13（`2.11.0+cu130`，`download.pytorch.org/whl/cu130`）与纯 CPU
+  （`2.11.0+cpu`，`/whl/cpu`）。已用 `pip install --dry-run torch==2.11.0` 验证：本机 `2.11.0+cu130`
+  报 `Requirement already satisfied`——PEP 440 里本地版本号不参与 `==` 匹配，锁版本不会把 CUDA 轮子降级。
+- README：快速开始补安装命令与「纯 CPU」两行；顶部加 CI badge；顺手清掉 B5 之后的过期数字
+  （3 780 → 6 048 行、41 → 48 维、五队 → 八队排轴、172 → 219 条测试、F1–F15 → F1–F20），
+  目录表补 `scripts/` 与 `.github/` 两行。
+
+**P3：`.github/workflows/tests.yml`**
+
+- 触发：push main / pull_request / workflow_dispatch；`permissions: contents: read`；30 分钟超时；
+  pip 缓存指向 `requirements.txt`。
+- 步骤：setup-python 3.12 → 装 CPU torch（`torch==2.11.0+cpu`，官方 CPU index）→ `pip install -r requirements.txt`
+  → `pip check` → `python -m src.sim`（14 条用例要读 `samples.csv`）→ `python -m pytest tests -q`。
+- 环境变量 `MPLBACKEND=Agg`、`PYTHONUTF8=1`、`PYTHONIOENCODING=utf-8`；**不跑** `src.analysis` / `src.analysis.report`。
+- 模型类用例未训练时按 `skipif` 跳过，所以 CI 的 passed 数**少于本机 219**（写进 HANDOFF 坑 18）。
+
+**验收**
+
+```powershell
+& "D:\miniconda3\envs\visomaster\python.exe" -m pytest tests -q     # 219 passed in 16.65s
+pwsh -NoProfile -File scripts\run_all.ps1                          # 353 s 全链路
+```
+
+- 从零重建：先删 `data/processed/`、`outputs/metrics/`、`outputs/figures/`，再跑 `run_all`：
+  sim 6 048 行 / 672 组（2.6 s）→ train M1 R²=0.9996 MAE=107.1 top-1=0.890（37.4 s）→
+  pytest **219 passed**（16.8 s）→ E1–E13 与 F1–F20（292.7 s）→ 报告（3.4 s）。
+- 重建后 `outputs/metrics/*.json`、PNG 与 `caption.md` 与提交版**逐字节一致**；只有 20 个 PDF 的
+  `CreationDate` 变了（文件大小不变），已 `git restore` 回提交版，避免无意义 diff。
+- P2 的「干净环境」验收由 CI 承担：ubuntu-latest + Python 3.12 + CPU torch 从零装 `requirements.txt`，
+  比本机 venv 更接近外部复现的条件。
+
+**执行环境备注**：本机 DSH 的 `workspace-write` 沙箱不允许 pytest 的 `tmp_path` 写 / 枚举系统临时目录，
+22 条用例会假报 `PermissionError`（WinError 5），与仓库无关；切 full-access 或普通终端即 219 passed。
+
+**下一步**：等首次推送后的 Actions 结果（见下方补记）。

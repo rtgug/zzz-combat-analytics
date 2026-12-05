@@ -15,12 +15,15 @@
 
 ## A · 交付阻塞（不做会影响提交）
 
-- [ ] **A1　把当前工作提交到 git**
+- [x] **A1　把当前工作提交到 git**（完成于 2026-12-05，见 PROGRESS）
   - 现状：主体已分 9 个提交入库（`56de331`…`996558f`）；**仍有约 25 个路径待提交**（F16–F20 图表、`figures_extra.py`、报告、AGENTS/docs 更新）。
   - 做法：分 5–6 个提交，顺序建议 `specs → data/params+scenarios → src/schema+etl+engine → src/sim+models+analysis → tests → report`；`data/processed/`、`outputs/models/` 已在 `.gitignore`，不要 `git add -f`。
   - 验收：`git status --short` 只剩被忽略项；`git log --oneline` 能看到本次分提交。
+  - **结果**：分四段提交（specs / data / src+tests / outputs+report+docs）已入 origin/main；
+    随后按用户要求**重写历史**抹掉 `report/` 并修正 `996558f` 的错误提交信息，最终树为 `1a7ff94`，`git status` 干净。
+  - **注意**：历史已被改写——其他人必须 **重新 clone**，旧的本地副本不要直接 `git pull`。
 
-- [ ] **A2　报告目录与封面信息**
+- [ ] **A2　报告目录与封面信息（仅本机，不入库）**
   - 现状：报告有正文与附录，但**没有目录**；封面学院/专业/班级/学号/姓名/指导教师为空。
   - 做法：在 `src/analysis/report.py` 里插入 TOC 域（`w:fldSimple`，`instr` 取 `TOC` + 级别 1-2 + 超链接）；封面字段由用户填。
   - **注意（2026-12-05）**：课程报告**不入库**，本项只影响本机那份 docx，不需要提交。
@@ -114,8 +117,7 @@
   - 做法：建 `hf_dataset/`（dataset card + samples.csv + run_meta.json + 字段说明），许可用 **CC-BY-4.0**（不是 MIT），
     命令见 PROGRESS 2026-12-05 的问答记录；**不要**上传 `_refs/` 或解包原始表。
 
-- [ ] **C8　CI（GitHub Actions）**
-  - 做法：`.github/workflows/tests.yml` 跑 `python -m pytest tests -q`；注意数据依赖——先 `python -m src.sim` 再跑测试。
+- [-] **C8　CI（GitHub Actions）**——已并入 **P3**（依赖 P2 的依赖清单）。
 
 
 ## D · 文档与报告打磨
@@ -143,6 +145,25 @@
   - 做法：以现有 E1–E13 / F1–F20 与 `outputs/metrics/*.json` 为唯一数据源重写研究叙事；篇幅、体例、是否补实验见 paper/README.md 的待定项。
   - 验收：中英逐节对齐（同一套图表与实验编号）；每个数字可指回 `outputs/metrics/`；含 GPL/MIT 与商标声明；图表全部来自 `src/analysis/`。
 
+- [x] **P2　依赖清单（给外部复现与 CI 用）**（完成于 2026-12-05，见 PROGRESS）
+  - 现状：依赖只散落在 AGENTS §1、HANDOFF 的散文里（pytest 9.2.0 / pydantic 2.14.4 / pandas 3.1.2 / torch 2.11.0+cu130 / matplotlib / python-docx / lxml / PyYAML），
+    别人 clone 后无法一键装环境；**交给其他 AI 或公开仓库时这是第一道坎**。
+  - 做法：新增 `requirements.txt`（按实际版本锁，别 `pip freeze` 整表），README 快速开始补一行安装命令；torch 的 CUDA 版本要注明（CPU-only 时可换官方 index）。
+  - 验收：干净环境按 README 装完 → `pytest tests -q` 全绿 → `python -m src.analysis.report` 能出 docx。
+  - **结果**：新增 `requirements.txt`，9 个**直接依赖**按本机实际版本锁定，不锁传递依赖：
+    numpy 2.4.4 / pandas 3.1.2 / pydantic 2.14.4 / PyYAML 6.0.3 / torch 2.11.0 / matplotlib 3.11.2 / python-docx 1.2.0 / lxml 6.2.1 / pytest 9.2.0。
+    torch 行注明两条路径：本机 CUDA 12.13（2.11.0+cu130）与纯 CPU（2.11.0+cpu，官方 index）；README 快速开始补安装命令与「纯 CPU」两行。
+  - **验收**：见 PROGRESS「P2 依赖清单 + P3 CI」——直接依赖按实际版本锁定、本机 `pytest tests -q` 219 passed；
+    干净环境的从零安装由 CI（ubuntu-latest + Python 3.12 + CPU torch）承担。
+
+- [x] **P3　CI：推送即跑测试（原 C8）**（完成于 2026-12-05，见 PROGRESS）
+  - 前置：**先做 P2**（没有依赖清单，CI 装不起环境）。
+  - 做法：`.github/workflows/tests.yml`：ubuntu-latest + Python 3.12 + CPU 版 torch；步骤 = 装依赖 → `python -m src.sim`（测试要读 `samples.csv`）→ `pytest tests -q`。
+  - 验收：推送/PR 触发后为绿；README 加 badge（可选）。**不要**在 CI 里跑 `src.analysis`（十几分钟），只跑到测试。
+  - **结果**：`.github/workflows/tests.yml`（push main / pull_request / workflow_dispatch，`contents: read`，30 分钟超时，pip 缓存）。
+    依赖步骤先装 `torch==2.11.0+cpu`（官方 CPU index）再装 `requirements.txt`，`pip check` 兜底；随后 `python -m src.sim` → `python -m pytest tests -q`；README 顶部加 badge。
+  - **验收**：本机按工作流步骤复演（删产物 → `src.sim` → `pytest`）**219 passed**；推送后 Actions 结果见 PROGRESS。
+
 ## 已决事项（不要重新讨论）
 
 - **课程报告不入库**（2026-12-05 用户决定）：`report/` 只在本机留存，`.gitignore` 已排除；对外发布走 `paper/`（中英双语论文，入库）。不要再提交 report/ 下的任何文件。
@@ -155,10 +176,10 @@
 
 ```powershell
 & "D:\miniconda3\envs\visomaster\python.exe" -m pytest tests -q        # 先保绿
-& "D:\miniconda3\envs\visomaster\python.exe" -m src.sim                # 数据（3 780 行）
+& "D:\miniconda3\envs\visomaster\python.exe" -m src.sim                # 数据（6 048 行）
 & "D:\miniconda3\envs\visomaster\python.exe" -m src.models.train       # 划分 + M0/M1 + 产物
 & "D:\miniconda3\envs\visomaster\python.exe" -m src.analysis           # 实验与图表（约 7 分钟）
-& "D:\miniconda3\envs\visomaster\python.exe" -m src.analysis.report    # 报告（20 页）
+& "D:\miniconda3\envs\visomaster\python.exe" -m src.analysis.report    # 报告（27 页）
 ```
 
 > 只改文档/图表的，可跳过前两步；只改报告排版的，只需最后一条。

@@ -1,5 +1,7 @@
 # zzz-combat-analytics
 
+[![tests](https://github.com/rtgug/zzz-combat-analytics/actions/workflows/tests.yml/badge.svg)](https://github.com/rtgug/zzz-combat-analytics/actions/workflows/tests.yml)
+
 基于 PyTorch BPNN 的《绝区零》队伍循环 DPS 预测与驱动盘选择分析（大数据分析课程设计）。
 
 **待解问题**：给定队伍、配装与敌方环境，预测单轮循环 DPS，并判断主 C 的 5 号驱动盘（属性伤害 / 穿透率 / 攻击力）该选哪一个。
@@ -38,11 +40,18 @@
 ## 快速开始
 
 ```powershell
+# 安装依赖（Python 3.12；版本锁定见 requirements.txt）
+& "D:\miniconda3\envs\visomaster\python.exe" -m pip install -r requirements.txt
+
+# 纯 CPU 环境（如 CI / 无显卡机器）：先装 CPU 版 torch，再装余下依赖
+# python -m pip install "torch==2.11.0+cpu" --index-url https://download.pytorch.org/whl/cpu
+# python -m pip install -r requirements.txt
+
 # 一键复现：采样 → 建模 → 测试 → 分析 → 报告（本机 6–16 分钟，视负载）
 pwsh -NoProfile -File scripts\run_all.ps1
 
 # 分步执行（解释器固定为 miniconda visomaster）
-& "D:\miniconda3\envs\visomaster\python.exe" -m src.sim               # 数据集 3 780 行
+& "D:\miniconda3\envs\visomaster\python.exe" -m src.sim               # 数据集 6 048 行
 & "D:\miniconda3\envs\visomaster\python.exe" -m src.models.train      # 划分 + M0/M1 + 产物
 & "D:\miniconda3\envs\visomaster\python.exe" -m pytest tests -q       # 219 passed
 & "D:\miniconda3\envs\visomaster\python.exe" -m src.analysis          # E1–E11、E13 与全部图表
@@ -52,6 +61,9 @@ pwsh -NoProfile -File scripts\run_all.ps1
 & "D:\miniconda3\envs\visomaster\python.exe" -m src.analysis.recommend --list-teams
 & "D:\miniconda3\envs\visomaster\python.exe" -m src.analysis.recommend --team t_evelyn --def 1588 --perturbation p1
 ```
+
+推送 / PR 时由 `.github/workflows/tests.yml` 自动执行「装依赖 → `python -m src.sim` → `pytest tests -q`」；
+CI 不跑分析与报告（那两步要十几分钟，且不影响测试结论），模型类用例在未训练时按 `skipif` 跳过。
 
 ## 实验与图表
 
@@ -80,11 +92,13 @@ pwsh -NoProfile -File scripts\run_all.ps1
 | `src/engine/` | 十组纯函数乘区（防御 / 暴击 / 直伤 / 命破 / 锋御 / 异常 / 紊乱 / 极性紊乱） |
 | `src/etl/` | 参数表、排轴、场景、样本表的读取入口与校验 |
 | `src/sim/` | 面板装配、时间轴状态机、样本生成与数据集 CLI |
-| `src/models/` | 41 维设计矩阵、按底稿分组划分、Ridge / BPNN / 多头 BPNN |
-| `src/analysis/` | E1–E11、E13 实验、F1–F15 图表与报告生成器 |
-| `data/` | `params/`（面板、异常条与邦布）、`rotations/`（五队排轴）、`scenarios/`（队伍配置档、环境网格与扰动） |
+| `src/models/` | 48 维设计矩阵、按底稿分组划分、Ridge / BPNN / 多头 BPNN |
+| `src/analysis/` | E1–E11、E13 实验、F1–F20 图表与报告生成器 |
+| `data/` | `params/`（面板、异常条与邦布）、`rotations/`（八队排轴）、`scenarios/`（队伍配置档、环境网格与扰动） |
 | `outputs/` | 指标 JSON、图表、模型产物（可整目录重建） |
-| `tests/` | 172 条：黄金值、契约、仿真、排轴、划分、建模、分析 |
+| `tests/` | 219 条：黄金值、契约、仿真、排轴、划分、建模、分析 |
+| `scripts/` | `run_all.ps1` 一键复现（采样 → 建模 → 测试 → 分析 → 报告） |
+| `.github/` | CI 工作流 `workflows/tests.yml`：推送 / PR 装依赖 → `src.sim` → `pytest` |
 | `report/` | 课程设计报告成稿（模板 `.doc` 保持原样）——**只在本机留存、不入库** |
 | `paper/` | 对外发布的论文（中英双语）——入库；见 [paper/README.md](paper/README.md) |
 | `docs/` | [交接](docs/HANDOFF.md) · [进度](docs/PROGRESS.md) · [剩余工作](docs/BACKLOG.md) |

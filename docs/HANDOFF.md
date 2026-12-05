@@ -5,7 +5,8 @@
 
 ## 一句话现状
 
-规格已定稿并对齐 `_refs/` 三个参考仓；引擎、契约、参数表、时间轴、排轴、3.78k 行数据集、Ridge/BPNN/M2、**E1–E11、E13 与 F1–F20**、**报告**均已落地；**B1/B2/B4 已完成**。
+代码与数据全部就绪并已推送到 `origin/main`（`1a7ff94`）：引擎、契约、参数表、时间轴、排轴、**6 048 行数据集**、Ridge/BPNN/M2、**E1–E11、E13 与 F1–F20**、选盘 CLI；**B1/B2/B4/B5 已完成**，**A1 已提交**，**P2/P3 已完成**（依赖清单 + CI）。
+**历史已重写**（抹掉 `report/` 并修正一条提交信息）——别人必须**重新 clone**，旧的本地副本不要直接 pull。
 **B4 邦布重构已落地**（2026-12-05）：邦布从环境轴搬到**队伍配置**（5 队 × 专属/不带 = 10 配置），环境 84 → 42 格，八个通道全部补齐；
 反超点 1 156–1 196 仍在验收区间；逐队邦布增益 −0.5% ~ +12.5%。详见 [PROGRESS](PROGRESS.md) 的「B4 邦布重构落地」。
 
@@ -18,6 +19,7 @@
 5. [`docs/PROGRESS.md`](PROGRESS.md) —— 进度与验收记录
 6. [`data/params/README.md`](../data/params/README.md) —— 参数表口径、来源与已知偏差
 7. [`docs/BACKLOG.md`](BACKLOG.md) —— **剩余工作的唯一清单**，接手先照它排优先级
+8. [`paper/README.md`](../paper/README.md) —— 对外论文的定位、硬约束与待定项（报告不入库、论文入库）
 
 ## 已完成
 
@@ -26,14 +28,14 @@
 | 规格 | 01 字段契约 / 02 公式 / 03 实验，已按参考实现校准 | `specs/` |
 | 引擎 | 防御、暴击、直伤、命破、锋御、异常、紊乱、极性紊乱 | `src/engine/` |
 | 契约 | Pydantic v2 模型，`frozen + extra="forbid"` | `src/schema/` |
-| 参数 | `agents.csv` 14 行 Lv.60 面板 + 逐行溯源；`anomaly.yaml` 八条异常条 + 14 条标量参数；读取入口、对齐测试、字段字典 | `data/params/`、`src/etl/` |
+| 参数 | `agents.csv` **21 行** Lv.60 面板 + 逐行溯源；`anomaly.yaml` 八条异常条 + 14 条标量参数；`bangboos.yaml` 8 只邦布 × 八通道；读取入口、对齐测试、字段字典 | `data/params/`、`src/etl/` |
 | sim | 面板装配 / 时间轴状态机（失衡·异常·紊乱·资源/**邦布八通道**）/ 底稿→三行样本 | `src/sim/` |
 | 排轴 | **八队**循环排轴 + 口径说明；端到端跑通 | `data/rotations/`、`src/etl/rotations.py` |
-| 扩样 | 场景目录（队伍/配装/网格/扰动）+ 数据集生成 CLI + **53 列**样本表（3 780 行，含 `is_outlier`） | `data/scenarios/`、`src/sim/dataset.py` |
-| 建模 | 35 维设计矩阵、分组划分、M0 Ridge、M1 BPNN、指标、产物与 CLI | `src/models/` |
+| 扩样 | 场景目录（队伍/配装/网格/扰动）+ 数据集生成 CLI + **53 列**样本表（**6 048 行**，含 `is_outlier`） | `data/scenarios/`、`src/sim/dataset.py` |
+| 建模 | **48 维**设计矩阵、分组划分、M0 Ridge、M1 BPNN、指标、产物与 CLI | `src/models/` |
 | 分析 | E1 画像、E2/E4 对照、E3 多头消融、E5 归因、E6 反超点、E7 选盘决策、E8 环境敏感性、E9 边际收益、E10 词条寻优、E11 蒙特卡洛、E13 敏感性 | `src/analysis/` |
-| 报告 | 五部分（**27 页 / 15 表 / 19 图**），图号连续；数字从 metrics JSON 读；图文下限已写进 AGENTS §5 | `report/`、`src/analysis/report.py`、`src/analysis/figures_extra.py` |
-| 测试 | G1–G15 + G12b/G12c + 契约 + 参数 + 异常条 + sim + 排轴 + 场景 + 数据集（含离群检测）+ 划分/建模 + 多头 + 分析（**172 passed**） | `tests/` |
+| 报告 | 五部分（**27 页 / 15 表 / 19 图**，本机、不入库），图号连续；数字从 metrics JSON 读；图文下限已写进 AGENTS §5 | `report/`、`src/analysis/report.py`、`src/analysis/figures_extra.py` |
+| 测试 | G1–G15 + G12b/G12c + 契约 + 参数 + 异常条 + sim + 排轴 + 场景 + 数据集（含离群检测）+ 划分/建模 + 多头 + 分析 + 邦布 + 选盘 CLI（**219 passed**） | `tests/` |
 
 ## 关键决策（不要重新讨论）
 
@@ -57,24 +59,26 @@
 ```
 
 - 不要用 PATH 上的 `python`（那是 3.14 的全局环境）
-- 已装：pytest 9.2.0、pydantic 2.14.4、pandas 3.1.2、torch 2.11.0+cu130
-- 待装：matplotlib、scikit-learn、shap、pyarrow（到对应步骤再装）
+- 已装：pytest 9.2.0、pydantic 2.14.4、pandas 3.1.2、torch 2.11.0+cu130、matplotlib、python-docx、lxml、PyYAML
+- 依赖清单在 `requirements.txt`（P2，9 个直接依赖锁版本）：换机器 `pip install -r requirements.txt`；
+  纯 CPU 先装 `torch==2.11.0+cpu`（官方 CPU index），见 README「快速开始」
+- CI：`.github/workflows/tests.yml`，推送 / PR 自动「装依赖 → `python -m src.sim` → `pytest tests -q`」
 - pandas 是 3.x 大版本，遇到类型怪异先怀疑它
 
 ## 下一步（按顺序）
 
-**没有「下一步」的脑内清单了——全部在 [`BACKLOG.md`](BACKLOG.md) 里。** 按该文件的顺序推进即可：
+**没有「下一步」的脑内清单了——全部在 [`BACKLOG.md`](BACKLOG.md) 里。** 当前优先级：
 
-1. **A2 报告目录与封面**（本地排版，不再入库）→ **论文（中英双语）** 起步：[paper/README.md](../paper/README.md)
-2. D 组：D1 图表交叉引用、D2 局限按 E13 写细；C6（CLI 选盘工具）性价比最高
-3. A–D 之外：C5 数据扩容、C7 HuggingFace、C8 CI 均未排期
-4. B 组已全部完成（B1 `is_outlier`、B2 F7 分组置换、B3 E12 已决不做、**B4 邦布重构**）
+1. **P1 论文（中英双语，入库）**——最大一块，见 [`paper/README.md`](../paper/README.md)；数据源只认 `outputs/metrics/*.json` 与 `outputs/figures/`。
+2. **A2 报告目录与封面**（只改本机 docx，不入库）。
+3. C 组可选：C1 队友增益（会重算全部数字）、C2 套装/音擎、C3 DoT 逐跳、C5 扩容、C7 HuggingFace。
+4. 已完成：A1 提交、A3 脚本、B1–B5、C6 CLI、D2/D3、**P2 依赖清单、P3 CI**；已决不做：B3 E12、C4 扩样、C8（并入 P3）。
 
 C 组（队友增益 / 套装 / DoT 逐跳）工作量大且会重算全部数字，除非明确要求，默认不动；E12 已决选做。
 
 > 参数表遗留：千夏核心 `+21%` 攻击未落表、仪玄核心 `+420` 生命已折叠进 `base_hp`、挽昼 CR 与 `L` 未标定；异常侧还差 02 §7.2 涡流表、`abloom.yaml`（§7.4 `mv_per_10_ap`）与异常条 debuff 文案（详见 `data/params/README.md`）。
 
-## 十六个坑
+## 十八个坑
 
 1. `_refs/` 是**双层目录**且 2.7 GB —— 已在 `.gitignore`，永远别 `git add -f`
 2. GPL 仓只提取数学关系与数值，**不许复制源码/结构/命名**
@@ -98,6 +102,8 @@ C 组（队友增益 / 套装 / DoT 逐跳）工作量大且会重算全部数�
     所以别奇怪为什么 top-1 从 0.947 掉到 0.872
 17. `report/` 是**本地目录**：`git add report` 会被 `.gitignore` 挡掉，也不要 `git add -f`；
     历史上的提交（`8856b2e` 及更早）里仍然存着旧的 docx，要彻底从 GitHub 抹掉必须改写历史，一般不必
+18. CI（`.github/workflows/tests.yml`）**只跑到测试**：先 `python -m src.sim`、**不训练**，模型类用例按 `skipif` 跳过，
+    所以 CI 的 passed 数**少于本机 219**；别把 CI 当图表/报告生产线，也别因为 CI 少几条就以为漏测
 
 ## 验收门（任何时候都成立）
 
