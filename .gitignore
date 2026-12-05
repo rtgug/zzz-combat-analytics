@@ -11,6 +11,13 @@ _refs/
 # 可由脚本重建的产物
 data/processed/
 outputs/models/
-# 课程报告只在本机留存，不入库（2026-12-05 决定）。
+
+# 课程报告（模板与成稿）只在本机留存，**任何情况下都不入库**（2026-12-05 用户决定）。
+# 成稿与模板副本在 report/；docs/ 下另有一份模板副本，一并忽略，防止误提交。
 # 对外发布走 paper/（中英双语论文，入库）；报告由 src/analysis/report.py 重建。
 report/
+docs/*.doc
+docs/*.docx
+
+# DSH 本地运行时（docx / pdf 技能与 node_modules），不属于本项目
+.dsh/
