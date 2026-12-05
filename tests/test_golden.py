@@ -100,6 +100,17 @@ def test_g12_armorer_at_100pct() -> None:
     assert armorer_mult(1.00, 1.5) == pytest.approx(2.5, abs=1e-12)
 
 
+def test_g12b_armorer_below_one_hundred_cr() -> None:
+    """G12b：CR<100% 时 cs2 必须截断为 0，RendMult = (1−CR) + CR×(1+L)。"""
+    assert armorer_mult(0.50, 1.5) == pytest.approx(0.5 + 0.5 * 2.5, abs=1e-12)
+    assert armorer_mult(0.818, 1.5) == pytest.approx(0.182 + 0.818 * 2.5, abs=1e-12)
+
+
+def test_g12c_armorer_zero_cr() -> None:
+    """G12c：CR=0 → RendMult 必须恰好为 1（不加成）。"""
+    assert armorer_mult(0.0, 1.5) == pytest.approx(1.0, abs=1e-12)
+
+
 def test_g13_armorer_midpoint() -> None:
     """G13：锋御 CR=150% → 0 + 0.5×2.5 + 0.5×6.25。"""
     assert armorer_mult(1.50, 1.5) == pytest.approx(4.375, abs=1e-12)
