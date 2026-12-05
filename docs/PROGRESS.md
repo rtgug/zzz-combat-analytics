@@ -15,8 +15,14 @@
 **验收**
 
 ```
-python -m pytest tests -q   →  23 passed
+& "D:\miniconda3\envs\visomaster\python.exe" -m pytest tests -q   →  23 passed
 ```
+
+**执行环境**
+
+- 解释器：`D:\miniconda3\envs\visomaster\python.exe`（Python 3.12.16，torch 2.11.0+cu130）
+- 本轮补装：`pytest 9.2.0`、`pydantic 2.14.4`、`pandas 3.1.2`（原环境只有 numpy 2.4.4 + torch）
+- 待装（到对应步骤再装）：`matplotlib`、`scikit-learn`、`shap`、`pyarrow`
 
 **关键口径（已与 `_refs` 核对）**
 

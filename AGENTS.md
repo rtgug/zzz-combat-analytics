@@ -10,7 +10,7 @@
 
 | 层 | 选型 | 约束 |
 | :--- | :--- | :--- |
-| 运行时 | Python 3.10+ | 数据处理、仿真、建模全部用 Python |
+| 运行时 | Python 3.12 · miniconda `visomaster`（`D:\miniconda3\envs\visomaster\python.exe`） | 数据处理、仿真、建模全部用 Python；torch 2.11 CUDA 已就位 |
 | 数据处理 | pandas / numpy，Parquet 或 CSV 落盘 | 每个产物必须有可复算脚本 |
 | 仿真采样 | Python 复算乘区公式；必要时 Node 24 调用 `_refs` 模拟器取标签 | 见 §4 合规约束 |
 | 建模 | PyTorch BPNN（2 隐层 64→32，ReLU，Adam，MSE）+ 线性回归基线 | 随机种子固定并记录 |
