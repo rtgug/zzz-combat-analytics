@@ -2,10 +2,10 @@
   "t_miyabi": {
     "summary": {
       "best_true": "CR0/CD0/ATK24",
-      "best_true_dps": 29647.63774605067,
+      "best_true_dps": 30262.84656870343,
       "best_model": "CR0/CD24/ATK0",
-      "best_model_dps": 24107.630960562743,
-      "regret_vs_best": 0.18686165936528637,
+      "best_model_dps": 24565.71453731386,
+      "regret_vs_best": 0.1882549950631976,
       "top10pct_hit": false
     },
     "results": [
@@ -13,2286 +13,2286 @@
         "cr": 0,
         "cd": 0,
         "atk_pct": 24,
-        "true_dps": 29647.63774605067,
-        "predicted_dps": 24027.94094475799
+        "true_dps": 30262.84656870343,
+        "predicted_dps": 25499.40360444106
       },
       {
         "cr": 0,
         "cd": 1,
         "atk_pct": 23,
-        "true_dps": 29419.06355829031,
-        "predicted_dps": 24462.952837768644
+        "true_dps": 30027.725495697166,
+        "predicted_dps": 25972.03836680841
       },
       {
         "cr": 0,
         "cd": 2,
         "atk_pct": 22,
-        "true_dps": 29190.29289850373,
-        "predicted_dps": 24920.274214524215
+        "true_dps": 29792.40795066468,
+        "predicted_dps": 26467.399908795247
       },
       {
         "cr": 0,
         "cd": 3,
         "atk_pct": 21,
-        "true_dps": 28961.32576669091,
-        "predicted_dps": 25363.20182013269
+        "true_dps": 29556.893933605963,
+        "predicted_dps": 26962.354910571958
       },
       {
         "cr": 0,
         "cd": 4,
         "atk_pct": 20,
-        "true_dps": 28732.162162851862,
-        "predicted_dps": 25803.73008019659
+        "true_dps": 29321.183444521015,
+        "predicted_dps": 27456.894388305307
       },
       {
         "cr": 0,
         "cd": 5,
         "atk_pct": 19,
-        "true_dps": 28502.80208698658,
-        "predicted_dps": 26243.511557537568
+        "true_dps": 29085.27648340983,
+        "predicted_dps": 27951.00905704117
       },
       {
         "cr": 0,
         "cd": 6,
         "atk_pct": 18,
-        "true_dps": 28273.24553909508,
-        "predicted_dps": 26682.52937662186
+        "true_dps": 28849.173050272435,
+        "predicted_dps": 28444.689317094984
       },
       {
         "cr": 0,
         "cd": 7,
         "atk_pct": 17,
-        "true_dps": 28043.492519177347,
-        "predicted_dps": 27120.766083351256
+        "true_dps": 28612.873145108795,
+        "predicted_dps": 28937.92523966451
       },
       {
         "cr": 0,
         "cd": 8,
         "atk_pct": 16,
-        "true_dps": 27813.543027233376,
-        "predicted_dps": 27558.203618309668
+        "true_dps": 28376.37676791892,
+        "predicted_dps": 29430.70655161111
       },
       {
         "cr": 0,
         "cd": 9,
         "atk_pct": 15,
-        "true_dps": 27583.397063263186,
-        "predicted_dps": 28031.743486680025
+        "true_dps": 28139.68391870283,
+        "predicted_dps": 29923.022619350915
       },
       {
         "cr": 0,
         "cd": 10,
         "atk_pct": 14,
-        "true_dps": 27353.054627266763,
-        "predicted_dps": 28520.71024571979
+        "true_dps": 27902.794597460503,
+        "predicted_dps": 30403.771782319287
       },
       {
         "cr": 0,
         "cd": 11,
         "atk_pct": 13,
-        "true_dps": 27122.515719244107,
-        "predicted_dps": 29009.29538034554
+        "true_dps": 27665.708804191945,
+        "predicted_dps": 30923.155958421412
       },
       {
         "cr": 0,
         "cd": 12,
         "atk_pct": 12,
-        "true_dps": 26891.780339195233,
-        "predicted_dps": 29518.187712283718
+        "true_dps": 27428.42653889717,
+        "predicted_dps": 31440.325662131403
       },
       {
         "cr": 0,
         "cd": 13,
         "atk_pct": 11,
-        "true_dps": 26660.848487120114,
-        "predicted_dps": 30018.92982654304
+        "true_dps": 27190.947801576152,
+        "predicted_dps": 31951.061979726976
       },
       {
         "cr": 0,
         "cd": 14,
         "atk_pct": 10,
-        "true_dps": 26429.720163018774,
-        "predicted_dps": 30516.535560697936
+        "true_dps": 26953.27259222891,
+        "predicted_dps": 32461.23405215471
       },
       {
         "cr": 0,
         "cd": 15,
         "atk_pct": 9,
-        "true_dps": 26198.395366891204,
-        "predicted_dps": 31016.66076838515
+        "true_dps": 26715.40091085544,
+        "predicted_dps": 32970.8276853657
       },
       {
         "cr": 0,
         "cd": 16,
         "atk_pct": 8,
-        "true_dps": 25966.874098737404,
-        "predicted_dps": 31517.372155715202
+        "true_dps": 26477.332757455733,
+        "predicted_dps": 33479.82814288691
       },
       {
         "cr": 0,
         "cd": 17,
         "atk_pct": 7,
-        "true_dps": 25735.156358557375,
-        "predicted_dps": 32017.0305665106
+        "true_dps": 26239.068132029806,
+        "predicted_dps": 33988.220117825855
       },
       {
         "cr": 0,
         "cd": 18,
         "atk_pct": 6,
-        "true_dps": 25503.242146351116,
-        "predicted_dps": 32515.60847353829
+        "true_dps": 26000.607034577646,
+        "predicted_dps": 34473.575470415584
       },
       {
         "cr": 0,
         "cd": 19,
         "atk_pct": 5,
-        "true_dps": 25271.131462118625,
-        "predicted_dps": 33050.26991255955
+        "true_dps": 25761.949465099253,
+        "predicted_dps": 34962.06065977702
       },
       {
         "cr": 0,
         "cd": 20,
         "atk_pct": 4,
-        "true_dps": 25038.824305859907,
-        "predicted_dps": 33583.040811494626
+        "true_dps": 25523.095423594634,
+        "predicted_dps": 35482.751798287056
       },
       {
         "cr": 0,
         "cd": 21,
         "atk_pct": 3,
-        "true_dps": 24806.32067757496,
-        "predicted_dps": 34109.598736814274
+        "true_dps": 25284.044910063785,
+        "predicted_dps": 36072.24941031088
       },
       {
         "cr": 0,
         "cd": 22,
         "atk_pct": 2,
-        "true_dps": 24573.620577263784,
-        "predicted_dps": 34632.314827432696
+        "true_dps": 25044.797924506707,
+        "predicted_dps": 36703.76745133661
       },
       {
         "cr": 0,
         "cd": 23,
         "atk_pct": 1,
-        "true_dps": 24340.724004926382,
-        "predicted_dps": 35179.046058171756
+        "true_dps": 24805.3544669234,
+        "predicted_dps": 37325.176942868
       },
       {
         "cr": 0,
         "cd": 24,
         "atk_pct": 0,
-        "true_dps": 24107.630960562743,
-        "predicted_dps": 35789.203620611006
+        "true_dps": 24565.71453731386,
+        "predicted_dps": 37942.70696688068
       },
       {
         "cr": 1,
         "cd": 0,
         "atk_pct": 23,
-        "true_dps": 29499.43371515326,
-        "predicted_dps": 23787.719256364187
+        "true_dps": 30108.09565256011,
+        "predicted_dps": 25101.752758769908
       },
       {
         "cr": 1,
         "cd": 1,
         "atk_pct": 22,
-        "true_dps": 29274.135251902953,
-        "predicted_dps": 24219.04646742902
+        "true_dps": 29876.250304063906,
+        "predicted_dps": 25548.700668898084
       },
       {
         "cr": 1,
         "cd": 2,
         "atk_pct": 21,
-        "true_dps": 29048.546010053815,
-        "predicted_dps": 24673.467284797647
+        "true_dps": 29644.11417696887,
+        "predicted_dps": 26024.706511150784
       },
       {
         "cr": 1,
         "cd": 3,
         "atk_pct": 20,
-        "true_dps": 28822.665989605863,
-        "predicted_dps": 25113.99554486155
+        "true_dps": 29411.687271275016,
+        "predicted_dps": 26519.245988884133
       },
       {
         "cr": 1,
         "cd": 4,
         "atk_pct": 19,
-        "true_dps": 28596.49519055909,
-        "predicted_dps": 25553.77702220252
+        "true_dps": 29178.96958698234,
+        "predicted_dps": 27013.360657619996
       },
       {
         "cr": 1,
         "cd": 5,
         "atk_pct": 18,
-        "true_dps": 28370.033612913503,
-        "predicted_dps": 25992.794841286814
+        "true_dps": 28945.961124090856,
+        "predicted_dps": 27507.04091767381
       },
       {
         "cr": 1,
         "cd": 6,
         "atk_pct": 17,
-        "true_dps": 28143.28125666909,
-        "predicted_dps": 26431.031548016213
+        "true_dps": 28712.66188260054,
+        "predicted_dps": 28000.276840243336
       },
       {
         "cr": 1,
         "cd": 7,
         "atk_pct": 16,
-        "true_dps": 27916.238121825852,
-        "predicted_dps": 26868.469082974625
+        "true_dps": 28479.071862511395,
+        "predicted_dps": 28493.05815218994
       },
       {
         "cr": 1,
         "cd": 8,
         "atk_pct": 15,
-        "true_dps": 27688.90420838381,
-        "predicted_dps": 27305.088753109936
+        "true_dps": 28245.19106382345,
+        "predicted_dps": 28985.37421992974
       },
       {
         "cr": 1,
         "cd": 9,
         "atk_pct": 14,
-        "true_dps": 27461.279516342936,
-        "predicted_dps": 27771.70895006784
+        "true_dps": 28011.01948653668,
+        "predicted_dps": 29477.214032371707
       },
       {
         "cr": 1,
         "cd": 10,
         "atk_pct": 13,
-        "true_dps": 27233.36404570324,
-        "predicted_dps": 28259.770972466948
+        "true_dps": 27776.55713065108,
+        "predicted_dps": 29975.280779830166
       },
       {
         "cr": 1,
         "cd": 11,
         "atk_pct": 12,
-        "true_dps": 27005.157796464737,
-        "predicted_dps": 28746.906326433946
+        "true_dps": 27541.803996166676,
+        "predicted_dps": 30494.138239950746
       },
       {
         "cr": 1,
         "cd": 12,
         "atk_pct": 11,
-        "true_dps": 26776.660768627407,
-        "predicted_dps": 29233.092272907423
+        "true_dps": 27306.76008308344,
+        "predicted_dps": 31007.315072656977
       },
       {
         "cr": 1,
         "cd": 13,
         "atk_pct": 10,
-        "true_dps": 26547.872962191257,
-        "predicted_dps": 29717.964795731714
+        "true_dps": 27071.42539140139,
+        "predicted_dps": 31517.48714508471
       },
       {
         "cr": 1,
         "cd": 14,
         "atk_pct": 9,
-        "true_dps": 26318.79437715629,
-        "predicted_dps": 30214.578835962537
+        "true_dps": 26835.79992112052,
+        "predicted_dps": 32027.0807782957
       },
       {
         "cr": 1,
         "cd": 15,
         "atk_pct": 8,
-        "true_dps": 26089.4250135225,
-        "predicted_dps": 30710.17591760816
+        "true_dps": 26599.88367224083,
+        "predicted_dps": 32536.08123581691
       },
       {
         "cr": 1,
         "cd": 16,
         "atk_pct": 7,
-        "true_dps": 25859.76487128989,
-        "predicted_dps": 31207.40182974341
+        "true_dps": 26363.67664476232,
+        "predicted_dps": 33043.38145148918
       },
       {
         "cr": 1,
         "cd": 17,
         "atk_pct": 6,
-        "true_dps": 25629.81395045847,
-        "predicted_dps": 31705.979736771096
+        "true_dps": 26127.178838684995,
+        "predicted_dps": 33549.60992987041
       },
       {
         "cr": 1,
         "cd": 18,
         "atk_pct": 5,
-        "true_dps": 25399.572251028218,
-        "predicted_dps": 32203.448519047728
+        "true_dps": 25890.390254008846,
+        "predicted_dps": 34030.2291091167
       },
       {
         "cr": 1,
         "cd": 19,
         "atk_pct": 4,
-        "true_dps": 25169.03977299915,
-        "predicted_dps": 32732.93382291757
+        "true_dps": 25653.310890733876,
+        "predicted_dps": 34512.997275481954
       },
       {
         "cr": 1,
         "cd": 20,
         "atk_pct": 3,
-        "true_dps": 24938.216516371263,
-        "predicted_dps": 33261.95965799782
+        "true_dps": 25415.94074886009,
+        "predicted_dps": 35003.21537220852
       },
       {
         "cr": 1,
         "cd": 21,
         "atk_pct": 2,
-        "true_dps": 24707.10248114456,
-        "predicted_dps": 33785.04765323111
+        "true_dps": 25178.27982838748,
+        "predicted_dps": 35550.4085448976
       },
       {
         "cr": 1,
         "cd": 22,
         "atk_pct": 1,
-        "true_dps": 24475.697667319037,
-        "predicted_dps": 34306.42566928286
+        "true_dps": 24940.328129316058,
+        "predicted_dps": 36180.727255990365
       },
       {
         "cr": 1,
         "cd": 23,
         "atk_pct": 0,
-        "true_dps": 24244.002074894688,
-        "predicted_dps": 34856.516082922004
+        "true_dps": 24702.085651645808,
+        "predicted_dps": 36806.06463860735
       },
       {
         "cr": 2,
         "cd": 0,
         "atk_pct": 22,
-        "true_dps": 29349.30425839881,
-        "predicted_dps": 23530.947852110083
+        "true_dps": 29951.419310559762,
+        "predicted_dps": 24746.979267756135
       },
       {
         "cr": 2,
         "cd": 1,
         "atk_pct": 21,
-        "true_dps": 29127.187213085952,
-        "predicted_dps": 23978.194354044503
+        "true_dps": 29722.755380001,
+        "predicted_dps": 25171.013968274623
       },
       {
         "cr": 2,
         "cd": 2,
         "atk_pct": 20,
-        "true_dps": 28904.68508260168,
-        "predicted_dps": 24424.2610095265
+        "true_dps": 29493.706364270834,
+        "predicted_dps": 25596.56068090603
       },
       {
         "cr": 2,
         "cd": 3,
         "atk_pct": 19,
-        "true_dps": 28681.797866946,
-        "predicted_dps": 24864.042486867478
+        "true_dps": 29264.272263369247,
+        "predicted_dps": 26075.71225819883
       },
       {
         "cr": 2,
         "cd": 4,
         "atk_pct": 18,
-        "true_dps": 28458.52556611892,
-        "predicted_dps": 25303.060305951767
+        "true_dps": 29034.453077296268,
+        "predicted_dps": 26569.39251825263
       },
       {
         "cr": 2,
         "cd": 5,
         "atk_pct": 17,
-        "true_dps": 28234.86818012042,
-        "predicted_dps": 25741.29701268117
+        "true_dps": 28804.248806051863,
+        "predicted_dps": 27062.628440822155
       },
       {
         "cr": 2,
         "cd": 6,
         "atk_pct": 16,
-        "true_dps": 28010.825708950502,
-        "predicted_dps": 26178.73454763958
+        "true_dps": 28573.659449636045,
+        "predicted_dps": 27555.409752768766
       },
       {
         "cr": 2,
         "cd": 7,
         "atk_pct": 15,
-        "true_dps": 27786.398152609192,
-        "predicted_dps": 26615.354217774893
+        "true_dps": 28342.685008048833,
+        "predicted_dps": 28047.725820508567
       },
       {
         "cr": 2,
         "cd": 8,
         "atk_pct": 14,
-        "true_dps": 27561.585511096462,
-        "predicted_dps": 27051.136666405422
+        "true_dps": 28111.3254812902,
+        "predicted_dps": 28539.56563295053
       },
       {
         "cr": 2,
         "cd": 9,
         "atk_pct": 13,
-        "true_dps": 27336.38778441232,
-        "predicted_dps": 27510.769676815
+        "true_dps": 27879.58086936016,
+        "predicted_dps": 29030.157308657297
       },
       {
         "cr": 2,
         "cd": 10,
         "atk_pct": 12,
-        "true_dps": 27110.804972556783,
-        "predicted_dps": 27997.905030782
+        "true_dps": 27647.45117225872,
+        "predicted_dps": 29523.44172734188
       },
       {
         "cr": 2,
         "cd": 11,
         "atk_pct": 11,
-        "true_dps": 26884.83707552982,
-        "predicted_dps": 28484.090977255473
+        "true_dps": 27414.936389985858,
+        "predicted_dps": 30060.282923861407
       },
       {
         "cr": 2,
         "cd": 12,
         "atk_pct": 10,
-        "true_dps": 26658.48409333145,
-        "predicted_dps": 28969.30392979252
+        "true_dps": 27182.03652254159,
+        "predicted_dps": 30569.12099872381
       },
       {
         "cr": 2,
         "cd": 13,
         "atk_pct": 9,
-        "true_dps": 26431.74602596168,
-        "predicted_dps": 29445.170065263505
+        "true_dps": 26948.751569925913,
+        "predicted_dps": 31077.331291937142
       },
       {
         "cr": 2,
         "cd": 14,
         "atk_pct": 8,
-        "true_dps": 26204.622873420496,
-        "predicted_dps": 29919.234472501637
+        "true_dps": 26715.08153213882,
+        "predicted_dps": 31584.89780996728
       },
       {
         "cr": 2,
         "cd": 15,
         "atk_pct": 7,
-        "true_dps": 25977.114635707898,
-        "predicted_dps": 30406.15903309671
+        "true_dps": 26481.026409180326,
+        "predicted_dps": 32091.803940202313
       },
       {
         "cr": 2,
         "cd": 16,
         "atk_pct": 6,
-        "true_dps": 25749.22131282389,
-        "predicted_dps": 30899.64244067757
+        "true_dps": 26246.58620105042,
+        "predicted_dps": 32598.032418583538
       },
       {
         "cr": 2,
         "cd": 17,
         "atk_pct": 5,
-        "true_dps": 25520.94290476847,
-        "predicted_dps": 31393.819782280538
+        "true_dps": 26011.7609077491,
+        "predicted_dps": 33103.56529509262
       },
       {
         "cr": 2,
         "cd": 18,
         "atk_pct": 4,
-        "true_dps": 25292.279411541647,
-        "predicted_dps": 31886.34132973534
+        "true_dps": 25776.55052927637,
+        "predicted_dps": 33580.94803375114
       },
       {
         "cr": 2,
         "cd": 19,
         "atk_pct": 3,
-        "true_dps": 25063.230833143414,
-        "predicted_dps": 32412.494292505544
+        "true_dps": 25540.95506563224,
+        "predicted_dps": 34050.67227600628
       },
       {
         "cr": 2,
         "cd": 20,
         "atk_pct": 2,
-        "true_dps": 24833.797169573772,
-        "predicted_dps": 32937.56719723047
+        "true_dps": 25304.974516816696,
+        "predicted_dps": 34535.48586932426
       },
       {
         "cr": 2,
         "cd": 21,
         "atk_pct": 1,
-        "true_dps": 24603.97842083272,
-        "predicted_dps": 33459.15849508127
+        "true_dps": 25068.60888282974,
+        "predicted_dps": 35027.368349551354
       },
       {
         "cr": 2,
         "cd": 22,
         "atk_pct": 0,
-        "true_dps": 24373.77458692025,
-        "predicted_dps": 33977.807763653684
+        "true_dps": 24831.858163671368,
+        "predicted_dps": 35656.73167634204
       },
       {
         "cr": 3,
         "cd": 0,
         "atk_pct": 21,
-        "true_dps": 29197.249375787305,
-        "predicted_dps": 23273.306852452442
+        "true_dps": 29792.81754270236,
+        "predicted_dps": 24398.12164803558
       },
       {
         "cr": 3,
         "cd": 1,
         "atk_pct": 20,
-        "true_dps": 28978.21944183931,
-        "predicted_dps": 23718.10108907288
+        "true_dps": 29567.24072350846,
+        "predicted_dps": 24821.00952588562
       },
       {
         "cr": 3,
         "cd": 2,
         "atk_pct": 19,
-        "true_dps": 28758.710116147315,
-        "predicted_dps": 24167.410173635246
+        "true_dps": 29341.184512570562,
+        "predicted_dps": 25243.531745835593
       },
       {
         "cr": 3,
         "cd": 3,
         "atk_pct": 18,
-        "true_dps": 28538.72139871132,
-        "predicted_dps": 24613.325770616728
+        "true_dps": 29114.648909888674,
+        "predicted_dps": 25665.68004487665
       },
       {
         "cr": 3,
         "cd": 4,
         "atk_pct": 17,
-        "true_dps": 28318.253289531327,
-        "predicted_dps": 25051.56247734612
+        "true_dps": 28887.63391546278,
+        "predicted_dps": 26124.602141042622
       },
       {
         "cr": 3,
         "cd": 5,
         "atk_pct": 16,
-        "true_dps": 28097.305788607326,
-        "predicted_dps": 25489.000012304532
+        "true_dps": 28660.139529292872,
+        "predicted_dps": 26612.616238908086
       },
       {
         "cr": 3,
         "cd": 6,
         "atk_pct": 15,
-        "true_dps": 27875.878895939335,
-        "predicted_dps": 25925.619682439847
+        "true_dps": 28432.165751378976,
+        "predicted_dps": 27103.827709024932
       },
       {
         "cr": 3,
         "cd": 7,
         "atk_pct": 14,
-        "true_dps": 27653.972611527344,
-        "predicted_dps": 26361.402131070383
+        "true_dps": 28203.712581721084,
+        "predicted_dps": 27594.519215571534
       },
       {
         "cr": 3,
         "cd": 8,
         "atk_pct": 13,
-        "true_dps": 27431.586935371342,
-        "predicted_dps": 26796.327306095205
+        "true_dps": 27974.780020319184,
+        "predicted_dps": 28084.67830501926
       },
       {
         "cr": 3,
         "cd": 9,
         "atk_pct": 12,
-        "true_dps": 27208.721867471355,
-        "predicted_dps": 27248.903735130058
+        "true_dps": 27745.368067173295,
+        "predicted_dps": 28574.292071003696
       },
       {
         "cr": 3,
         "cd": 10,
         "atk_pct": 11,
-        "true_dps": 26985.377407827364,
-        "predicted_dps": 27735.08968160353
+        "true_dps": 27515.476722283394,
+        "predicted_dps": 29063.34713210028
       },
       {
         "cr": 3,
         "cd": 11,
         "atk_pct": 10,
-        "true_dps": 26761.55355643937,
-        "predicted_dps": 28220.302634140575
+        "true_dps": 27285.1059856495,
+        "predicted_dps": 29605.086198129196
       },
       {
         "cr": 3,
         "cd": 12,
         "atk_pct": 9,
-        "true_dps": 26537.25031330737,
-        "predicted_dps": 28704.518116282576
+        "true_dps": 27054.255857271604,
+        "predicted_dps": 30125.75378065028
       },
       {
         "cr": 3,
         "cd": 13,
         "atk_pct": 8,
-        "true_dps": 26312.467678431378,
-        "predicted_dps": 29178.855472155665
+        "true_dps": 26822.926337149707,
+        "predicted_dps": 30633.320298680414
       },
       {
         "cr": 3,
         "cd": 14,
         "atk_pct": 7,
-        "true_dps": 26087.205651811382,
-        "predicted_dps": 29651.93637168652
+        "true_dps": 26591.117425283814,
+        "predicted_dps": 31140.226428915455
       },
       {
         "cr": 3,
         "cd": 15,
         "atk_pct": 6,
-        "true_dps": 25861.46423344739,
-        "predicted_dps": 30124.00805235227
+        "true_dps": 26358.82912167392,
+        "predicted_dps": 31646.454907296677
       },
       {
         "cr": 3,
         "cd": 16,
         "atk_pct": 5,
-        "true_dps": 25635.243423339394,
-        "predicted_dps": 30594.25898546692
+        "true_dps": 26126.06142632002,
+        "predicted_dps": 32151.987783805766
       },
       {
         "cr": 3,
         "cd": 17,
         "atk_pct": 4,
-        "true_dps": 25408.5432214874,
-        "predicted_dps": 31080.027617412125
+        "true_dps": 25892.81433922213,
+        "predicted_dps": 32656.806385635788
       },
       {
         "cr": 3,
         "cd": 18,
         "atk_pct": 3,
-        "true_dps": 25181.36362789141,
-        "predicted_dps": 31567.082815926435
+        "true_dps": 25659.08786038023,
+        "predicted_dps": 33120.340121932684
       },
       {
         "cr": 3,
         "cd": 19,
         "atk_pct": 2,
-        "true_dps": 24953.704642551416,
-        "predicted_dps": 32088.62395044919
+        "true_dps": 25424.88198979434,
+        "predicted_dps": 33582.942773122006
       },
       {
         "cr": 3,
         "cd": 20,
         "atk_pct": 1,
-        "true_dps": 24725.566265467427,
-        "predicted_dps": 32611.836352298953
+        "true_dps": 25190.196727464445,
+        "predicted_dps": 34066.88637923124
       },
       {
         "cr": 3,
         "cd": 21,
         "atk_pct": 0,
-        "true_dps": 24496.94849663943,
-        "predicted_dps": 33131.893304998805
+        "true_dps": 24955.032073390546,
+        "predicted_dps": 34549.935319071476
       },
       {
         "cr": 4,
         "cd": 0,
         "atk_pct": 20,
-        "true_dps": 29043.26906731875,
-        "predicted_dps": 23013.213587480823
+        "true_dps": 29632.2903489879,
+        "predicted_dps": 24041.174604959735
       },
       {
         "cr": 4,
         "cd": 1,
         "atk_pct": 19,
-        "true_dps": 28827.231938163022,
-        "predicted_dps": 23457.264511873193
+        "true_dps": 29409.706334586273,
+        "predicted_dps": 24463.696824909704
       },
       {
         "cr": 4,
         "cd": 2,
         "atk_pct": 18,
-        "true_dps": 28610.621110690718,
-        "predicted_dps": 23889.523944047396
+        "true_dps": 29186.54862186807,
+        "predicted_dps": 24885.845123950763
       },
       {
         "cr": 4,
         "cd": 3,
         "atk_pct": 17,
-        "true_dps": 28393.436584901818,
-        "predicted_dps": 24357.292349473315
+        "true_dps": 28962.81721083327,
+        "predicted_dps": 25307.610955783304
       },
       {
         "cr": 4,
         "cd": 4,
         "atk_pct": 16,
-        "true_dps": 28175.678360796323,
-        "predicted_dps": 24799.265476969485
+        "true_dps": 28738.51210148187,
+        "predicted_dps": 25728.98547771725
       },
       {
         "cr": 4,
         "cd": 5,
         "atk_pct": 15,
-        "true_dps": 27957.346438374247,
-        "predicted_dps": 25235.8851471048
+        "true_dps": 28513.633293813888,
+        "predicted_dps": 26194.178983991573
       },
       {
         "cr": 4,
         "cd": 6,
         "atk_pct": 14,
-        "true_dps": 27738.440817635576,
-        "predicted_dps": 25671.667595735336
+        "true_dps": 28288.180787829315,
+        "predicted_dps": 26659.08690807189
       },
       {
         "cr": 4,
         "cd": 7,
         "atk_pct": 13,
-        "true_dps": 27518.96149858031,
-        "predicted_dps": 26106.592770760166
+        "true_dps": 28062.15458352815,
+        "predicted_dps": 27139.19930138122
       },
       {
         "cr": 4,
         "cd": 8,
         "atk_pct": 12,
-        "true_dps": 27298.908481208466,
-        "predicted_dps": 26540.639890942966
+        "true_dps": 27835.554680910405,
+        "predicted_dps": 27628.813067365656
       },
       {
         "cr": 4,
         "cd": 9,
         "atk_pct": 11,
-        "true_dps": 27078.28176552002,
-        "predicted_dps": 26986.08838595158
+        "true_dps": 27608.381079976058,
+        "predicted_dps": 28117.868128462236
       },
       {
         "cr": 4,
         "cd": 10,
         "atk_pct": 10,
-        "true_dps": 26857.08135151499,
-        "predicted_dps": 27471.30133848863
+        "true_dps": 27380.633780725122,
+        "predicted_dps": 28606.001732931007
       },
       {
         "cr": 4,
         "cd": 11,
         "atk_pct": 9,
-        "true_dps": 26635.307239193367,
-        "predicted_dps": 27955.51682063063
+        "true_dps": 27152.3127831576,
+        "predicted_dps": 29137.11246365479
       },
       {
         "cr": 4,
         "cd": 12,
         "atk_pct": 8,
-        "true_dps": 26412.959428555158,
-        "predicted_dps": 28438.476471809692
+        "true_dps": 26923.41808727349,
+        "predicted_dps": 29677.58170298233
       },
       {
         "cr": 4,
         "cd": 13,
         "atk_pct": 7,
-        "true_dps": 26190.037919600352,
-        "predicted_dps": 28911.557371340547
+        "true_dps": 26693.949693072784,
+        "predicted_dps": 30188.64891762859
       },
       {
         "cr": 4,
         "cd": 14,
         "atk_pct": 6,
-        "true_dps": 25966.542712328963,
-        "predicted_dps": 29383.629052006305
+        "true_dps": 26463.907600555493,
+        "predicted_dps": 30694.87739600982
       },
       {
         "cr": 4,
         "cd": 15,
         "atk_pct": 5,
-        "true_dps": 25742.47380674098,
-        "predicted_dps": 29853.00342978799
+        "true_dps": 26233.291809721602,
+        "predicted_dps": 31200.410272518897
       },
       {
         "cr": 4,
         "cd": 16,
         "atk_pct": 4,
-        "true_dps": 25517.83120283641,
-        "predicted_dps": 30319.07530202502
+        "true_dps": 26002.10232057113,
+        "predicted_dps": 31704.736993135924
       },
       {
         "cr": 4,
         "cd": 17,
         "atk_pct": 3,
-        "true_dps": 25292.61490061525,
-        "predicted_dps": 30784.04134633628
+        "true_dps": 25770.33913310407,
+        "predicted_dps": 32195.64806019942
       },
       {
         "cr": 4,
         "cd": 18,
         "atk_pct": 2,
-        "true_dps": 25066.8249000775,
-        "predicted_dps": 31250.423016098095
+        "true_dps": 25538.002247320415,
+        "predicted_dps": 32656.023575828436
       },
       {
         "cr": 4,
         "cd": 19,
         "atk_pct": 1,
-        "true_dps": 24840.46120122316,
-        "predicted_dps": 31762.979088649336
+        "true_dps": 25305.091663220177,
+        "predicted_dps": 33115.54196695587
       },
       {
         "cr": 4,
         "cd": 20,
         "atk_pct": 0,
-        "true_dps": 24613.52380405222,
-        "predicted_dps": 32284.626130797216
+        "true_dps": 25071.607380803336,
+        "predicted_dps": 33597.39222286924
       },
       {
         "cr": 5,
         "cd": 0,
         "atk_pct": 19,
-        "true_dps": 28887.363332993144,
-        "predicted_dps": 22752.377010281132
+        "true_dps": 29469.83772941639,
+        "predicted_dps": 23683.861903983816
       },
       {
         "cr": 5,
         "cd": 1,
         "atk_pct": 18,
-        "true_dps": 28674.224702057116,
-        "predicted_dps": 23195.6678253367
+        "true_dps": 29250.15221323446,
+        "predicted_dps": 24106.010203024878
       },
       {
         "cr": 5,
         "cd": 2,
         "atk_pct": 17,
-        "true_dps": 28460.418066231894,
-        "predicted_dps": 23625.666404007145
+        "true_dps": 29029.798692163342,
+        "predicted_dps": 24527.776034857416
       },
       {
         "cr": 5,
         "cd": 3,
         "atk_pct": 16,
-        "true_dps": 28245.94342551749,
-        "predicted_dps": 24075.82069802971
+        "true_dps": 28808.77716620304,
+        "predicted_dps": 24949.15055679137
       },
       {
         "cr": 5,
         "cd": 4,
         "atk_pct": 15,
-        "true_dps": 28030.800779913916,
-        "predicted_dps": 24543.687342392986
+        "true_dps": 28587.08763535356,
+        "predicted_dps": 25370.1246158804
       },
       {
         "cr": 5,
         "cd": 5,
         "atk_pct": 14,
-        "true_dps": 27814.99012942116,
-        "predicted_dps": 24981.93306040029
+        "true_dps": 28364.730099614902,
+        "predicted_dps": 25797.475678688632
       },
       {
         "cr": 5,
         "cd": 6,
         "atk_pct": 13,
-        "true_dps": 27598.511474039216,
-        "predicted_dps": 25416.858235425116
+        "true_dps": 28141.704558987054,
+        "predicted_dps": 26261.911601859592
       },
       {
         "cr": 5,
         "cd": 7,
         "atk_pct": 12,
-        "true_dps": 27381.36481376811,
-        "predicted_dps": 25850.905355607923
+        "true_dps": 27918.011013470044,
+        "predicted_dps": 26725.864082310356
       },
       {
         "cr": 5,
         "cd": 8,
         "atk_pct": 11,
-        "true_dps": 27163.550148607806,
-        "predicted_dps": 26284.052874792294
+        "true_dps": 27693.649463063844,
+        "predicted_dps": 27189.3212570775
       },
       {
         "cr": 5,
         "cd": 9,
         "atk_pct": 10,
-        "true_dps": 26945.06747855833,
-        "predicted_dps": 26722.300042836683
+        "true_dps": 27468.61990776846,
+        "predicted_dps": 27660.871600943472
       },
       {
         "cr": 5,
         "cd": 10,
         "atk_pct": 9,
-        "true_dps": 26725.91680361967,
-        "predicted_dps": 27206.515524978684
+        "true_dps": 27242.922347583903,
+        "predicted_dps": 28144.94230892699
       },
       {
         "cr": 5,
         "cd": 11,
         "atk_pct": 8,
-        "true_dps": 26506.09812379183,
-        "predicted_dps": 27689.708124901605
+        "true_dps": 27016.55678251016,
+        "predicted_dps": 28668.477406056234
       },
       {
         "cr": 5,
         "cd": 12,
         "atk_pct": 7,
-        "true_dps": 26285.61143907481,
-        "predicted_dps": 28171.178370994574
+        "true_dps": 26789.523212547243,
+        "predicted_dps": 29208.268256823314
       },
       {
         "cr": 5,
         "cd": 13,
         "atk_pct": 6,
-        "true_dps": 26064.456749468613,
-        "predicted_dps": 28643.250051660332
+        "true_dps": 26561.821637695142,
+        "predicted_dps": 29743.299884722954
       },
       {
         "cr": 5,
         "cd": 14,
         "atk_pct": 5,
-        "true_dps": 25842.63405497323,
-        "predicted_dps": 29111.74787410906
+        "true_dps": 26333.45205795386,
+        "predicted_dps": 30248.832761232035
       },
       {
         "cr": 5,
         "cd": 15,
         "atk_pct": 4,
-        "true_dps": 25620.14335558867,
-        "predicted_dps": 29577.819746346086
+        "true_dps": 26104.414473323395,
+        "predicted_dps": 30751.476125447443
       },
       {
         "cr": 5,
         "cd": 16,
         "atk_pct": 3,
-        "true_dps": 25396.98465131493,
-        "predicted_dps": 30042.78579065735
+        "true_dps": 25874.708883803753,
+        "predicted_dps": 31243.79768017966
       },
       {
         "cr": 5,
         "cd": 17,
         "atk_pct": 2,
-        "true_dps": 25173.157942152015,
-        "predicted_dps": 30506.26942596348
+        "true_dps": 25644.335289394934,
+        "predicted_dps": 31731.33151409517
       },
       {
         "cr": 5,
         "cd": 18,
         "atk_pct": 1,
-        "true_dps": 24948.663228099915,
-        "predicted_dps": 30965.19297612022
+        "true_dps": 25413.293690096933,
+        "predicted_dps": 32190.8499052226
       },
       {
         "cr": 5,
         "cd": 19,
         "atk_pct": 0,
-        "true_dps": 24723.50050915863,
-        "predicted_dps": 31453.64373256624
+        "true_dps": 25181.584085909748,
+        "predicted_dps": 32649.48685766657
       },
       {
         "cr": 6,
         "cd": 0,
         "atk_pct": 18,
-        "true_dps": 28729.532172810494,
-        "predicted_dps": 22490.78032374464
+        "true_dps": 29305.459683987843,
+        "predicted_dps": 23327.012305893528
       },
       {
         "cr": 6,
         "cd": 1,
         "atk_pct": 17,
-        "true_dps": 28519.197733521552,
-        "predicted_dps": 22933.293656478963
+        "true_dps": 29088.578359452997,
+        "predicted_dps": 23747.94111393153
       },
       {
         "cr": 6,
         "cd": 2,
         "atk_pct": 16,
-        "true_dps": 28308.100982770833,
-        "predicted_dps": 23360.992611137626
+        "true_dps": 28870.93472345638,
+        "predicted_dps": 24169.31563586548
       },
       {
         "cr": 6,
         "cd": 3,
         "atk_pct": 15,
-        "true_dps": 28096.241920558354,
-        "predicted_dps": 23793.457035902647
+        "true_dps": 28652.528775997995,
+        "predicted_dps": 24590.289694954517
       },
       {
         "cr": 6,
         "cd": 4,
         "atk_pct": 14,
-        "true_dps": 27883.6205468841,
-        "predicted_dps": 24260.410558065785
+        "true_dps": 28433.36051707784,
+        "predicted_dps": 25010.85381330987
       },
       {
         "cr": 6,
         "cd": 5,
         "atk_pct": 13,
-        "true_dps": 27670.23686174807,
-        "predicted_dps": 24726.429088047644
+        "true_dps": 28213.42994669591,
+        "predicted_dps": 25430.998172534728
       },
       {
         "cr": 6,
         "cd": 6,
         "atk_pct": 12,
-        "true_dps": 27456.090865150283,
-        "predicted_dps": 25161.170820272877
+        "true_dps": 27992.737064852223,
+        "predicted_dps": 25864.252852927093
       },
       {
         "cr": 6,
         "cd": 7,
         "atk_pct": 11,
-        "true_dps": 27241.182557090717,
-        "predicted_dps": 25594.31833945725
+        "true_dps": 27771.28187154675,
+        "predicted_dps": 26327.710027694244
       },
       {
         "cr": 6,
         "cd": 8,
         "atk_pct": 10,
-        "true_dps": 27025.51193756938,
-        "predicted_dps": 26026.543908559433
+        "true_dps": 27549.064366779516,
+        "predicted_dps": 26790.659591735624
       },
       {
         "cr": 6,
         "cd": 9,
         "atk_pct": 9,
-        "true_dps": 26809.079006586275,
-        "predicted_dps": 26457.824335170742
+        "true_dps": 27326.084550550506,
+        "predicted_dps": 27253.08877568809
       },
       {
         "cr": 6,
         "cd": 10,
         "atk_pct": 8,
-        "true_dps": 26591.8837641414,
-        "predicted_dps": 26940.706829249655
+        "true_dps": 27102.34242285973,
+        "predicted_dps": 27707.671863193114
       },
       {
         "cr": 6,
         "cd": 11,
         "atk_pct": 7,
-        "true_dps": 26373.92621023475,
-        "predicted_dps": 27422.8501514885
+        "true_dps": 26877.83798370718,
+        "predicted_dps": 28199.163959897214
       },
       {
         "cr": 6,
         "cd": 12,
         "atk_pct": 6,
-        "true_dps": 26155.20634486634,
-        "predicted_dps": 27902.871051314356
+        "true_dps": 26652.571233092865,
+        "predicted_dps": 28738.258687463614
       },
       {
         "cr": 6,
         "cd": 13,
         "atk_pct": 5,
-        "true_dps": 25935.724168036148,
-        "predicted_dps": 28370.492318430137
+        "true_dps": 26426.54217101677,
+        "predicted_dps": 29276.63885253172
       },
       {
         "cr": 6,
         "cd": 14,
         "atk_pct": 4,
-        "true_dps": 25715.479679744185,
-        "predicted_dps": 28836.564190667166
+        "true_dps": 26199.75079747891,
+        "predicted_dps": 29798.21525775895
       },
       {
         "cr": 6,
         "cd": 15,
         "atk_pct": 3,
-        "true_dps": 25494.47287999046,
-        "predicted_dps": 29301.530234978425
+        "true_dps": 25972.197112479284,
+        "predicted_dps": 30290.536812491177
       },
       {
         "cr": 6,
         "cd": 16,
         "atk_pct": 2,
-        "true_dps": 25272.70376877496,
-        "predicted_dps": 29765.35994752228
+        "true_dps": 25743.881116017885,
+        "predicted_dps": 30782.046415645877
       },
       {
         "cr": 6,
         "cd": 17,
         "atk_pct": 1,
-        "true_dps": 25050.172346097697,
-        "predicted_dps": 30224.949867692478
+        "true_dps": 25514.80280809472,
+        "predicted_dps": 31266.157843489334
       },
       {
         "cr": 6,
         "cd": 18,
         "atk_pct": 0,
-        "true_dps": 24826.878611958655,
-        "predicted_dps": 30682.648486393453
+        "true_dps": 25284.96218870977,
+        "predicted_dps": 31724.7947959333
       },
       {
         "cr": 7,
         "cd": 0,
         "atk_pct": 17,
-        "true_dps": 28569.775586770793,
-        "predicted_dps": 22228.406154886907
+        "true_dps": 29139.156212702237,
+        "predicted_dps": 22971.241135812652
       },
       {
         "cr": 7,
         "cd": 1,
         "atk_pct": 16,
-        "true_dps": 28362.151032556347,
-        "predicted_dps": 22670.124029810722
+        "true_dps": 28924.984773241893,
+        "predicted_dps": 23389.480714939593
       },
       {
         "cr": 7,
         "cd": 2,
         "atk_pct": 15,
-        "true_dps": 28153.66986030755,
-        "predicted_dps": 23095.4834728517
+        "true_dps": 28709.956715747197,
+        "predicted_dps": 23810.45477402863
       },
       {
         "cr": 7,
         "cd": 3,
         "atk_pct": 14,
-        "true_dps": 27944.332070024393,
-        "predicted_dps": 23518.497235831204
+        "true_dps": 28494.072040218132,
+        "predicted_dps": 24231.01889238399
       },
       {
         "cr": 7,
         "cd": 4,
         "atk_pct": 13,
-        "true_dps": 27734.137661706867,
-        "predicted_dps": 23976.1987815573
+        "true_dps": 28277.330746654705,
+        "predicted_dps": 24651.163251608843
       },
       {
         "cr": 7,
         "cd": 5,
         "atk_pct": 12,
-        "true_dps": 27523.086635354994,
-        "predicted_dps": 24441.259654139518
+        "true_dps": 28059.73283505693,
+        "predicted_dps": 25070.877676289387
       },
       {
         "cr": 7,
         "cd": 6,
         "atk_pct": 11,
-        "true_dps": 27311.17899096875,
-        "predicted_dps": 24904.583804122205
+        "true_dps": 27841.278305424785,
+        "predicted_dps": 25490.151616473046
       },
       {
         "cr": 7,
         "cd": 7,
         "atk_pct": 10,
-        "true_dps": 27098.414728548145,
-        "predicted_dps": 25336.809373224394
+        "true_dps": 27621.967157758278,
+        "predicted_dps": 25929.048362352365
       },
       {
         "cr": 7,
         "cd": 8,
         "atk_pct": 9,
-        "true_dps": 26884.793848093184,
-        "predicted_dps": 25768.0897998357
+        "true_dps": 27401.799392057415,
+        "predicted_dps": 26391.477546304828
       },
       {
         "cr": 7,
         "cd": 9,
         "atk_pct": 8,
-        "true_dps": 26670.31634960386,
-        "predicted_dps": 26198.401005251842
+        "true_dps": 27180.775008322194,
+        "predicted_dps": 26850.188905331102
       },
       {
         "cr": 7,
         "cd": 10,
         "atk_pct": 7,
-        "true_dps": 26454.982233080176,
-        "predicted_dps": 26673.84885583655
+        "true_dps": 26958.894006552604,
+        "predicted_dps": 27303.90901687579
       },
       {
         "cr": 7,
         "cd": 11,
         "atk_pct": 6,
-        "true_dps": 26238.791498522132,
-        "predicted_dps": 27154.511773292532
+        "true_dps": 26736.156386748662,
+        "predicted_dps": 27786.84089951127
       },
       {
         "cr": 7,
         "cd": 12,
         "atk_pct": 5,
-        "true_dps": 26021.744145929726,
-        "predicted_dps": 27629.236762751207
+        "true_dps": 26512.56214891035,
+        "predicted_dps": 28300.038839833083
       },
       {
         "cr": 7,
         "cd": 13,
         "atk_pct": 4,
-        "true_dps": 25803.840175302958,
-        "predicted_dps": 28095.308634988236
+        "true_dps": 26288.111293037684,
+        "predicted_dps": 28807.036871244767
       },
       {
         "cr": 7,
         "cd": 14,
         "atk_pct": 3,
-        "true_dps": 25585.079586641834,
-        "predicted_dps": 28560.2746792995
+        "true_dps": 26062.803819130655,
+        "predicted_dps": 29324.768400291898
       },
       {
         "cr": 7,
         "cd": 15,
         "atk_pct": 2,
-        "true_dps": 25365.46237994635,
-        "predicted_dps": 29024.104391843353
+        "true_dps": 25836.63972718927,
+        "predicted_dps": 29828.7855479574
       },
       {
         "cr": 7,
         "cd": 16,
         "atk_pct": 1,
-        "true_dps": 25144.988555216503,
-        "predicted_dps": 29484.706759264736
+        "true_dps": 25609.619017213525,
+        "predicted_dps": 30319.460488913355
       },
       {
         "cr": 7,
         "cd": 17,
         "atk_pct": 0,
-        "true_dps": 24923.658112452293,
-        "predicted_dps": 29942.405377965708
+        "true_dps": 25381.741689203413,
+        "predicted_dps": 30800.10273420003
       },
       {
         "cr": 8,
         "cd": 0,
         "atk_pct": 16,
-        "true_dps": 28408.093574874034,
-        "predicted_dps": 21969.88626113522
+        "true_dps": 28970.92731555958,
+        "predicted_dps": 22615.084351047364
       },
       {
         "cr": 8,
         "cd": 1,
         "atk_pct": 15,
-        "true_dps": 28203.08459916151,
-        "predicted_dps": 22406.105455769117
+        "true_dps": 28759.371454601158,
+        "predicted_dps": 23030.619853102744
       },
       {
         "cr": 8,
         "cd": 2,
         "atk_pct": 14,
-        "true_dps": 27997.124698842035,
-        "predicted_dps": 22829.11921874862
+        "true_dps": 28546.86466903578,
+        "predicted_dps": 23451.1839714581
       },
       {
         "cr": 8,
         "cd": 3,
         "atk_pct": 13,
-        "true_dps": 27790.213873915607,
-        "predicted_dps": 23251.257385227444
+        "true_dps": 28333.406958863445,
+        "predicted_dps": 23871.32833068296
       },
       {
         "cr": 8,
         "cd": 4,
         "atk_pct": 12,
-        "true_dps": 27582.352124382236,
-        "predicted_dps": 23691.02934764918
+        "true_dps": 28118.998324084176,
+        "predicted_dps": 24291.0427553635
       },
       {
         "cr": 8,
         "cd": 5,
         "atk_pct": 11,
-        "true_dps": 27373.539450241904,
-        "predicted_dps": 24155.109063347285
+        "true_dps": 27903.638764697942,
+        "predicted_dps": 24710.31669554716
       },
       {
         "cr": 8,
         "cd": 6,
         "atk_pct": 10,
-        "true_dps": 27163.775851494625,
-        "predicted_dps": 24618.183246957815
+        "true_dps": 27687.328280704758,
+        "predicted_dps": 25129.139208132576
       },
       {
         "cr": 8,
         "cd": 7,
         "atk_pct": 9,
-        "true_dps": 26953.061328140397,
-        "predicted_dps": 25078.355264500657
+        "true_dps": 27470.066872104628,
+        "predicted_dps": 25547.498937089127
       },
       {
         "cr": 8,
         "cd": 8,
         "atk_pct": 8,
-        "true_dps": 26741.395880179214,
-        "predicted_dps": 25508.666469916796
+        "true_dps": 27251.85453889755,
+        "predicted_dps": 25991.761863442014
       },
       {
         "cr": 8,
         "cd": 9,
         "atk_pct": 7,
-        "true_dps": 26528.779507611085,
-        "predicted_dps": 25937.98344339495
+        "true_dps": 27032.691281083517,
+        "predicted_dps": 26446.426059013775
       },
       {
         "cr": 8,
         "cd": 10,
         "atk_pct": 6,
-        "true_dps": 26315.212210436006,
-        "predicted_dps": 26404.63392230763
+        "true_dps": 26812.577098662536,
+        "predicted_dps": 26899.57206060996
       },
       {
         "cr": 8,
         "cd": 11,
         "atk_pct": 5,
-        "true_dps": 26100.693988653973,
-        "predicted_dps": 26880.70798695406
+        "true_dps": 26591.511991634594,
+        "predicted_dps": 27374.802317161764
       },
       {
         "cr": 8,
         "cd": 12,
         "atk_pct": 4,
-        "true_dps": 25885.224842264986,
-        "predicted_dps": 27354.053079309306
+        "true_dps": 26369.49595999971,
+        "predicted_dps": 27880.11699217183
       },
       {
         "cr": 8,
         "cd": 13,
         "atk_pct": 3,
-        "true_dps": 25668.804771269053,
-        "predicted_dps": 27819.019123620572
+        "true_dps": 26146.529003757874,
+        "predicted_dps": 28380.217775415636
       },
       {
         "cr": 8,
         "cd": 14,
         "atk_pct": 2,
-        "true_dps": 25451.43377566617,
-        "predicted_dps": 28282.848836164427
+        "true_dps": 25922.61112290909,
+        "predicted_dps": 28879.566051323145
       },
       {
         "cr": 8,
         "cd": 15,
         "atk_pct": 1,
-        "true_dps": 25233.111855456336,
-        "predicted_dps": 28744.46365083699
+        "true_dps": 25697.742317453354,
+        "predicted_dps": 29378.140771953105
       },
       {
         "cr": 8,
         "cd": 16,
         "atk_pct": 0,
-        "true_dps": 25013.83901063955,
-        "predicted_dps": 29202.16226953797
+        "true_dps": 25471.92258739067,
+        "predicted_dps": 29856.016222991784
       },
       {
         "cr": 9,
         "cd": 0,
         "atk_pct": 15,
-        "true_dps": 28244.486137120235,
-        "predicted_dps": 21716.65791310127
+        "true_dps": 28800.772992559883,
+        "predicted_dps": 22289.000304244633
       },
       {
         "cr": 9,
         "cd": 1,
         "atk_pct": 14,
-        "true_dps": 28041.998433337034,
-        "predicted_dps": 22139.74120166603
+        "true_dps": 28591.73840353078,
+        "predicted_dps": 22671.34905053222
       },
       {
         "cr": 9,
         "cd": 2,
         "atk_pct": 13,
-        "true_dps": 27838.465498374288,
-        "predicted_dps": 22561.87936814486
+        "true_dps": 28381.658583322125,
+        "predicted_dps": 23091.493409757073
       },
       {
         "cr": 9,
         "cd": 3,
         "atk_pct": 12,
-        "true_dps": 27633.88733223201,
-        "predicted_dps": 22983.120712719974
+        "true_dps": 28170.53353193395,
+        "predicted_dps": 23511.20783443762
       },
       {
         "cr": 9,
         "cd": 4,
         "atk_pct": 11,
-        "true_dps": 27428.26393491019,
-        "predicted_dps": 23404.878756856946
+        "true_dps": 27958.363249366223,
+        "predicted_dps": 23930.481774621276
       },
       {
         "cr": 9,
         "cd": 5,
         "atk_pct": 10,
-        "true_dps": 27221.59530640882,
-        "predicted_dps": 23867.95294046747
+        "true_dps": 27745.147735618953,
+        "predicted_dps": 24349.304287206687
       },
       {
         "cr": 9,
         "cd": 6,
         "atk_pct": 9,
-        "true_dps": 27013.88144672791,
-        "predicted_dps": 24329.996297007987
+        "true_dps": 27530.886990692146,
+        "predicted_dps": 24767.664016163246
       },
       {
         "cr": 9,
         "cd": 7,
         "atk_pct": 8,
-        "true_dps": 26805.12235586747,
-        "predicted_dps": 24790.982564850834
+        "true_dps": 27315.581014585798,
+        "predicted_dps": 25185.549171490755
       },
       {
         "cr": 9,
         "cd": 8,
         "atk_pct": 7,
-        "true_dps": 26595.31803382748,
-        "predicted_dps": 25248.248908059904
+        "true_dps": 27099.229807299907,
+        "predicted_dps": 25600.468189178642
       },
       {
         "cr": 9,
         "cd": 9,
         "atk_pct": 6,
-        "true_dps": 26384.468480607953,
-        "predicted_dps": 25674.499642681476
+        "true_dps": 26881.83336883448,
+        "predicted_dps": 26042.08910274795
       },
       {
         "cr": 9,
         "cd": 10,
         "atk_pct": 5,
-        "true_dps": 26172.573696208878,
-        "predicted_dps": 26130.83013596916
+        "true_dps": 26663.391699189502,
+        "predicted_dps": 26494.645787052756
       },
       {
         "cr": 9,
         "cd": 11,
         "atk_pct": 4,
-        "true_dps": 25959.633680630268,
-        "predicted_dps": 26605.75652777637
+        "true_dps": 26443.904798364994,
+        "predicted_dps": 26953.197113098886
       },
       {
         "cr": 9,
         "cd": 12,
         "atk_pct": 3,
-        "true_dps": 25745.648433872117,
-        "predicted_dps": 27077.76356794164
+        "true_dps": 26223.37266636094,
+        "predicted_dps": 27453.297896342694
       },
       {
         "cr": 9,
         "cd": 13,
         "atk_pct": 2,
-        "true_dps": 25530.617955934424,
-        "predicted_dps": 27541.593280485497
+        "true_dps": 26001.795303177347,
+        "predicted_dps": 27952.6461722502
       },
       {
         "cr": 9,
         "cd": 14,
         "atk_pct": 1,
-        "true_dps": 25314.5422468172,
-        "predicted_dps": 28004.220542409254
+        "true_dps": 25779.172708814218,
+        "predicted_dps": 28451.220892880163
       },
       {
         "cr": 9,
         "cd": 15,
         "atk_pct": 0,
-        "true_dps": 25097.421306520417,
-        "predicted_dps": 28461.919161110225
+        "true_dps": 25555.504883271537,
+        "predicted_dps": 28949.00011467167
       },
       {
         "cr": 10,
         "cd": 0,
         "atk_pct": 14,
-        "true_dps": 28078.953273509385,
-        "predicted_dps": 21462.46301311342
+        "true_dps": 28628.693243703132,
+        "predicted_dps": 21971.245888293255
       },
       {
         "cr": 10,
         "cd": 1,
         "atk_pct": 13,
-        "true_dps": 27878.892535082916,
-        "predicted_dps": 21872.501351062274
+        "true_dps": 28422.085620030753,
+        "predicted_dps": 22327.386104445246
       },
       {
         "cr": 10,
         "cd": 2,
         "atk_pct": 12,
-        "true_dps": 27677.692258904324,
-        "predicted_dps": 22293.742695637386
+        "true_dps": 28214.33845860626,
+        "predicted_dps": 22731.372913511736
       },
       {
         "cr": 10,
         "cd": 3,
         "atk_pct": 11,
-        "true_dps": 27475.35244497359,
-        "predicted_dps": 22714.065211636662
+        "true_dps": 28005.451759429627,
+        "predicted_dps": 23150.64685369539
       },
       {
         "cr": 10,
         "cd": 4,
         "atk_pct": 10,
-        "true_dps": 27271.873093290727,
-        "predicted_dps": 23133.446072299314
+        "true_dps": 27795.42552250086,
+        "predicted_dps": 23569.469366280806
       },
       {
         "cr": 10,
         "cd": 5,
         "atk_pct": 9,
-        "true_dps": 27067.254203855733,
-        "predicted_dps": 23579.765990517644
+        "true_dps": 27584.259747819968,
+        "predicted_dps": 23987.829095237357
       },
       {
         "cr": 10,
         "cd": 6,
         "atk_pct": 8,
-        "true_dps": 26861.495776668613,
-        "predicted_dps": 24040.752258360495
+        "true_dps": 27371.954435386942,
+        "predicted_dps": 24405.714250564866
       },
       {
         "cr": 10,
         "cd": 7,
         "atk_pct": 7,
-        "true_dps": 26654.597811729356,
-        "predicted_dps": 24500.654159342852
+        "true_dps": 27158.509585201784,
+        "predicted_dps": 24823.112585895782
       },
       {
         "cr": 10,
         "cd": 8,
         "atk_pct": 6,
-        "true_dps": 26446.560309037974,
-        "predicted_dps": 24956.565802158933
+        "true_dps": 26943.9251972645,
+        "predicted_dps": 25234.124839705823
       },
       {
         "cr": 10,
         "cd": 9,
         "atk_pct": 5,
-        "true_dps": 26237.383268594454,
-        "predicted_dps": 25407.49544651877
+        "true_dps": 26728.20127157508,
+        "predicted_dps": 25643.08635827239
       },
       {
         "cr": 10,
         "cd": 10,
         "atk_pct": 4,
-        "true_dps": 26027.066690398806,
-        "predicted_dps": 25855.87867679147
+        "true_dps": 26511.337808133532,
+        "predicted_dps": 26078.52235688854
       },
       {
         "cr": 10,
         "cd": 11,
         "atk_pct": 3,
-        "true_dps": 25815.610574451028,
-        "predicted_dps": 26329.626168359486
+        "true_dps": 26293.33480693985,
+        "predicted_dps": 26526.37801726975
       },
       {
         "cr": 10,
         "cd": 12,
         "atk_pct": 2,
-        "true_dps": 25603.014920751117,
-        "predicted_dps": 26800.337724806574
+        "true_dps": 26074.192267994036,
+        "predicted_dps": 27025.72629317726
       },
       {
         "cr": 10,
         "cd": 13,
         "atk_pct": 1,
-        "true_dps": 25389.27972929908,
-        "predicted_dps": 27262.999321913798
+        "true_dps": 25853.910191296098,
+        "predicted_dps": 27524.30101380722
       },
       {
         "cr": 10,
         "cd": 14,
         "atk_pct": 0,
-        "true_dps": 25174.405000094903,
-        "predicted_dps": 27721.676052682487
+        "true_dps": 25632.488576846023,
+        "predicted_dps": 28022.080235598733
       },
       {
         "cr": 11,
         "cd": 0,
         "atk_pct": 13,
-        "true_dps": 27911.494984041485,
-        "predicted_dps": 21202.548026878143
+        "true_dps": 28454.688068989322,
+        "predicted_dps": 21653.11842863386
       },
       {
         "cr": 11,
         "cd": 1,
         "atk_pct": 12,
-        "true_dps": 27713.766904399163,
-        "predicted_dps": 21613.4620381244
+        "true_dps": 28250.413104101102,
+        "predicted_dps": 22006.809220381707
       },
       {
         "cr": 11,
         "cd": 2,
         "atk_pct": 11,
-        "true_dps": 27514.804980432116,
-        "predicted_dps": 22024.687194554077
+        "true_dps": 28044.904294888154,
+        "predicted_dps": 22371.102123246164
       },
       {
         "cr": 11,
         "cd": 3,
         "atk_pct": 10,
-        "true_dps": 27314.60921214035,
-        "predicted_dps": 22444.068055216732
+        "true_dps": 27838.16164135048,
+        "predicted_dps": 22789.634445354925
       },
       {
         "cr": 11,
         "cd": 4,
         "atk_pct": 9,
-        "true_dps": 27113.17959952386,
-        "predicted_dps": 22862.483572432266
+        "true_dps": 27630.185143488095,
+        "predicted_dps": 23207.994174311476
       },
       {
         "cr": 11,
         "cd": 5,
         "atk_pct": 8,
-        "true_dps": 26910.516142582648,
-        "predicted_dps": 23290.521951870152
+        "true_dps": 27420.974801300985,
+        "predicted_dps": 23625.87932963898
       },
       {
         "cr": 11,
         "cd": 6,
         "atk_pct": 7,
-        "true_dps": 26706.61884131672,
-        "predicted_dps": 23750.390614211094
+        "true_dps": 27210.530614789146,
+        "predicted_dps": 24043.277664969897
       },
       {
         "cr": 11,
         "cd": 7,
         "atk_pct": 6,
-        "true_dps": 26501.48769572607,
-        "predicted_dps": 24205.50396761598
+        "true_dps": 26998.852583952597,
+        "predicted_dps": 24458.29485308768
       },
       {
         "cr": 11,
         "cd": 8,
         "atk_pct": 5,
-        "true_dps": 26295.12270581069,
-        "predicted_dps": 24659.46332987125
+        "true_dps": 26785.940708791317,
+        "predicted_dps": 24866.726831145665
       },
       {
         "cr": 11,
         "cd": 9,
         "atk_pct": 4,
-        "true_dps": 26087.523871570596,
-        "predicted_dps": 25112.237723121914
+        "true_dps": 26571.79498930532,
+        "predicted_dps": 25264.244220404245
       },
       {
         "cr": 11,
         "cd": 10,
         "atk_pct": 3,
-        "true_dps": 25878.69119300578,
-        "predicted_dps": 25579.748317374582
+        "true_dps": 26356.415425494604,
+        "predicted_dps": 25661.155144049044
       },
       {
         "cr": 11,
         "cd": 11,
         "atk_pct": 2,
-        "true_dps": 25668.624670116245,
-        "predicted_dps": 26052.284389189852
+        "true_dps": 26139.802017359165,
+        "predicted_dps": 26098.806414104318
       },
       {
         "cr": 11,
         "cd": 12,
         "atk_pct": 1,
-        "true_dps": 25457.324302901987,
-        "predicted_dps": 26521.743766234864
+        "true_dps": 25921.95476489901,
+        "predicted_dps": 26597.38113473428
       },
       {
         "cr": 11,
         "cd": 13,
         "atk_pct": 0,
-        "true_dps": 25244.790091363004,
-        "predicted_dps": 26981.432944254746
+        "true_dps": 25702.87366811412,
+        "predicted_dps": 27095.160356525797
       },
       {
         "cr": 12,
         "cd": 0,
         "atk_pct": 12,
-        "true_dps": 27742.11126871654,
-        "predicted_dps": 20938.401470284458
+        "true_dps": 28278.75746841848,
+        "predicted_dps": 21334.60888228484
       },
       {
         "cr": 12,
         "cd": 1,
         "atk_pct": 11,
-        "true_dps": 27546.621541285767,
-        "predicted_dps": 21352.71213323355
+        "true_dps": 28076.720855741805,
+        "predicted_dps": 21686.855762408308
       },
       {
         "cr": 12,
         "cd": 2,
         "atk_pct": 10,
-        "true_dps": 27349.80366295768,
-        "predicted_dps": 21754.69003813414
+        "true_dps": 27873.356092167818,
+        "predicted_dps": 22049.721060162712
       },
       {
         "cr": 12,
         "cd": 3,
         "atk_pct": 9,
-        "true_dps": 27151.65763373229,
-        "predicted_dps": 22173.105555349684
+        "true_dps": 27668.663177696522,
+        "predicted_dps": 22428.15925338559
       },
       {
         "cr": 12,
         "cd": 4,
         "atk_pct": 8,
-        "true_dps": 26952.183453609585,
-        "predicted_dps": 22590.531135768826
+        "true_dps": 27462.642112327914,
+        "predicted_dps": 22846.044408713096
       },
       {
         "cr": 12,
         "cd": 5,
         "atk_pct": 7,
-        "true_dps": 26751.381122589562,
-        "predicted_dps": 23006.142954761042
+        "true_dps": 27255.292896061994,
+        "predicted_dps": 23263.442744044012
       },
       {
         "cr": 12,
         "cd": 6,
         "atk_pct": 6,
-        "true_dps": 26549.25064067224,
-        "predicted_dps": 23454.442133073026
+        "true_dps": 27046.615528898765,
+        "predicted_dps": 23680.341532781822
       },
       {
         "cr": 12,
         "cd": 7,
         "atk_pct": 5,
-        "true_dps": 26345.792007857595,
-        "predicted_dps": 23908.401495328297
+        "true_dps": 26836.61001083822,
+        "predicted_dps": 24089.328805974605
       },
       {
         "cr": 12,
         "cd": 8,
         "atk_pct": 4,
-        "true_dps": 26141.005224145643,
-        "predicted_dps": 24361.17588857896
+        "true_dps": 26625.27634188037,
+        "predicted_dps": 24486.84619523318
       },
       {
         "cr": 12,
         "cd": 9,
         "atk_pct": 3,
-        "true_dps": 25934.89028953638,
-        "predicted_dps": 24812.733070621667
+        "true_dps": 26412.6145220252,
+        "predicted_dps": 24883.757118877988
       },
       {
         "cr": 12,
         "cd": 10,
         "atk_pct": 2,
-        "true_dps": 25727.447204029806,
-        "predicted_dps": 25271.464203738542
+        "true_dps": 26198.62455127273,
+        "predicted_dps": 25280.044847786332
       },
       {
         "cr": 12,
         "cd": 11,
         "atk_pct": 1,
-        "true_dps": 25518.67596762592,
-        "predicted_dps": 25773.697306356255
+        "true_dps": 25983.306429622942,
+        "predicted_dps": 25676.77980671142
       },
       {
         "cr": 12,
         "cd": 12,
         "atk_pct": 0,
-        "true_dps": 25308.576580324723,
-        "predicted_dps": 26241.189835827005
+        "true_dps": 25766.66015707584,
+        "predicted_dps": 26168.240477452848
       },
       {
         "cr": 13,
         "cd": 0,
         "atk_pct": 11,
-        "true_dps": 27570.80212753454,
-        "predicted_dps": 20671.840194250748
+        "true_dps": 28100.90144199058,
+        "predicted_dps": 21015.70787340862
       },
       {
         "cr": 13,
         "cd": 1,
         "atk_pct": 10,
-        "true_dps": 27377.456445742733,
-        "predicted_dps": 21085.643628614678
+        "true_dps": 27901.008874952866,
+        "predicted_dps": 21367.553565772458
       },
       {
         "cr": 13,
         "cd": 2,
         "atk_pct": 9,
-        "true_dps": 27182.688306481024,
-        "predicted_dps": 21486.04278191547
+        "true_dps": 27699.693850445256,
+        "predicted_dps": 21727.922735235727
       },
       {
         "cr": 13,
         "cd": 3,
         "atk_pct": 8,
-        "true_dps": 26986.497709749412,
-        "predicted_dps": 21901.153118686245
+        "true_dps": 27496.95636846774,
+        "predicted_dps": 22090.963461287483
       },
       {
         "cr": 13,
         "cd": 4,
         "atk_pct": 7,
-        "true_dps": 26788.884655547896,
-        "predicted_dps": 22315.997341453352
+        "true_dps": 27292.796429020324,
+        "predicted_dps": 22483.60782311813
       },
       {
         "cr": 13,
         "cd": 5,
         "atk_pct": 6,
-        "true_dps": 26589.849143876483,
-        "predicted_dps": 22727.972193247442
+        "true_dps": 27087.214032103013,
+        "predicted_dps": 22900.506611855937
       },
       {
         "cr": 13,
         "cd": 6,
         "atk_pct": 5,
-        "true_dps": 26389.391174735163,
-        "predicted_dps": 23157.33966078534
+        "true_dps": 26880.20917771579,
+        "predicted_dps": 23311.930780803552
       },
       {
         "cr": 13,
         "cd": 7,
         "atk_pct": 4,
-        "true_dps": 26187.510748123943,
-        "predicted_dps": 23610.114054036007
+        "true_dps": 26671.781865858666,
+        "predicted_dps": 23709.448170062125
       },
       {
         "cr": 13,
         "cd": 8,
         "atk_pct": 3,
-        "true_dps": 25984.207864042823,
-        "predicted_dps": 24061.671236078706
+        "true_dps": 26461.932096531644,
+        "predicted_dps": 24106.359093706924
       },
       {
         "cr": 13,
         "cd": 9,
         "atk_pct": 2,
-        "true_dps": 25779.482522491806,
-        "predicted_dps": 24511.977630606438
+        "true_dps": 26250.659869734725,
+        "predicted_dps": 24502.64682261527
       },
       {
         "cr": 13,
         "cd": 10,
         "atk_pct": 1,
-        "true_dps": 25573.33472347088,
-        "predicted_dps": 24960.9982525754
+        "true_dps": 26037.965185467903,
+        "predicted_dps": 24898.293925772778
       },
       {
         "cr": 13,
         "cd": 11,
         "atk_pct": 0,
-        "true_dps": 25365.764466980054,
-        "predicted_dps": 25462.011922890644
+        "true_dps": 25823.848043731174,
+        "predicted_dps": 25293.282230450768
       },
       {
         "cr": 14,
         "cd": 0,
         "atk_pct": 10,
-        "true_dps": 27397.567560495496,
-        "predicted_dps": 20403.680977841126
+        "true_dps": 27921.11998970563,
+        "predicted_dps": 20698.96617312356
       },
       {
         "cr": 14,
         "cd": 1,
         "atk_pct": 9,
-        "true_dps": 27206.27161777006,
-        "predicted_dps": 20817.668944952024
+        "true_dps": 27723.277161734295,
+        "predicted_dps": 21047.84008917062
       },
       {
         "cr": 14,
         "cd": 2,
         "atk_pct": 8,
-        "true_dps": 27013.458911002133,
-        "predicted_dps": 21217.138833148
+        "true_dps": 27523.917569720463,
+        "predicted_dps": 21405.69651819026
       },
       {
         "cr": 14,
         "cd": 3,
         "atk_pct": 7,
-        "true_dps": 26819.12944019171,
-        "predicted_dps": 21625.85172814567
+        "true_dps": 27323.04121366414,
+        "predicted_dps": 21768.298310371883
       },
       {
         "cr": 14,
         "cd": 4,
         "atk_pct": 6,
-        "true_dps": 26623.283205338805,
-        "predicted_dps": 22037.826579939752
+        "true_dps": 27120.64809356533,
+        "predicted_dps": 22130.44969394055
       },
       {
         "cr": 14,
         "cd": 5,
         "atk_pct": 5,
-        "true_dps": 26425.920206443396,
-        "predicted_dps": 22448.720905916216
+        "true_dps": 26916.73820942402,
+        "predicted_dps": 22531.82404464008
       },
       {
         "cr": 14,
         "cd": 6,
         "atk_pct": 4,
-        "true_dps": 26227.0404435055,
-        "predicted_dps": 22859.052219493045
+        "true_dps": 26711.31156124022,
+        "predicted_dps": 22932.050144891065
       },
       {
         "cr": 14,
         "cd": 7,
         "atk_pct": 3,
-        "true_dps": 26026.643916525114,
-        "predicted_dps": 23310.609401535752
+        "true_dps": 26504.36814901394,
+        "predicted_dps": 23328.961068535868
       },
       {
         "cr": 14,
         "cd": 8,
         "atk_pct": 2,
-        "true_dps": 25824.730625502238,
-        "predicted_dps": 23760.91579606348
+        "true_dps": 26295.907972745157,
+        "predicted_dps": 23725.248797444212
       },
       {
         "cr": 14,
         "cd": 9,
         "atk_pct": 1,
-        "true_dps": 25621.30057043687,
-        "predicted_dps": 24209.93641803244
+        "true_dps": 26085.931032433888,
+        "predicted_dps": 24120.895900601718
       },
       {
         "cr": 14,
         "cd": 10,
         "atk_pct": 0,
-        "true_dps": 25416.353751329003,
-        "predicted_dps": 24657.39901576746
+        "true_dps": 25874.43732808012,
+        "predicted_dps": 24515.884205279708
       },
       {
         "cr": 15,
         "cd": 0,
         "atk_pct": 9,
-        "true_dps": 27222.4075675994,
-        "predicted_dps": 20134.6339890123
+        "true_dps": 27739.413111563634,
+        "predicted_dps": 20397.701427537027
       },
       {
         "cr": 15,
         "cd": 1,
         "atk_pct": 8,
-        "true_dps": 27033.06705736775,
-        "predicted_dps": 20546.88208683278
+        "true_dps": 27543.52571608608,
+        "predicted_dps": 20726.11741520348
       },
       {
         "cr": 15,
         "cd": 2,
         "atk_pct": 7,
-        "true_dps": 26842.115476521012,
-        "predicted_dps": 20944.272900179065
+        "true_dps": 27346.027249993444,
+        "predicted_dps": 21081.50206201124
       },
       {
         "cr": 15,
         "cd": 3,
         "atk_pct": 6,
-        "true_dps": 26649.552825059196,
-        "predicted_dps": 21341.14507517683
+        "true_dps": 27146.917713285722,
+        "predicted_dps": 21443.70717890319
       },
       {
         "cr": 15,
         "cd": 4,
         "atk_pct": 5,
-        "true_dps": 26455.37910298229,
-        "predicted_dps": 21758.57529260853
+        "true_dps": 26946.197105962914,
+        "predicted_dps": 21799.609263614413
       },
       {
         "cr": 15,
         "cd": 5,
         "atk_pct": 4,
-        "true_dps": 26259.59431029031,
-        "predicted_dps": 22168.360087023175
+        "true_dps": 26743.865428025034,
+        "predicted_dps": 22152.87929333975
       },
       {
         "cr": 15,
         "cd": 6,
         "atk_pct": 3,
-        "true_dps": 26062.198446983246,
-        "predicted_dps": 22577.00516027432
+        "true_dps": 26539.92267947207,
+        "predicted_dps": 22549.84129594761
       },
       {
         "cr": 15,
         "cd": 7,
         "atk_pct": 2,
-        "true_dps": 25863.1915130611,
-        "predicted_dps": 23009.853961520526
+        "true_dps": 26334.368860304025,
+        "predicted_dps": 22946.173821679517
       },
       {
         "cr": 15,
         "cd": 8,
         "atk_pct": 1,
-        "true_dps": 25662.57350852388,
-        "predicted_dps": 23458.874583489483
+        "true_dps": 26127.2039705209,
+        "predicted_dps": 23341.859263807048
       },
       {
         "cr": 15,
         "cd": 9,
         "atk_pct": 0,
-        "true_dps": 25460.344433371567,
-        "predicted_dps": 23906.273195584836
+        "true_dps": 25918.428010122683,
+        "predicted_dps": 23736.879266410608
       },
       {
         "cr": 16,
         "cd": 0,
         "atk_pct": 8,
-        "true_dps": 27045.32214884626,
-        "predicted_dps": 19874.487880258133
+        "true_dps": 27555.780807564588,
+        "predicted_dps": 20094.610795209643
       },
       {
         "cr": 16,
         "cd": 1,
         "atk_pct": 7,
-        "true_dps": 26857.842764535795,
-        "predicted_dps": 20270.946765290755
+        "true_dps": 27361.754538008223,
+        "predicted_dps": 20408.73198891253
       },
       {
         "cr": 16,
         "cd": 2,
         "atk_pct": 6,
-        "true_dps": 26668.658003037664,
-        "predicted_dps": 20669.400608782787
+        "true_dps": 27166.02289126419,
+        "predicted_dps": 20755.355152099844
       },
       {
         "cr": 16,
         "cd": 3,
         "atk_pct": 5,
-        "true_dps": 26477.767864351856,
-        "predicted_dps": 21062.632251395036
+        "true_dps": 26968.58586733248,
+        "predicted_dps": 21109.91178565748
       },
       {
         "cr": 16,
         "cd": 4,
         "atk_pct": 4,
-        "true_dps": 26285.172348478376,
-        "predicted_dps": 21474.272433853
+        "true_dps": 26769.4434662131,
+        "predicted_dps": 21461.813724905474
       },
       {
         "cr": 16,
         "cd": 5,
         "atk_pct": 3,
-        "true_dps": 26090.871455417222,
-        "predicted_dps": 21886.859546966632
+        "true_dps": 26568.595687906047,
+        "predicted_dps": 21809.40385204423
       },
       {
         "cr": 16,
         "cd": 6,
         "atk_pct": 2,
-        "true_dps": 25894.865185168404,
-        "predicted_dps": 22294.3334602806
+        "true_dps": 26366.042532411324,
+        "predicted_dps": 22164.817625600084
       },
       {
         "cr": 16,
         "cd": 7,
         "atk_pct": 1,
-        "true_dps": 25697.153537731912,
-        "predicted_dps": 22707.81274894653
+        "true_dps": 26161.783999728934,
+        "predicted_dps": 22560.50306772762
       },
       {
         "cr": 16,
         "cd": 8,
         "atk_pct": 0,
-        "true_dps": 25497.736513107746,
-        "predicted_dps": 23155.147375402215
+        "true_dps": 25955.820089858862,
+        "predicted_dps": 22955.523070331175
       },
       {
         "cr": 17,
         "cd": 0,
         "atk_pct": 7,
-        "true_dps": 26866.311304236064,
-        "predicted_dps": 19617.558241200437
+        "true_dps": 27370.22307770849,
+        "predicted_dps": 19791.051093422124
       },
       {
         "cr": 17,
         "cd": 1,
         "atk_pct": 6,
-        "true_dps": 26680.598739274206,
-        "predicted_dps": 20006.970225852216
+        "true_dps": 27177.963627500732,
+        "predicted_dps": 20104.690955108294
       },
       {
         "cr": 17,
         "cd": 2,
         "atk_pct": 5,
-        "true_dps": 26493.086490552083,
-        "predicted_dps": 20391.27846574517
+        "true_dps": 26983.904493532707,
+        "predicted_dps": 20420.21430770054
       },
       {
         "cr": 17,
         "cd": 3,
         "atk_pct": 4,
-        "true_dps": 26303.774558069697,
-        "predicted_dps": 20785.703431916718
+        "true_dps": 26788.04567580442,
+        "predicted_dps": 20772.116246948543
       },
       {
         "cr": 17,
         "cd": 4,
         "atk_pct": 3,
-        "true_dps": 26112.66294182705,
-        "predicted_dps": 21184.581029963272
+        "true_dps": 26590.38717431587,
+        "predicted_dps": 21123.332314700358
       },
       {
         "cr": 17,
         "cd": 5,
         "atk_pct": 2,
-        "true_dps": 25919.751641824143,
-        "predicted_dps": 21602.986752099412
+        "true_dps": 26390.928989067066,
+        "predicted_dps": 21467.38706512622
       },
       {
         "cr": 17,
         "cd": 6,
         "atk_pct": 1,
-        "true_dps": 25725.040658060974,
-        "predicted_dps": 22010.457842522163
+        "true_dps": 26189.671120057996,
+        "predicted_dps": 21810.86154121649
       },
       {
         "cr": 17,
         "cd": 7,
         "atk_pct": 0,
-        "true_dps": 25528.52999053754,
-        "predicted_dps": 22415.062033700007
+        "true_dps": 25986.61356728866,
+        "predicted_dps": 22174.166874251747
       },
       {
         "cr": 18,
         "cd": 0,
         "atk_pct": 6,
-        "true_dps": 26685.37503376882,
-        "predicted_dps": 19359.61550848682
+        "true_dps": 27182.739921995348,
+        "predicted_dps": 19481.504850939873
       },
       {
         "cr": 18,
         "cd": 1,
         "atk_pct": 5,
-        "true_dps": 26501.33498158297,
-        "predicted_dps": 19746.265861276457
+        "true_dps": 26992.152984563596,
+        "predicted_dps": 19790.283310650484
       },
       {
         "cr": 18,
         "cd": 2,
         "atk_pct": 4,
-        "true_dps": 26315.400939064268,
-        "predicted_dps": 20127.99482212183
+        "true_dps": 26799.672056798994,
+        "predicted_dps": 20093.564813837555
       },
       {
         "cr": 18,
         "cd": 3,
         "atk_pct": 3,
-        "true_dps": 26127.572906212717,
-        "predicted_dps": 20508.21918600804
+        "true_dps": 26605.297138701542,
+        "predicted_dps": 20433.7831599522
       },
       {
         "cr": 18,
         "cd": 4,
         "atk_pct": 2,
-        "true_dps": 25937.850883028314,
-        "predicted_dps": 20897.724155705182
+        "true_dps": 26409.028230271237,
+        "predicted_dps": 20781.315527782346
       },
       {
         "cr": 18,
         "cd": 5,
         "atk_pct": 1,
-        "true_dps": 25746.23486951106,
-        "predicted_dps": 21310.99688190975
+        "true_dps": 26210.86533150808,
+        "predicted_dps": 21124.790003872615
       },
       {
         "cr": 18,
         "cd": 6,
         "atk_pct": 0,
-        "true_dps": 25552.724865660948,
-        "predicted_dps": 21724.852434752655
+        "true_dps": 26010.808442412068,
+        "predicted_dps": 21467.667744896433
       },
       {
         "cr": 19,
         "cd": 0,
         "atk_pct": 5,
-        "true_dps": 26502.51333744453,
-        "predicted_dps": 19099.571165074078
+        "true_dps": 26993.331340425153,
+        "predicted_dps": 19154.79350548738
       },
       {
         "cr": 19,
         "cd": 1,
         "atk_pct": 4,
-        "true_dps": 26320.0514914621,
-        "predicted_dps": 19484.433522768853
+        "true_dps": 26804.322609196824,
+        "predicted_dps": 19471.74236262059
       },
       {
         "cr": 19,
         "cd": 2,
         "atk_pct": 3,
-        "true_dps": 26135.60134857423,
-        "predicted_dps": 19865.45349145705
+        "true_dps": 26613.325581063054,
+        "predicted_dps": 19777.253705590625
       },
       {
         "cr": 19,
         "cd": 3,
         "atk_pct": 2,
-        "true_dps": 25949.162908780927,
-        "predicted_dps": 20244.52307962117
+        "true_dps": 26420.340256023846,
+        "predicted_dps": 20094.897696603923
       },
       {
         "cr": 19,
         "cd": 4,
         "atk_pct": 1,
-        "true_dps": 25760.736172082175,
-        "predicted_dps": 20620.75994058196
+        "true_dps": 26225.366634079193,
+        "predicted_dps": 20438.718466528742
       },
       {
         "cr": 19,
         "cd": 5,
         "atk_pct": 0,
-        "true_dps": 25570.321138477975,
-        "predicted_dps": 21017.808877872092
+        "true_dps": 26028.40471522909,
+        "predicted_dps": 20781.59620755256
       },
       {
         "cr": 20,
         "cd": 0,
         "atk_pct": 4,
-        "true_dps": 26317.72621526319,
-        "predicted_dps": 18837.738826566474
+        "true_dps": 26801.99733299791,
+        "predicted_dps": 18827.486762017277
       },
       {
         "cr": 20,
         "cd": 1,
         "atk_pct": 3,
-        "true_dps": 26136.748268911593,
-        "predicted_dps": 19221.475787465854
+        "true_dps": 26614.472501400418,
+        "predicted_dps": 19143.82402075641
       },
       {
         "cr": 20,
         "cd": 2,
         "atk_pct": 2,
-        "true_dps": 25953.68771908197,
-        "predicted_dps": 19601.75738507018
+        "true_dps": 26424.865066324888,
+        "predicted_dps": 19459.532810392986
       },
       {
         "cr": 20,
         "cd": 3,
         "atk_pct": 1,
-        "true_dps": 25768.54456577431,
-        "predicted_dps": 19979.639897957946
+        "true_dps": 26233.175027771333,
+        "predicted_dps": 19765.23849615125
       },
       {
         "cr": 20,
         "cd": 4,
         "atk_pct": 0,
-        "true_dps": 25581.318808988617,
-        "predicted_dps": 20356.30166162338
+        "true_dps": 26039.402385739733,
+        "predicted_dps": 20095.524670208688
       },
       {
         "cr": 21,
         "cd": 0,
         "atk_pct": 3,
-        "true_dps": 26131.013667224797,
-        "predicted_dps": 18574.781091263478
+        "true_dps": 26608.73789971362,
+        "predicted_dps": 18502.52831015384
       },
       {
         "cr": 21,
         "cd": 1,
         "atk_pct": 2,
-        "true_dps": 25951.425313931442,
-        "predicted_dps": 18957.361611726017
+        "true_dps": 26422.602661174365,
+        "predicted_dps": 18819.174881736115
       },
       {
         "cr": 21,
         "cd": 2,
         "atk_pct": 1,
-        "true_dps": 25769.660050587474,
-        "predicted_dps": 19336.87420340696
+        "true_dps": 26234.290512584495,
+        "predicted_dps": 19135.130986764627
       },
       {
         "cr": 21,
         "cd": 3,
         "atk_pct": 0,
-        "true_dps": 25585.71787719287,
-        "predicted_dps": 19713.535967072392
+        "true_dps": 26043.801453943986,
+        "predicted_dps": 19447.46803931693
       },
       {
         "cr": 22,
         "cd": 0,
         "atk_pct": 2,
-        "true_dps": 25942.37569332936,
-        "predicted_dps": 18318.45421229274
+        "true_dps": 26413.55304057228,
+        "predicted_dps": 18182.82252034648
       },
       {
         "cr": 22,
         "cd": 1,
         "atk_pct": 1,
-        "true_dps": 25764.08262652166,
-        "predicted_dps": 18692.058649432314
+        "true_dps": 26228.71308851868,
+        "predicted_dps": 18499.649709203855
       },
       {
         "cr": 22,
         "cd": 2,
         "atk_pct": 0,
-        "true_dps": 25583.518343090745,
-        "predicted_dps": 19070.770272521408
+        "true_dps": 26041.60191984186,
+        "predicted_dps": 18812.567651941725
       },
       {
         "cr": 23,
         "cd": 0,
         "atk_pct": 1,
-        "true_dps": 25751.812293576873,
-        "predicted_dps": 18074.15194843475
+        "true_dps": 26216.442755573895,
+        "predicted_dps": 17853.312525888367
       },
       {
         "cr": 23,
         "cd": 1,
         "atk_pct": 0,
-        "true_dps": 25574.720206682232,
-        "predicted_dps": 18425.5331780947
+        "true_dps": 26032.803783433348,
+        "predicted_dps": 18176.7401465992
       },
       {
         "cr": 24,
         "cd": 0,
         "atk_pct": 0,
-        "true_dps": 25559.323467967333,
-        "predicted_dps": 17827.310259566624
+        "true_dps": 26017.40704471845,
+        "predicted_dps": 17522.363938128798
       }
     ]
   },
   "t_ye": {
     "summary": {
       "best_true": "CR0/CD0/ATK24",
-      "best_true_dps": 13066.727225664481,
+      "best_true_dps": 14302.222253057007,
       "best_model": "CR0/CD24/ATK0",
-      "best_model_dps": 11423.44697705777,
-      "regret_vs_best": 0.12576066066330122,
+      "best_model_dps": 12447.902865641183,
+      "regret_vs_best": 0.12965253613084327,
       "top10pct_hit": false
     },
     "results": [
@@ -2300,2276 +2300,2276 @@
         "cr": 0,
         "cd": 0,
         "atk_pct": 24,
-        "true_dps": 13066.727225664481,
-        "predicted_dps": 11114.049345862462
+        "true_dps": 14302.222253057007,
+        "predicted_dps": 13636.843769259449
       },
       {
         "cr": 0,
         "cd": 1,
         "atk_pct": 23,
-        "true_dps": 13007.289111567687,
-        "predicted_dps": 11441.697256889887
+        "true_dps": 14234.359933424372,
+        "predicted_dps": 13913.913168300855
       },
       {
         "cr": 0,
         "cd": 2,
         "atk_pct": 22,
-        "true_dps": 12947.065615187255,
-        "predicted_dps": 11741.935960430013
+        "true_dps": 14165.68013655902,
+        "predicted_dps": 14190.703304415856
       },
       {
         "cr": 0,
         "cd": 3,
         "atk_pct": 21,
-        "true_dps": 12886.056736523187,
-        "predicted_dps": 12055.231485673656
+        "true_dps": 14096.182862460937,
+        "predicted_dps": 14466.446689857668
       },
       {
         "cr": 0,
         "cd": 4,
         "atk_pct": 20,
-        "true_dps": 12824.262475575484,
-        "predicted_dps": 12368.188785516684
+        "true_dps": 14025.868111130123,
+        "predicted_dps": 14740.143437495932
       },
       {
         "cr": 0,
         "cd": 5,
         "atk_pct": 19,
-        "true_dps": 12761.682832344142,
-        "predicted_dps": 12694.445809427865
+        "true_dps": 13954.735882566587,
+        "predicted_dps": 15013.350677910405
       },
       {
         "cr": 0,
         "cd": 6,
         "atk_pct": 18,
-        "true_dps": 12698.317806829169,
-        "predicted_dps": 13022.455472947015
+        "true_dps": 13882.786176770323,
+        "predicted_dps": 15296.709593640893
       },
       {
         "cr": 0,
         "cd": 7,
         "atk_pct": 17,
-        "true_dps": 12634.167399030553,
-        "predicted_dps": 13358.468048513267
+        "true_dps": 13810.018993741329,
+        "predicted_dps": 15580.215834058114
       },
       {
         "cr": 0,
         "cd": 8,
         "atk_pct": 16,
-        "true_dps": 12569.231608948305,
-        "predicted_dps": 13701.845260726715
+        "true_dps": 13736.434333479609,
+        "predicted_dps": 15856.810425059137
       },
       {
         "cr": 0,
         "cd": 9,
         "atk_pct": 15,
-        "true_dps": 12503.510436582419,
-        "predicted_dps": 14047.12406985229
+        "true_dps": 13662.03219598516,
+        "predicted_dps": 16133.065047878219
       },
       {
         "cr": 0,
         "cd": 10,
         "atk_pct": 14,
-        "true_dps": 12437.003881932897,
-        "predicted_dps": 14393.607052573103
+        "true_dps": 13586.812581257987,
+        "predicted_dps": 16425.11339792036
       },
       {
         "cr": 0,
         "cd": 11,
         "atk_pct": 13,
-        "true_dps": 12369.711944999737,
-        "predicted_dps": 14771.89686528113
+        "true_dps": 13510.775489298087,
+        "predicted_dps": 16705.849576759196
       },
       {
         "cr": 0,
         "cd": 12,
         "atk_pct": 12,
-        "true_dps": 12301.634625782943,
-        "predicted_dps": 15164.656231686564
+        "true_dps": 13433.920920105456,
+        "predicted_dps": 16981.632804197234
       },
       {
         "cr": 0,
         "cd": 13,
         "atk_pct": 11,
-        "true_dps": 12232.771924282511,
-        "predicted_dps": 15556.940840713396
+        "true_dps": 13356.2488736801,
+        "predicted_dps": 17257.036335427292
       },
       {
         "cr": 0,
         "cd": 14,
         "atk_pct": 10,
-        "true_dps": 12163.123840498445,
-        "predicted_dps": 15948.738788012819
+        "true_dps": 13277.75935002202,
+        "predicted_dps": 17546.525380441126
       },
       {
         "cr": 0,
         "cd": 15,
         "atk_pct": 9,
-        "true_dps": 12092.690374430744,
-        "predicted_dps": 16305.63920704956
+        "true_dps": 13198.452349131207,
+        "predicted_dps": 17826.95881636703
       },
       {
         "cr": 0,
         "cd": 16,
         "atk_pct": 8,
-        "true_dps": 12021.471526079402,
-        "predicted_dps": 16659.04065367223
+        "true_dps": 13118.327871007668,
+        "predicted_dps": 18110.92729248549
       },
       {
         "cr": 0,
         "cd": 17,
         "atk_pct": 7,
-        "true_dps": 11949.467295444423,
-        "predicted_dps": 17011.607893584576
+        "true_dps": 13037.385915651403,
+        "predicted_dps": 18396.062985440047
       },
       {
         "cr": 0,
         "cd": 18,
         "atk_pct": 6,
-        "true_dps": 11876.677682525813,
-        "predicted_dps": 17353.773552465253
+        "true_dps": 12955.626483062413,
+        "predicted_dps": 18680.83138781148
       },
       {
         "cr": 0,
         "cd": 19,
         "atk_pct": 5,
-        "true_dps": 11803.102687323562,
-        "predicted_dps": 17701.493204864873
+        "true_dps": 12873.04957324069,
+        "predicted_dps": 18994.06113101745
       },
       {
         "cr": 0,
         "cd": 20,
         "atk_pct": 4,
-        "true_dps": 11728.742309837677,
-        "predicted_dps": 18059.574249688027
+        "true_dps": 12789.655186186244,
+        "predicted_dps": 19322.855192005944
       },
       {
         "cr": 0,
         "cd": 21,
         "atk_pct": 3,
-        "true_dps": 11653.596550068154,
-        "predicted_dps": 18413.55531079122
+        "true_dps": 12705.44332189907,
+        "predicted_dps": 19664.992234303783
       },
       {
         "cr": 0,
         "cd": 22,
         "atk_pct": 2,
-        "true_dps": 11577.665408014998,
-        "predicted_dps": 18793.37421525178
+        "true_dps": 12620.41398037917,
+        "predicted_dps": 20036.097335753988
       },
       {
         "cr": 0,
         "cd": 23,
         "atk_pct": 1,
-        "true_dps": 11500.948883678202,
-        "predicted_dps": 19166.010727687146
+        "true_dps": 12534.56716162654,
+        "predicted_dps": 20414.93668646129
       },
       {
         "cr": 0,
         "cd": 24,
         "atk_pct": 0,
-        "true_dps": 11423.44697705777,
-        "predicted_dps": 19503.502357950165
+        "true_dps": 12447.902865641183,
+        "predicted_dps": 20821.289748491687
       },
       {
         "cr": 1,
         "cd": 0,
         "atk_pct": 23,
-        "true_dps": 13062.549158954078,
-        "predicted_dps": 10883.026455776164
+        "true_dps": 14291.878203901075,
+        "predicted_dps": 13382.490029753044
       },
       {
         "cr": 1,
         "cd": 1,
         "atk_pct": 22,
-        "true_dps": 13006.158468990441,
-        "predicted_dps": 11211.658698251707
+        "true_dps": 14227.187842560892,
+        "predicted_dps": 13638.888339118253
       },
       {
         "cr": 1,
         "cd": 2,
         "atk_pct": 21,
-        "true_dps": 12948.885236048287,
-        "predicted_dps": 11545.41891006324
+        "true_dps": 14161.578872783937,
+        "predicted_dps": 13914.315118896757
       },
       {
         "cr": 1,
         "cd": 3,
         "atk_pct": 20,
-        "true_dps": 12890.729460127613,
-        "predicted_dps": 11858.376209906268
+        "true_dps": 14095.051294570201,
+        "predicted_dps": 14188.311544788978
       },
       {
         "cr": 1,
         "cd": 4,
         "atk_pct": 19,
-        "true_dps": 12831.691141228417,
-        "predicted_dps": 12173.984510558108
+        "true_dps": 14027.605107919688,
+        "predicted_dps": 14461.999722000985
       },
       {
         "cr": 1,
         "cd": 5,
         "atk_pct": 18,
-        "true_dps": 12771.770279350705,
-        "predicted_dps": 12492.723271030263
+        "true_dps": 13959.240312832402,
+        "predicted_dps": 14734.56337510812
       },
       {
         "cr": 1,
         "cd": 6,
         "atk_pct": 17,
-        "true_dps": 12710.966874494472,
-        "predicted_dps": 12823.839598957115
+        "true_dps": 13889.956909308341,
+        "predicted_dps": 15002.241566430996
       },
       {
         "cr": 1,
         "cd": 7,
         "atk_pct": 16,
-        "true_dps": 12649.28092665972,
-        "predicted_dps": 13154.573334388615
+        "true_dps": 13819.7548973475,
+        "predicted_dps": 15282.278080968888
       },
       {
         "cr": 1,
         "cd": 8,
         "atk_pct": 15,
-        "true_dps": 12586.712435846448,
-        "predicted_dps": 13489.990404267252
+        "true_dps": 13748.634276949884,
+        "predicted_dps": 15558.347659958557
       },
       {
         "cr": 1,
         "cd": 9,
         "atk_pct": 14,
-        "true_dps": 12523.261402054659,
-        "predicted_dps": 13832.028373179019
+        "true_dps": 13676.595048115492,
+        "predicted_dps": 15832.796042010968
       },
       {
         "cr": 1,
         "cd": 10,
         "atk_pct": 13,
-        "true_dps": 12458.927825284347,
-        "predicted_dps": 14173.96468225398
+        "true_dps": 13603.637210844327,
+        "predicted_dps": 16106.879859188946
       },
       {
         "cr": 1,
         "cd": 11,
         "atk_pct": 12,
-        "true_dps": 12393.71170553552,
-        "predicted_dps": 14531.995735852492
+        "true_dps": 13529.760765136385,
+        "predicted_dps": 16384.400715177373
       },
       {
         "cr": 1,
         "cd": 12,
         "atk_pct": 11,
-        "true_dps": 12327.613042808174,
-        "predicted_dps": 14915.726738953439
+        "true_dps": 13454.965710991666,
+        "predicted_dps": 16659.804246407733
       },
       {
         "cr": 1,
         "cd": 13,
         "atk_pct": 10,
-        "true_dps": 12260.631837102308,
-        "predicted_dps": 15294.526350100297
+        "true_dps": 13379.252048410171,
+        "predicted_dps": 16934.818560701813
       },
       {
         "cr": 1,
         "cd": 14,
         "atk_pct": 9,
-        "true_dps": 12192.768088417923,
-        "predicted_dps": 15670.163318101968
+        "true_dps": 13302.619777391901,
+        "predicted_dps": 17217.021039730425
       },
       {
         "cr": 1,
         "cd": 15,
         "atk_pct": 8,
-        "true_dps": 12124.021796755014,
-        "predicted_dps": 16023.986212255444
+        "true_dps": 13225.068897936853,
+        "predicted_dps": 17516.03391309703
       },
       {
         "cr": 1,
         "cd": 16,
         "atk_pct": 7,
-        "true_dps": 12054.39296211359,
-        "predicted_dps": 16377.290431459656
+        "true_dps": 13146.599410045028,
+        "predicted_dps": 17797.60622156193
       },
       {
         "cr": 1,
         "cd": 17,
         "atk_pct": 6,
-        "true_dps": 11983.881584493647,
-        "predicted_dps": 16730.06228346774
+        "true_dps": 13067.211313716432,
+        "predicted_dps": 18088.987173151134
       },
       {
         "cr": 1,
         "cd": 18,
         "atk_pct": 5,
-        "true_dps": 11912.487663895183,
-        "predicted_dps": 17080.214961068617
+        "true_dps": 12986.904608951056,
+        "predicted_dps": 18373.378459318108
       },
       {
         "cr": 1,
         "cd": 19,
         "atk_pct": 4,
-        "true_dps": 11840.211200318201,
-        "predicted_dps": 17438.017876508547
+        "true_dps": 12905.679295748905,
+        "predicted_dps": 18681.430276967567
       },
       {
         "cr": 1,
         "cd": 20,
         "atk_pct": 3,
-        "true_dps": 11767.0521937627,
-        "predicted_dps": 17794.07465645762
+        "true_dps": 12823.535374109979,
+        "predicted_dps": 19011.880971108636
       },
       {
         "cr": 1,
         "cd": 21,
         "atk_pct": 2,
-        "true_dps": 11693.010644228681,
-        "predicted_dps": 18138.348391725518
+        "true_dps": 12740.472844034277,
+        "predicted_dps": 19330.936056098617
       },
       {
         "cr": 1,
         "cd": 22,
         "atk_pct": 1,
-        "true_dps": 11618.08655171614,
-        "predicted_dps": 18529.30180165023
+        "true_dps": 12656.491705521797,
+        "predicted_dps": 19679.37194057868
       },
       {
         "cr": 1,
         "cd": 23,
         "atk_pct": 0,
-        "true_dps": 11542.27991622508,
-        "predicted_dps": 18873.186951675696
+        "true_dps": 12571.59195857254,
+        "predicted_dps": 20053.137573176646
       },
       {
         "cr": 2,
         "cd": 0,
         "atk_pct": 22,
-        "true_dps": 13056.387394723151,
-        "predicted_dps": 10655.532498223543
+        "true_dps": 14279.469392662484,
+        "predicted_dps": 13136.938010413485
       },
       {
         "cr": 2,
         "cd": 1,
         "atk_pct": 21,
-        "true_dps": 13002.94696819779,
-        "predicted_dps": 10987.670049212884
+        "true_dps": 14217.849858410702,
+        "predicted_dps": 13390.967400719765
       },
       {
         "cr": 2,
         "cd": 2,
         "atk_pct": 20,
-        "true_dps": 12948.526837999028,
-        "predicted_dps": 11325.638032554378
+        "true_dps": 14155.210584518092,
+        "predicted_dps": 13643.915495244968
       },
       {
         "cr": 2,
         "cd": 3,
         "atk_pct": 19,
-        "true_dps": 12893.12700412686,
-        "predicted_dps": 11672.988133034782
+        "true_dps": 14091.551570984657,
+        "predicted_dps": 13909.847085281004
       },
       {
         "cr": 2,
         "cd": 4,
         "atk_pct": 18,
-        "true_dps": 12836.747466581295,
-        "predicted_dps": 11988.47439299228
+        "true_dps": 14026.8728178104,
+        "predicted_dps": 14178.526291969827
       },
       {
         "cr": 2,
         "cd": 5,
         "atk_pct": 17,
-        "true_dps": 12779.388225362325,
-        "predicted_dps": 12303.614041719695
+        "true_dps": 13961.17432499531,
+        "predicted_dps": 14446.865088257679
       },
       {
         "cr": 2,
         "cd": 6,
         "atk_pct": 16,
-        "true_dps": 12721.049280469955,
-        "predicted_dps": 12627.63417593683
+        "true_dps": 13894.456092539402,
+        "predicted_dps": 14712.645550357769
       },
       {
         "cr": 2,
         "cd": 7,
         "atk_pct": 15,
-        "true_dps": 12661.730631904178,
-        "predicted_dps": 12957.976291439763
+        "true_dps": 13826.718120442667,
+        "predicted_dps": 14982.924094813718
       },
       {
         "cr": 2,
         "cd": 8,
         "atk_pct": 14,
-        "true_dps": 12601.432279665007,
-        "predicted_dps": 13287.91743625337
+        "true_dps": 13757.96040870511,
+        "predicted_dps": 15257.372476866129
       },
       {
         "cr": 2,
         "cd": 9,
         "atk_pct": 13,
-        "true_dps": 12540.154223752428,
-        "predicted_dps": 13620.01632833623
+        "true_dps": 13688.182957326726,
+        "predicted_dps": 15531.456294044114
       },
       {
         "cr": 2,
         "cd": 10,
         "atk_pct": 12,
-        "true_dps": 12477.89646416645,
-        "predicted_dps": 13958.003140518898
+        "true_dps": 13617.38576630752,
+        "predicted_dps": 15802.724874278574
       },
       {
         "cr": 2,
         "cd": 11,
         "atk_pct": 11,
-        "true_dps": 12414.659000907068,
-        "predicted_dps": 14292.58049707107
+        "true_dps": 13545.568835647486,
+        "predicted_dps": 16068.754748106237
       },
       {
         "cr": 2,
         "cd": 12,
         "atk_pct": 10,
-        "true_dps": 12350.441833974284,
-        "predicted_dps": 14666.568120911477
+        "true_dps": 13472.73216534663,
+        "predicted_dps": 16337.586471682645
       },
       {
         "cr": 2,
         "cd": 13,
         "atk_pct": 9,
-        "true_dps": 12285.2449633681,
-        "predicted_dps": 15037.61732122248
+        "true_dps": 13398.875755404948,
+        "predicted_dps": 16612.20168566776
       },
       {
         "cr": 2,
         "cd": 14,
         "atk_pct": 8,
-        "true_dps": 12219.06838908851,
-        "predicted_dps": 15390.716074732834
+        "true_dps": 13323.999605822437,
+        "predicted_dps": 16891.207572025087
       },
       {
         "cr": 2,
         "cd": 15,
         "atk_pct": 7,
-        "true_dps": 12151.91211113552,
-        "predicted_dps": 15741.814542512062
+        "true_dps": 13248.103716599107,
+        "predicted_dps": 17183.67109889045
       },
       {
         "cr": 2,
         "cd": 16,
         "atk_pct": 6,
-        "true_dps": 12083.77612950913,
-        "predicted_dps": 16094.586394520145
+        "true_dps": 13171.188087734952,
+        "predicted_dps": 17483.790146329855
       },
       {
         "cr": 2,
         "cd": 17,
         "atk_pct": 5,
-        "true_dps": 12014.660444209334,
-        "predicted_dps": 16444.791288108365
+        "true_dps": 13093.25271922997,
+        "predicted_dps": 17774.179599474555
       },
       {
         "cr": 2,
         "cd": 18,
         "atk_pct": 4,
-        "true_dps": 11944.565055236139,
-        "predicted_dps": 16799.629718360364
+        "true_dps": 13014.297611084163,
+        "predicted_dps": 18065.538189370494
       },
       {
         "cr": 2,
         "cd": 19,
         "atk_pct": 3,
-        "true_dps": 11873.489962589541,
-        "predicted_dps": 17171.046026297347
+        "true_dps": 12934.322763297534,
+        "predicted_dps": 18368.443898136324
       },
       {
         "cr": 2,
         "cd": 20,
         "atk_pct": 2,
-        "true_dps": 11801.43516626954,
-        "predicted_dps": 17525.510117670718
+        "true_dps": 12853.328175870078,
+        "predicted_dps": 18699.059234561275
       },
       {
         "cr": 2,
         "cd": 21,
         "atk_pct": 1,
-        "true_dps": 11728.400666276139,
-        "predicted_dps": 17884.66264905529
+        "true_dps": 12771.313848801798,
+        "predicted_dps": 19018.72876326748
       },
       {
         "cr": 2,
         "cd": 22,
         "atk_pct": 0,
-        "true_dps": 11654.386462609335,
-        "predicted_dps": 18258.017652071834
+        "true_dps": 12688.27978209269,
+        "predicted_dps": 19337.405777953412
       },
       {
         "cr": 3,
         "cd": 0,
         "atk_pct": 21,
-        "true_dps": 13048.2419329717,
-        "predicted_dps": 10461.508751173475
+        "true_dps": 14264.995819341233,
+        "predicted_dps": 12889.421168537723
       },
       {
         "cr": 3,
         "cd": 1,
         "atk_pct": 20,
-        "true_dps": 12997.654609189729,
-        "predicted_dps": 10776.767725681344
+        "true_dps": 14206.3459809738,
+        "predicted_dps": 13142.369263062927
       },
       {
         "cr": 3,
         "cd": 2,
         "atk_pct": 19,
-        "true_dps": 12945.990421039476,
-        "predicted_dps": 11106.306903957751
+        "true_dps": 14146.575271761489,
+        "predicted_dps": 13391.07187579131
       },
       {
         "cr": 3,
         "cd": 3,
         "atk_pct": 18,
-        "true_dps": 12893.249368520937,
-        "predicted_dps": 11462.234543648849
+        "true_dps": 14085.683691704304,
+        "predicted_dps": 13639.128669259002
       },
       {
         "cr": 3,
         "cd": 4,
         "atk_pct": 17,
-        "true_dps": 12839.431451634116,
-        "predicted_dps": 11802.617664196367
+        "true_dps": 14023.671240802249,
+        "predicted_dps": 13890.455539721219
       },
       {
         "cr": 3,
         "cd": 5,
         "atk_pct": 16,
-        "true_dps": 12784.536670379008,
-        "predicted_dps": 12117.402618618788
+        "true_dps": 13960.537919055318,
+        "predicted_dps": 14157.93119833887
       },
       {
         "cr": 3,
         "cd": 6,
         "atk_pct": 15,
-        "true_dps": 12728.565024755613,
-        "predicted_dps": 12431.824509572707
+        "true_dps": 13896.28372646351,
+        "predicted_dps": 14424.121582976755
       },
       {
         "cr": 3,
         "cd": 7,
         "atk_pct": 14,
-        "true_dps": 12671.516514763938,
-        "predicted_dps": 12760.978277801587
+        "true_dps": 13830.908663026836,
+        "predicted_dps": 14681.948911722087
       },
       {
         "cr": 3,
         "cd": 8,
         "atk_pct": 13,
-        "true_dps": 12613.391140403975,
-        "predicted_dps": 13090.50876221039
+        "true_dps": 13764.412728745281,
+        "predicted_dps": 14956.03272890204
       },
       {
         "cr": 3,
         "cd": 9,
         "atk_pct": 12,
-        "true_dps": 12554.188901675727,
-        "predicted_dps": 13419.61854096128
+        "true_dps": 13696.795923618856,
+        "predicted_dps": 15229.743063507212
       },
       {
         "cr": 3,
         "cd": 10,
         "atk_pct": 11,
-        "true_dps": 12493.909798579194,
-        "predicted_dps": 13745.741888163328
+        "true_dps": 13628.058247647561,
+        "predicted_dps": 15497.300595877889
       },
       {
         "cr": 3,
         "cd": 11,
         "atk_pct": 10,
-        "true_dps": 12432.55383111438,
-        "predicted_dps": 14075.354571711237
+        "true_dps": 13558.199700831388,
+        "predicted_dps": 15762.927174212971
       },
       {
         "cr": 3,
         "cd": 12,
         "atk_pct": 9,
-        "true_dps": 12370.120999281276,
-        "predicted_dps": 14408.647152459705
+        "true_dps": 13487.220283170345,
+        "predicted_dps": 16028.140216186686
       },
       {
         "cr": 3,
         "cd": 13,
         "atk_pct": 8,
-        "true_dps": 12306.611303079888,
-        "predicted_dps": 14764.903552715989
+        "true_dps": 13415.119994664425,
+        "predicted_dps": 16289.175445653693
       },
       {
         "cr": 3,
         "cd": 14,
         "atk_pct": 7,
-        "true_dps": 12242.024742510215,
-        "predicted_dps": 15117.249260164632
+        "true_dps": 13341.898835313632,
+        "predicted_dps": 16564.965542669153
       },
       {
         "cr": 3,
         "cd": 15,
         "atk_pct": 6,
-        "true_dps": 12176.361317572258,
-        "predicted_dps": 15463.552068548606
+        "true_dps": 13267.55680511797,
+        "predicted_dps": 16854.29425501517
       },
       {
         "cr": 3,
         "cd": 16,
         "atk_pct": 5,
-        "true_dps": 12109.621028266018,
-        "predicted_dps": 15809.11841848101
+        "true_dps": 13192.09390407743,
+        "predicted_dps": 17150.516253804126
       },
       {
         "cr": 3,
         "cd": 17,
         "atk_pct": 4,
-        "true_dps": 12041.803874591493,
-        "predicted_dps": 16157.363093229198
+        "true_dps": 13115.510132192017,
+        "predicted_dps": 17449.69968269415
       },
       {
         "cr": 3,
         "cd": 18,
         "atk_pct": 3,
-        "true_dps": 11972.90985654868,
-        "predicted_dps": 16518.43892536488
+        "true_dps": 13037.805489461733,
+        "predicted_dps": 17749.118462363178
       },
       {
         "cr": 3,
         "cd": 19,
         "atk_pct": 2,
-        "true_dps": 11902.938974137584,
-        "predicted_dps": 16887.959370057288
+        "true_dps": 12958.979975886572,
+        "predicted_dps": 18055.09208603645
       },
       {
         "cr": 3,
         "cd": 20,
         "atk_pct": 1,
-        "true_dps": 11831.891227358201,
-        "predicted_dps": 17256.229073624127
+        "true_dps": 12879.033591466541,
+        "predicted_dps": 18385.33166061992
       },
       {
         "cr": 3,
         "cd": 21,
         "atk_pct": 0,
-        "true_dps": 11759.766616210536,
-        "predicted_dps": 17626.81773252579
+        "true_dps": 12797.966336201633,
+        "predicted_dps": 18707.847077409468
       },
       {
         "cr": 4,
         "cd": 0,
         "atk_pct": 20,
-        "true_dps": 13038.11277369972,
-        "predicted_dps": 10272.362773901532
+        "true_dps": 14248.457483937324,
+        "predicted_dps": 12637.22042366046
       },
       {
         "cr": 4,
         "cd": 1,
         "atk_pct": 19,
-        "true_dps": 12990.28139196626,
-        "predicted_dps": 10587.205827078815
+        "true_dps": 14192.676210250183,
+        "predicted_dps": 12885.57468228442
       },
       {
         "cr": 4,
         "cd": 2,
         "atk_pct": 18,
-        "true_dps": 12941.275985169636,
-        "predicted_dps": 10905.815965449656
+        "true_dps": 14135.672934514128,
+        "predicted_dps": 13133.631475752112
       },
       {
         "cr": 4,
         "cd": 3,
         "atk_pct": 17,
-        "true_dps": 12891.096553309844,
-        "predicted_dps": 11244.9547422641
+        "true_dps": 14077.447656729144,
+        "predicted_dps": 13381.383947045848
       },
       {
         "cr": 4,
         "cd": 4,
         "atk_pct": 16,
-        "true_dps": 12839.74309638688,
-        "predicted_dps": 11597.559347105556
+        "true_dps": 14018.00037689524,
+        "predicted_dps": 13626.656875582754
       },
       {
         "cr": 4,
         "cd": 5,
         "atk_pct": 15,
-        "true_dps": 12787.21561440075,
-        "predicted_dps": 11930.828132049377
+        "true_dps": 13957.331095012416,
+        "predicted_dps": 13871.546615106547
       },
       {
         "cr": 4,
         "cd": 6,
         "atk_pct": 14,
-        "true_dps": 12733.514107351453,
-        "predicted_dps": 12244.878290620403
+        "true_dps": 13895.439811080665,
+        "predicted_dps": 14132.642444151157
       },
       {
         "cr": 4,
         "cd": 7,
         "atk_pct": 13,
-        "true_dps": 12678.638575238987,
-        "predicted_dps": 12563.569603758606
+        "true_dps": 13832.326525099998,
+        "predicted_dps": 14392.99127047043
       },
       {
         "cr": 4,
         "cd": 8,
         "atk_pct": 12,
-        "true_dps": 12622.589018063356,
-        "predicted_dps": 12892.679382509496
+        "true_dps": 13767.991237070402,
+        "predicted_dps": 14654.319498365141
       },
       {
         "cr": 4,
         "cd": 9,
         "atk_pct": 11,
-        "true_dps": 12565.365435824555,
-        "predicted_dps": 13221.358037202179
+        "true_dps": 13702.43394699189,
+        "predicted_dps": 14925.84644364954
       },
       {
         "cr": 4,
         "cd": 10,
         "atk_pct": 10,
-        "true_dps": 12506.967828522587,
-        "predicted_dps": 13546.786651192251
+        "true_dps": 13635.654654864453,
+        "predicted_dps": 15191.473021984622
       },
       {
         "cr": 4,
         "cd": 11,
         "atk_pct": 9,
-        "true_dps": 12447.396196157453,
-        "predicted_dps": 13865.055541340364
+        "true_dps": 13567.653360688098,
+        "predicted_dps": 15456.686063958337
       },
       {
         "cr": 4,
         "cd": 12,
         "atk_pct": 8,
-        "true_dps": 12386.650538729147,
-        "predicted_dps": 14191.597415992648
+        "true_dps": 13498.430064462815,
+        "predicted_dps": 15721.474933611204
       },
       {
         "cr": 4,
         "cd": 13,
         "atk_pct": 7,
-        "true_dps": 12324.730856237677,
-        "predicted_dps": 14510.973516355147
+        "true_dps": 13427.984766188609,
+        "predicted_dps": 15985.82857930464
       },
       {
         "cr": 4,
         "cd": 14,
         "atk_pct": 6,
-        "true_dps": 12261.637148683038,
-        "predicted_dps": 14843.065175293732
+        "true_dps": 13356.317465865488,
+        "predicted_dps": 16239.083873998205
       },
       {
         "cr": 4,
         "cd": 15,
         "atk_pct": 5,
-        "true_dps": 12197.369416065229,
-        "predicted_dps": 15188.631525226134
+        "true_dps": 13283.428163493438,
+        "predicted_dps": 16527.160708204523
       },
       {
         "cr": 4,
         "cd": 16,
         "atk_pct": 4,
-        "true_dps": 12131.927658384257,
-        "predicted_dps": 15530.902920365745
+        "true_dps": 13209.316859072467,
+        "predicted_dps": 16816.76829466999
       },
       {
         "cr": 4,
         "cd": 17,
         "atk_pct": 3,
-        "true_dps": 12065.311875640115,
-        "predicted_dps": 15871.986622171853
+        "true_dps": 13133.983552602578,
+        "predicted_dps": 17115.464626290683
       },
       {
         "cr": 4,
         "cd": 18,
         "atk_pct": 2,
-        "true_dps": 11997.522067832804,
-        "predicted_dps": 16235.086842585999
+        "true_dps": 13057.428244083761,
+        "predicted_dps": 17423.52179280449
       },
       {
         "cr": 4,
         "cd": 19,
         "atk_pct": 1,
-        "true_dps": 11928.558234962326,
-        "predicted_dps": 16604.014139065795
+        "true_dps": 12979.650933516024,
+        "predicted_dps": 17732.96678253096
       },
       {
         "cr": 4,
         "cd": 20,
         "atk_pct": 0,
-        "true_dps": 11858.420377028679,
-        "predicted_dps": 16972.331282319643
+        "true_dps": 12900.651620899365,
+        "predicted_dps": 18071.21755209092
       },
       {
         "cr": 5,
         "cd": 0,
         "atk_pct": 19,
-        "true_dps": 13025.999916907216,
-        "predicted_dps": 10082.800875299003
+        "true_dps": 14229.854386450745,
+        "predicted_dps": 12380.077488777528
       },
       {
         "cr": 5,
         "cd": 1,
         "atk_pct": 18,
-        "true_dps": 12980.827316527388,
-        "predicted_dps": 10397.218528784371
+        "true_dps": 14176.840546239864,
+        "predicted_dps": 12628.134282245222
       },
       {
         "cr": 5,
         "cd": 2,
         "atk_pct": 17,
-        "true_dps": 12934.383530389505,
-        "predicted_dps": 10714.347774775852
+        "true_dps": 14122.503572776006,
+        "predicted_dps": 12874.567394055455
       },
       {
         "cr": 5,
         "cd": 3,
         "atk_pct": 16,
-        "true_dps": 12886.668558493573,
-        "predicted_dps": 11053.038669071495
+        "true_dps": 14066.843466059177,
+        "predicted_dps": 13119.787743945768
       },
       {
         "cr": 5,
         "cd": 4,
         "atk_pct": 15,
-        "true_dps": 12837.682400839589,
-        "predicted_dps": 11391.271112869148
+        "true_dps": 14009.860226089379,
+        "predicted_dps": 13364.677483469723
       },
       {
         "cr": 5,
         "cd": 5,
         "atk_pct": 14,
-        "true_dps": 12787.425057427556,
-        "predicted_dps": 11732.98038151105
+        "true_dps": 13951.553852866611,
+        "predicted_dps": 13609.228718599943
       },
       {
         "cr": 5,
         "cd": 6,
         "atk_pct": 13,
-        "true_dps": 12735.896528257468,
-        "predicted_dps": 12059.79377432205
+        "true_dps": 13891.924346390868,
+        "predicted_dps": 13853.433269159288
       },
       {
         "cr": 5,
         "cd": 7,
         "atk_pct": 12,
-        "true_dps": 12683.096813329334,
-        "predicted_dps": 12371.924070374278
+        "true_dps": 13830.971706662158,
+        "predicted_dps": 14105.825621845494
       },
       {
         "cr": 5,
         "cd": 8,
         "atk_pct": 11,
-        "true_dps": 12629.02591264315,
-        "predicted_dps": 12694.418878750395
+        "true_dps": 13768.695933680476,
+        "predicted_dps": 14352.223536290689
       },
       {
         "cr": 5,
         "cd": 9,
         "atk_pct": 10,
-        "true_dps": 12573.683826198914,
-        "predicted_dps": 13022.655599123882
+        "true_dps": 13705.097027445823,
+        "predicted_dps": 14620.018869756275
       },
       {
         "cr": 5,
         "cd": 10,
         "atk_pct": 9,
-        "true_dps": 12517.070553996627,
-        "predicted_dps": 13347.56424840896
+        "true_dps": 13640.174987958198,
+        "predicted_dps": 14885.231911729988
       },
       {
         "cr": 5,
         "cd": 11,
         "atk_pct": 8,
-        "true_dps": 12459.18609603629,
-        "predicted_dps": 13665.392750010264
+        "true_dps": 13573.929815217602,
+        "predicted_dps": 15150.020781382855
       },
       {
         "cr": 5,
         "cd": 12,
         "atk_pct": 7,
-        "true_dps": 12400.0304523179,
-        "predicted_dps": 13982.712568301986
+        "true_dps": 13506.361509224038,
+        "predicted_dps": 15414.374427076293
       },
       {
         "cr": 5,
         "cd": 13,
         "atk_pct": 6,
-        "true_dps": 12339.603622841465,
-        "predicted_dps": 14281.04877091521
+        "true_dps": 13437.470069977502,
+        "predicted_dps": 15678.281359545395
       },
       {
         "cr": 5,
         "cd": 14,
         "atk_pct": 5,
-        "true_dps": 12277.905607606974,
-        "predicted_dps": 14581.236567985015
+        "true_dps": 13367.255497477992,
+        "predicted_dps": 15941.729628483814
       },
       {
         "cr": 5,
         "cd": 15,
         "atk_pct": 4,
-        "true_dps": 12214.936406614434,
-        "predicted_dps": 14909.743711174024
+        "true_dps": 13295.717791725512,
+        "predicted_dps": 16199.563273002268
       },
       {
         "cr": 5,
         "cd": 16,
         "atk_pct": 3,
-        "true_dps": 12150.696019863843,
-        "predicted_dps": 15250.827412980132
+        "true_dps": 13222.856952720065,
+        "predicted_dps": 16487.499815258376
       },
       {
         "cr": 5,
         "cd": 17,
         "atk_pct": 2,
-        "true_dps": 12085.184447355203,
-        "predicted_dps": 15591.106890975241
+        "true_dps": 13148.672980461643,
+        "predicted_dps": 16780.728897201076
       },
       {
         "cr": 5,
         "cd": 18,
         "atk_pct": 1,
-        "true_dps": 12018.40168908851,
-        "predicted_dps": 15951.141611594507
+        "true_dps": 13073.165874950251,
+        "predicted_dps": 17078.409732481974
       },
       {
         "cr": 5,
         "cd": 19,
         "atk_pct": 0,
-        "true_dps": 11950.347745063767,
-        "predicted_dps": 16319.458754848352
+        "true_dps": 12996.335636185886,
+        "predicted_dps": 17402.127643757616
       },
       {
         "cr": 6,
         "cd": 0,
         "atk_pct": 18,
-        "true_dps": 13011.903362594194,
-        "predicted_dps": 9890.613568688557
+        "true_dps": 14209.186526881515,
+        "predicted_dps": 12122.544545930114
       },
       {
         "cr": 6,
         "cd": 1,
         "atk_pct": 17,
-        "true_dps": 12969.292382873105,
-        "predicted_dps": 10206.796024697534
+        "true_dps": 14158.838988942829,
+        "predicted_dps": 12367.69826241863
       },
       {
         "cr": 6,
         "cd": 2,
         "atk_pct": 16,
-        "true_dps": 12925.31305669908,
-        "predicted_dps": 10522.431701583246
+        "true_dps": 14107.067186547125,
+        "predicted_dps": 12612.918612308944
       },
       {
         "cr": 6,
         "cd": 3,
         "atk_pct": 15,
-        "true_dps": 12879.965384072128,
-        "predicted_dps": 10860.664145380902
+        "true_dps": 14053.871119694402,
+        "predicted_dps": 12857.808351832899
       },
       {
         "cr": 6,
         "cd": 4,
         "atk_pct": 14,
-        "true_dps": 12833.249364992243,
-        "predicted_dps": 11198.42719219748
+        "true_dps": 13999.250788384661,
+        "predicted_dps": 13102.359586963117
       },
       {
         "cr": 6,
         "cd": 5,
         "atk_pct": 13,
-        "true_dps": 12785.164999459419,
-        "predicted_dps": 11535.709498752001
+        "true_dps": 13943.206192617898,
+        "predicted_dps": 13346.564137522464
       },
       {
         "cr": 6,
         "cd": 6,
         "atk_pct": 12,
-        "true_dps": 12735.712287473667,
-        "predicted_dps": 11872.499305552788
+        "true_dps": 13885.737332394117,
+        "predicted_dps": 13590.41352318456
       },
       {
         "cr": 6,
         "cd": 7,
         "atk_pct": 11,
-        "true_dps": 12684.891229034978,
-        "predicted_dps": 12189.17423306223
+        "true_dps": 13826.844207713317,
+        "predicted_dps": 13833.898948607579
       },
       {
         "cr": 6,
         "cd": 8,
         "atk_pct": 10,
-        "true_dps": 12632.701824143356,
-        "predicted_dps": 12501.06988314261
+        "true_dps": 13766.526818575496,
+        "predicted_dps": 14063.682182597295
       },
       {
         "cr": 6,
         "cd": 9,
         "atk_pct": 9,
-        "true_dps": 12579.144072798801,
-        "predicted_dps": 12827.333293320955
+        "true_dps": 13704.785164980654,
+        "predicted_dps": 14313.777759501641
       },
       {
         "cr": 6,
         "cd": 10,
         "atk_pct": 8,
-        "true_dps": 12524.217975001313,
-        "predicted_dps": 13150.21716930958
+        "true_dps": 13641.619246928793,
+        "predicted_dps": 14578.566629154508
       },
       {
         "cr": 6,
         "cd": 11,
         "atk_pct": 7,
-        "true_dps": 12467.923530750892,
-        "predicted_dps": 13466.091982300128
+        "true_dps": 13577.029064419914,
+        "predicted_dps": 14842.920274847944
       },
       {
         "cr": 6,
         "cd": 12,
         "atk_pct": 6,
-        "true_dps": 12410.260740047535,
-        "predicted_dps": 13777.342207859776
+        "true_dps": 13511.014617454015,
+        "predicted_dps": 15106.827207317046
       },
       {
         "cr": 6,
         "cd": 13,
         "atk_pct": 5,
-        "true_dps": 12351.229602891246,
-        "predicted_dps": 14058.695293741597
+        "true_dps": 13443.575906031094,
+        "predicted_dps": 15370.275476255467
       },
       {
         "cr": 6,
         "cd": 14,
         "atk_pct": 4,
-        "true_dps": 12290.830119282025,
-        "predicted_dps": 14342.96537644749
+        "true_dps": 13374.712930151154,
+        "predicted_dps": 15633.252645313047
       },
       {
         "cr": 6,
         "cd": 15,
         "atk_pct": 3,
-        "true_dps": 12229.062289219868,
-        "predicted_dps": 14642.89819625387
+        "true_dps": 13304.425689814198,
+        "predicted_dps": 15902.308787156388
       },
       {
         "cr": 6,
         "cd": 16,
         "atk_pct": 2,
-        "true_dps": 12165.926112704783,
-        "predicted_dps": 14974.100298854666
+        "true_dps": 13232.714185020219,
+        "predicted_dps": 16160.831740768122
       },
       {
         "cr": 6,
         "cd": 17,
         "atk_pct": 1,
-        "true_dps": 12101.421589736758,
-        "predicted_dps": 15311.819783378105
+        "true_dps": 13159.57841576922,
+        "predicted_dps": 16445.878666172735
       },
       {
         "cr": 6,
         "cd": 18,
         "atk_pct": 0,
-        "true_dps": 12035.548720315803,
-        "predicted_dps": 15666.586227377062
+        "true_dps": 13085.018382061202,
+        "predicted_dps": 16742.629596564733
       },
       {
         "cr": 7,
         "cd": 0,
         "atk_pct": 17,
-        "true_dps": 12995.823110760639,
-        "predicted_dps": 9705.828169699891
+        "true_dps": 14186.453905229613,
+        "predicted_dps": 11862.226157927045
       },
       {
         "cr": 7,
         "cd": 1,
         "atk_pct": 16,
-        "true_dps": 12955.676591003414,
-        "predicted_dps": 10015.927815755975
+        "true_dps": 14138.671538359085,
+        "predicted_dps": 12106.902432513969
       },
       {
         "cr": 7,
         "cd": 2,
         "atk_pct": 15,
-        "true_dps": 12914.06456409837,
-        "predicted_dps": 10330.057177892653
+        "true_dps": 14089.363775827482,
+        "predicted_dps": 12351.248396132329
       },
       {
         "cr": 7,
         "cd": 3,
         "atk_pct": 14,
-        "true_dps": 12870.987030045513,
-        "predicted_dps": 10667.820224709234
+        "true_dps": 14038.530617634819,
+        "predicted_dps": 12595.490455326295
       },
       {
         "cr": 7,
         "cd": 4,
         "atk_pct": 13,
-        "true_dps": 12826.443988844836,
-        "predicted_dps": 11005.102531263754
+        "true_dps": 13986.172063781085,
+        "predicted_dps": 12839.695005885638
       },
       {
         "cr": 7,
         "cd": 5,
         "atk_pct": 12,
-        "true_dps": 12780.435440496343,
-        "predicted_dps": 11341.89233806454
+        "true_dps": 13932.28811426628,
+        "predicted_dps": 13083.544391547735
       },
       {
         "cr": 7,
         "cd": 6,
         "atk_pct": 11,
-        "true_dps": 12732.961385000039,
-        "predicted_dps": 11678.177448794566
+        "true_dps": 13876.878769090412,
+        "predicted_dps": 13327.029816970753
       },
       {
         "cr": 7,
         "cd": 7,
         "atk_pct": 10,
-        "true_dps": 12684.021822355915,
-        "predicted_dps": 12013.945208404453
+        "true_dps": 13819.94402825347,
+        "predicted_dps": 13570.142155999245
       },
       {
         "cr": 7,
         "cd": 8,
         "atk_pct": 9,
-        "true_dps": 12633.616752563978,
-        "predicted_dps": 12315.766668519984
+        "true_dps": 13761.483891755464,
+        "predicted_dps": 13802.548092541563
       },
       {
         "cr": 7,
         "cd": 9,
         "atk_pct": 8,
-        "true_dps": 12581.746175624216,
-        "predicted_dps": 12633.158772886738
+        "true_dps": 13701.498359596384,
+        "predicted_dps": 14017.674021253635
       },
       {
         "cr": 7,
         "cd": 10,
         "atk_pct": 7,
-        "true_dps": 12528.410091536645,
-        "predicted_dps": 12955.537939354524
+        "true_dps": 13639.987431776239,
+        "predicted_dps": 14271.466122619597
       },
       {
         "cr": 7,
         "cd": 11,
         "atk_pct": 6,
-        "true_dps": 12473.608500301256,
-        "predicted_dps": 13269.114942208367
+        "true_dps": 13576.951108295027,
+        "predicted_dps": 14535.3730550887
       },
       {
         "cr": 7,
         "cd": 12,
         "atk_pct": 5,
-        "true_dps": 12417.341401918049,
-        "predicted_dps": 13566.531273203194
+        "true_dps": 13512.389389152744,
+        "predicted_dps": 14798.821324027118
       },
       {
         "cr": 7,
         "cd": 13,
         "atk_pct": 4,
-        "true_dps": 12359.60879638703,
-        "predicted_dps": 13843.94626587277
+        "true_dps": 13446.302274349393,
+        "predicted_dps": 15061.798493084698
       },
       {
         "cr": 7,
         "cd": 14,
         "atk_pct": 3,
-        "true_dps": 12300.410683708193,
-        "predicted_dps": 14119.781206228361
+        "true_dps": 13378.689763884975,
+        "predicted_dps": 15324.291613146908
       },
       {
         "cr": 7,
         "cd": 15,
         "atk_pct": 2,
-        "true_dps": 12239.747063881538,
-        "predicted_dps": 14398.020194187407
+        "true_dps": 13309.551857759488,
+        "predicted_dps": 15592.323465269525
       },
       {
         "cr": 7,
         "cd": 16,
         "atk_pct": 1,
-        "true_dps": 12177.617936907067,
-        "predicted_dps": 14709.16734261487
+        "true_dps": 13238.88855597293,
+        "predicted_dps": 15863.79733271033
       },
       {
         "cr": 7,
         "cd": 17,
         "atk_pct": 0,
-        "true_dps": 12114.023302784779,
-        "predicted_dps": 15039.246106437871
+        "true_dps": 13166.699858525306,
+        "predicted_dps": 16120.605743663242
       },
       {
         "cr": 8,
         "cd": 0,
         "atk_pct": 16,
-        "true_dps": 12977.759161406559,
-        "predicted_dps": 9524.406341606864
+        "true_dps": 14161.656521495051,
+        "predicted_dps": 11601.585073124133
       },
       {
         "cr": 8,
         "cd": 1,
         "atk_pct": 15,
-        "true_dps": 12939.979940918314,
-        "predicted_dps": 9822.161570905131
+        "true_dps": 14116.338194488628,
+        "predicted_dps": 11845.931036742495
       },
       {
         "cr": 8,
         "cd": 2,
         "atk_pct": 14,
-        "true_dps": 12900.638052587366,
-        "predicted_dps": 10143.812430436872
+        "true_dps": 14069.393340617085,
+        "predicted_dps": 12089.938802513676
       },
       {
         "cr": 8,
         "cd": 3,
         "atk_pct": 13,
-        "true_dps": 12859.733496413719,
-        "predicted_dps": 10474.495563775505
+        "true_dps": 14020.821959880426,
+        "predicted_dps": 12333.600197668435
       },
       {
         "cr": 8,
         "cd": 4,
         "atk_pct": 12,
-        "true_dps": 12817.266272397375,
-        "predicted_dps": 10811.285370576292
+        "true_dps": 13970.624052278654,
+        "predicted_dps": 12576.906749560101
       },
       {
         "cr": 8,
         "cd": 5,
         "atk_pct": 11,
-        "true_dps": 12773.236380538334,
-        "predicted_dps": 11147.570481306317
+        "true_dps": 13918.79961781176,
+        "predicted_dps": 12820.160685333929
       },
       {
         "cr": 8,
         "cd": 6,
         "atk_pct": 10,
-        "true_dps": 12727.643820836589,
-        "predicted_dps": 11483.338240916204
+        "true_dps": 13865.348656479748,
+        "predicted_dps": 13063.27302436242
       },
       {
         "cr": 8,
         "cd": 7,
         "atk_pct": 9,
-        "true_dps": 12680.488593292146,
-        "predicted_dps": 11818.575512326475
+        "true_dps": 13810.271168282621,
+        "predicted_dps": 13305.468962966033
       },
       {
         "cr": 8,
         "cd": 8,
         "atk_pct": 8,
-        "true_dps": 12631.770697905005,
-        "predicted_dps": 12153.268651631724
+        "true_dps": 13753.567153220378,
+        "predicted_dps": 13537.984577634807
       },
       {
         "cr": 8,
         "cd": 9,
         "atk_pct": 7,
-        "true_dps": 12581.490134675165,
-        "predicted_dps": 12450.848775467328
+        "true_dps": 13695.236611293016,
+        "predicted_dps": 13755.821712418052
       },
       {
         "cr": 8,
         "cd": 10,
         "atk_pct": 6,
-        "true_dps": 12529.646903602626,
-        "predicted_dps": 12758.05546690421
+        "true_dps": 13635.279542500539,
+        "predicted_dps": 13981.601009121445
       },
       {
         "cr": 8,
         "cd": 11,
         "atk_pct": 5,
-        "true_dps": 12476.241004687385,
-        "predicted_dps": 13070.786508985322
+        "true_dps": 13573.695946842938,
+        "predicted_dps": 14227.367171798769
       },
       {
         "cr": 8,
         "cd": 12,
         "atk_pct": 4,
-        "true_dps": 12421.272437929447,
-        "predicted_dps": 13353.156091604302
+        "true_dps": 13510.485824320227,
+        "predicted_dps": 14490.34434085635
       },
       {
         "cr": 8,
         "cd": 13,
         "atk_pct": 3,
-        "true_dps": 12364.74120332881,
-        "predicted_dps": 13629.018656134207
+        "true_dps": 13445.649174932396,
+        "predicted_dps": 14752.83746091856
       },
       {
         "cr": 8,
         "cd": 14,
         "atk_pct": 2,
-        "true_dps": 12306.647300885474,
-        "predicted_dps": 13904.331928393918
+        "true_dps": 13379.18599867945,
+        "predicted_dps": 15014.833041524089
       },
       {
         "cr": 8,
         "cd": 15,
         "atk_pct": 1,
-        "true_dps": 12246.99073059944,
-        "predicted_dps": 14179.108788177862
+        "true_dps": 13311.096295561387,
+        "predicted_dps": 15279.77142398878
       },
       {
         "cr": 8,
         "cd": 16,
         "atk_pct": 0,
-        "true_dps": 12185.771492470702,
-        "predicted_dps": 14465.011029291538
+        "true_dps": 13241.380065578202,
+        "predicted_dps": 15552.204530340872
       },
       {
         "cr": 9,
         "cd": 0,
         "atk_pct": 15,
-        "true_dps": 12957.71151453196,
-        "predicted_dps": 9358.91878220371
+        "true_dps": 14134.794375677831,
+        "predicted_dps": 11343.175938355302
       },
       {
         "cr": 9,
         "cd": 1,
         "atk_pct": 14,
-        "true_dps": 12922.202432617809,
-        "predicted_dps": 9631.461638674036
+        "true_dps": 14091.838957331463,
+        "predicted_dps": 11584.621443123842
       },
       {
         "cr": 9,
         "cd": 2,
         "atk_pct": 13,
-        "true_dps": 12885.033522166073,
-        "predicted_dps": 9954.607257030557
+        "true_dps": 14047.15588091593,
+        "predicted_dps": 11828.282838278601
       },
       {
         "cr": 9,
         "cd": 3,
         "atk_pct": 12,
-        "true_dps": 12846.204783176758,
-        "predicted_dps": 10280.678403088044
+        "true_dps": 14000.74514643123,
+        "predicted_dps": 12071.58939017027
       },
       {
         "cr": 9,
         "cd": 4,
         "atk_pct": 11,
-        "true_dps": 12805.71621564986,
-        "predicted_dps": 10616.963513818071
+        "true_dps": 13952.606753877364,
+        "predicted_dps": 12314.532311421997
       },
       {
         "cr": 9,
         "cd": 5,
         "atk_pct": 10,
-        "true_dps": 12763.567819585383,
-        "predicted_dps": 10952.731273427955
+        "true_dps": 13902.740703254334,
+        "predicted_dps": 12557.10248414291
       },
       {
         "cr": 9,
         "cd": 6,
         "atk_pct": 9,
-        "true_dps": 12719.759594983321,
-        "predicted_dps": 11287.968544838228
+        "true_dps": 13851.146994562137,
+        "predicted_dps": 12799.290443142176
       },
       {
         "cr": 9,
         "cd": 7,
         "atk_pct": 8,
-        "true_dps": 12674.291541843673,
-        "predicted_dps": 11622.661684143477
+        "true_dps": 13797.82562780077,
+        "predicted_dps": 13037.68365664782
       },
       {
         "cr": 9,
         "cd": 8,
         "atk_pct": 7,
-        "true_dps": 12627.163660166449,
-        "predicted_dps": 11956.194709288691
+        "true_dps": 13742.776602970242,
+        "predicted_dps": 13270.47613967785
       },
       {
         "cr": 9,
         "cd": 9,
         "atk_pct": 6,
-        "true_dps": 12578.375949951642,
-        "predicted_dps": 12287.38183322562
+        "true_dps": 13685.99992007055,
+        "predicted_dps": 13493.537189406603
       },
       {
         "cr": 9,
         "cd": 10,
         "atk_pct": 5,
-        "true_dps": 12527.92841119925,
-        "predicted_dps": 12582.546120741214
+        "true_dps": 13627.495579101686,
+        "predicted_dps": 13707.36602951374
       },
       {
         "cr": 9,
         "cd": 11,
         "atk_pct": 4,
-        "true_dps": 12475.82104390928,
-        "predicted_dps": 12870.62587785061
+        "true_dps": 13567.263580063658,
+        "predicted_dps": 13946.062277035559
       },
       {
         "cr": 9,
         "cd": 12,
         "atk_pct": 3,
-        "true_dps": 12422.053848081725,
-        "predicted_dps": 13138.204639761887
+        "true_dps": 13505.303922956466,
+        "predicted_dps": 14189.281624382664
       },
       {
         "cr": 9,
         "cd": 13,
         "atk_pct": 2,
-        "true_dps": 12366.626823716591,
-        "predicted_dps": 13413.569378299762
+        "true_dps": 13441.616607780108,
+        "predicted_dps": 14443.378889295742
       },
       {
         "cr": 9,
         "cd": 14,
         "atk_pct": 1,
-        "true_dps": 12309.539970813872,
-        "predicted_dps": 13688.34623808371
+        "true_dps": 13376.201634534582,
+        "predicted_dps": 14704.862868034388
       },
       {
         "cr": 9,
         "cd": 15,
         "atk_pct": 0,
-        "true_dps": 12250.79328937357,
-        "predicted_dps": 13962.571306939904
+        "true_dps": 13309.059003219889,
+        "predicted_dps": 14961.606662993432
       },
       {
         "cr": 10,
         "cd": 0,
         "atk_pct": 14,
-        "true_dps": 12935.680170136835,
-        "predicted_dps": 9205.996467850859
+        "true_dps": 14105.867467777949,
+        "predicted_dps": 11115.013076932484
       },
       {
         "cr": 10,
         "cd": 1,
         "atk_pct": 13,
-        "true_dps": 12902.344066101894,
-        "predicted_dps": 9476.538936786976
+        "true_dps": 14065.173826887589,
+        "predicted_dps": 11325.129712490427
       },
       {
         "cr": 10,
         "cd": 2,
         "atk_pct": 12,
-        "true_dps": 12867.250972834488,
-        "predicted_dps": 9778.730733488126
+        "true_dps": 14022.651396724012,
+        "predicted_dps": 11566.272030780436
       },
       {
         "cr": 10,
         "cd": 3,
         "atk_pct": 11,
-        "true_dps": 12830.40089033462,
-        "predicted_dps": 10086.356546329822
+        "true_dps": 13978.300177287225,
+        "predicted_dps": 11809.214952032167
       },
       {
         "cr": 10,
         "cd": 4,
         "atk_pct": 10,
-        "true_dps": 12791.793818602288,
-        "predicted_dps": 10422.12430593971
+        "true_dps": 13932.12016857722,
+        "predicted_dps": 12051.785124753076
       },
       {
         "cr": 10,
         "cd": 5,
         "atk_pct": 9,
-        "true_dps": 12751.429757637492,
-        "predicted_dps": 10757.361577349977
+        "true_dps": 13884.111370594,
+        "predicted_dps": 12293.973083752342
       },
       {
         "cr": 10,
         "cd": 6,
         "atk_pct": 8,
-        "true_dps": 12709.308707440223,
-        "predicted_dps": 11092.05471665523
+        "true_dps": 13834.273783337565,
+        "predicted_dps": 12535.768998673953
       },
       {
         "cr": 10,
         "cd": 7,
         "atk_pct": 7,
-        "true_dps": 12665.430668010496,
-        "predicted_dps": 11425.113967936879
+        "true_dps": 13782.607406807914,
+        "predicted_dps": 12770.110253091416
       },
       {
         "cr": 10,
         "cd": 8,
         "atk_pct": 6,
-        "true_dps": 12619.795639348304,
-        "predicted_dps": 11756.608320504947
+        "true_dps": 13729.112241005054,
+        "predicted_dps": 13002.628478831317
       },
       {
         "cr": 10,
         "cd": 9,
         "atk_pct": 5,
-        "true_dps": 12572.403621453645,
-        "predicted_dps": 12086.53095539253
+        "true_dps": 13673.788285928973,
+        "predicted_dps": 13230.808889786103
       },
       {
         "cr": 10,
         "cd": 10,
         "atk_pct": 4,
-        "true_dps": 12523.254614326523,
-        "predicted_dps": 12408.509182202097
+        "true_dps": 13616.635541579682,
+        "predicted_dps": 13444.181920582803
       },
       {
         "cr": 10,
         "cd": 11,
         "atk_pct": 3,
-        "true_dps": 12472.348617966936,
-        "predicted_dps": 12681.51068122661
+        "true_dps": 13557.654007957177,
+        "predicted_dps": 13665.972435624431
       },
       {
         "cr": 10,
         "cd": 12,
         "atk_pct": 2,
-        "true_dps": 12419.685632374883,
-        "predicted_dps": 12942.154596364499
+        "true_dps": 13496.843685061454,
+        "predicted_dps": 13908.770261830756
       },
       {
         "cr": 10,
         "cd": 13,
         "atk_pct": 1,
-        "true_dps": 12365.265657550366,
-        "predicted_dps": 13202.31191532141
+        "true_dps": 13434.204572892519,
+        "predicted_dps": 14150.021931958881
       },
       {
         "cr": 10,
         "cd": 14,
         "atk_pct": 0,
-        "true_dps": 12309.088693493384,
-        "predicted_dps": 13471.80875684575
+        "true_dps": 13369.736671450366,
+        "predicted_dps": 14387.145443239595
       },
       {
         "cr": 11,
         "cd": 0,
         "atk_pct": 13,
-        "true_dps": 12911.665128221179,
-        "predicted_dps": 9052.709532869807
+        "true_dps": 14074.875797795405,
+        "predicted_dps": 10896.081414231023
       },
       {
         "cr": 11,
         "cd": 1,
         "atk_pct": 12,
-        "true_dps": 12880.40484137057,
-        "predicted_dps": 9323.822303022156
+        "true_dps": 14036.342803157,
+        "predicted_dps": 11098.142827484957
       },
       {
         "cr": 11,
         "cd": 2,
         "atk_pct": 11,
-        "true_dps": 12847.290404592615,
-        "predicted_dps": 9620.277007589812
+        "true_dps": 13995.87988804134,
+        "predicted_dps": 11307.026567635628
       },
       {
         "cr": 11,
         "cd": 3,
         "atk_pct": 10,
-        "true_dps": 12812.32181788731,
-        "predicted_dps": 9922.900839020713
+        "true_dps": 13953.487052448409,
+        "predicted_dps": 11546.467765363246
       },
       {
         "cr": 11,
         "cd": 4,
         "atk_pct": 9,
-        "true_dps": 12775.499081254658,
-        "predicted_dps": 10242.028658963729
+        "true_dps": 13909.164296378218,
+        "predicted_dps": 11788.655724362508
       },
       {
         "cr": 11,
         "cd": 5,
         "atk_pct": 8,
-        "true_dps": 12736.822194694656,
-        "predicted_dps": 10561.44774916698
+        "true_dps": 13862.91161983076,
+        "predicted_dps": 12030.45163928412
       },
       {
         "cr": 11,
         "cd": 6,
         "atk_pct": 7,
-        "true_dps": 12696.29115820731,
-        "predicted_dps": 10894.033226585063
+        "true_dps": 13814.729022806041,
+        "predicted_dps": 12268.634194807859
       },
       {
         "cr": 11,
         "cd": 7,
         "atk_pct": 6,
-        "true_dps": 12653.905971792616,
-        "predicted_dps": 11225.527579153135
+        "true_dps": 13764.616505304064,
+        "predicted_dps": 12502.496909095891
       },
       {
         "cr": 11,
         "cd": 8,
         "atk_pct": 5,
-        "true_dps": 12609.66663545057,
-        "predicted_dps": 11554.773676989036
+        "true_dps": 13712.574067324816,
+        "predicted_dps": 12735.271163032592
       },
       {
         "cr": 11,
         "cd": 9,
         "atk_pct": 4,
-        "true_dps": 12563.573149181182,
-        "predicted_dps": 11882.050643808008
+        "true_dps": 13658.601708868304,
+        "predicted_dps": 12962.773549863523
       },
       {
         "cr": 11,
         "cd": 10,
         "atk_pct": 3,
-        "true_dps": 12515.625512984443,
-        "predicted_dps": 12205.657601316916
+        "true_dps": 13602.699429934533,
+        "predicted_dps": 13180.546670103964
       },
       {
         "cr": 11,
         "cd": 11,
         "atk_pct": 2,
-        "true_dps": 12465.823726860357,
-        "predicted_dps": 12491.922263500075
+        "true_dps": 13544.8672305235,
+        "predicted_dps": 13392.952775449554
       },
       {
         "cr": 11,
         "cd": 12,
         "atk_pct": 1,
-        "true_dps": 12414.167790808922,
-        "predicted_dps": 12752.079582456989
+        "true_dps": 13485.1051106352,
+        "predicted_dps": 13624.950056379967
       },
       {
         "cr": 11,
         "cd": 13,
         "atk_pct": 0,
-        "true_dps": 12360.657704830142,
-        "predicted_dps": 13011.73635496826
+        "true_dps": 13423.413070269635,
+        "predicted_dps": 13861.927605020312
       },
       {
         "cr": 12,
         "cd": 0,
         "atk_pct": 12,
-        "true_dps": 12885.666388785005,
-        "predicted_dps": 8918.029818358002
+        "true_dps": 14041.8193657302,
+        "predicted_dps": 10678.013307137582
       },
       {
         "cr": 12,
         "cd": 1,
         "atk_pct": 11,
-        "true_dps": 12856.384758423843,
-        "predicted_dps": 9170.042402477717
+        "true_dps": 14005.345886139708,
+        "predicted_dps": 10878.607199505883
       },
       {
         "cr": 12,
         "cd": 2,
         "atk_pct": 10,
-        "true_dps": 12825.151817440452,
-        "predicted_dps": 9449.089223953273
+        "true_dps": 13966.841354867905,
+        "predicted_dps": 11080.049595912553
       },
       {
         "cr": 12,
         "cd": 3,
         "atk_pct": 9,
-        "true_dps": 12791.967565834828,
-        "predicted_dps": 9757.869318358906
+        "true_dps": 13926.30577191479,
+        "predicted_dps": 11287.619714282493
       },
       {
         "cr": 12,
         "cd": 4,
         "atk_pct": 8,
-        "true_dps": 12756.83200360697,
-        "predicted_dps": 10079.035107005995
+        "true_dps": 13883.739137280356,
+        "predicted_dps": 11525.134279894286
       },
       {
         "cr": 12,
         "cd": 5,
         "atk_pct": 7,
-        "true_dps": 12719.745130756888,
-        "predicted_dps": 10394.683115959186
+        "true_dps": 13839.141450964618,
+        "predicted_dps": 11766.527936188066
       },
       {
         "cr": 12,
         "cd": 6,
         "atk_pct": 6,
-        "true_dps": 12680.706947284576,
-        "predicted_dps": 10709.831142273266
+        "true_dps": 13792.512712967567,
+        "predicted_dps": 12001.020850812334
       },
       {
         "cr": 12,
         "cd": 7,
         "atk_pct": 5,
-        "true_dps": 12639.717453190027,
-        "predicted_dps": 11023.016398585547
+        "true_dps": 13743.8529232892,
+        "predicted_dps": 12234.447572067946
       },
       {
         "cr": 12,
         "cd": 8,
         "atk_pct": 4,
-        "true_dps": 12596.776648473253,
-        "predicted_dps": 11350.293365404512
+        "true_dps": 13693.162081929524,
+        "predicted_dps": 12467.426478636142
       },
       {
         "cr": 12,
         "cd": 9,
         "atk_pct": 3,
-        "true_dps": 12551.884533134247,
-        "predicted_dps": 11676.935391399027
+        "true_dps": 13640.440188888537,
+        "predicted_dps": 12694.509431020468
       },
       {
         "cr": 12,
         "cd": 10,
         "atk_pct": 2,
-        "true_dps": 12505.041107173012,
-        "predicted_dps": 11991.468571429456
+        "true_dps": 13585.687244166236,
+        "predicted_dps": 12917.42548014127
       },
       {
         "cr": 12,
         "cd": 11,
         "atk_pct": 1,
-        "true_dps": 12456.24637058954,
-        "predicted_dps": 12276.889074199506
+        "true_dps": 13528.903247762622,
+        "predicted_dps": 13124.236103348696
       },
       {
         "cr": 12,
         "cd": 12,
         "atk_pct": 0,
-        "true_dps": 12405.500323383843,
-        "predicted_dps": 12561.504022103836
+        "true_dps": 13470.088199677695,
+        "predicted_dps": 13336.827352291073
       },
       {
         "cr": 13,
         "cd": 0,
         "atk_pct": 11,
-        "true_dps": 12857.683951828303,
-        "predicted_dps": 8784.950039823521
+        "true_dps": 14006.698171582333,
+        "predicted_dps": 10461.906181926883
       },
       {
         "cr": 13,
         "cd": 1,
         "atk_pct": 10,
-        "true_dps": 12830.283817261708,
-        "predicted_dps": 9034.605989513653
+        "true_dps": 13972.183075835701,
+        "predicted_dps": 10659.465450966247
       },
       {
         "cr": 13,
         "cd": 2,
         "atk_pct": 9,
-        "true_dps": 12800.835211377997,
-        "predicted_dps": 9283.958447453391
+        "true_dps": 13935.535797203709,
+        "predicted_dps": 10859.879329730928
       },
       {
         "cr": 13,
         "cd": 3,
         "atk_pct": 8,
-        "true_dps": 12769.33813417717,
-        "predicted_dps": 9591.967149152417
+        "true_dps": 13896.756335686357,
+        "predicted_dps": 11060.670867665594
       },
       {
         "cr": 13,
         "cd": 4,
         "atk_pct": 7,
-        "true_dps": 12735.792585659232,
-        "predicted_dps": 9912.165111208384
+        "true_dps": 13855.844691283643,
+        "predicted_dps": 11266.724784131307
       },
       {
         "cr": 13,
         "cd": 5,
         "atk_pct": 6,
-        "true_dps": 12700.198565824181,
-        "predicted_dps": 10228.24682324451
+        "true_dps": 13812.800863995571,
+        "predicted_dps": 11499.544792528779
       },
       {
         "cr": 13,
         "cd": 6,
         "atk_pct": 5,
-        "true_dps": 12662.556074672015,
-        "predicted_dps": 10539.915927054175
+        "true_dps": 13767.624853822135,
+        "predicted_dps": 11732.97151378439
       },
       {
         "cr": 13,
         "cd": 7,
         "atk_pct": 4,
-        "true_dps": 12622.865112202737,
-        "predicted_dps": 10851.090851399164
+        "true_dps": 13720.31666076334,
+        "predicted_dps": 11965.950420352588
       },
       {
         "cr": 13,
         "cd": 8,
         "atk_pct": 3,
-        "true_dps": 12581.125678416343,
-        "predicted_dps": 11161.758012776809
+        "true_dps": 13670.876284819182,
+        "predicted_dps": 12198.469203158562
       },
       {
         "cr": 13,
         "cd": 9,
         "atk_pct": 2,
-        "true_dps": 12537.337773312842,
-        "predicted_dps": 11471.903259816634
+        "true_dps": 13619.303725989666,
+        "predicted_dps": 12424.236664870976
       },
       {
         "cr": 13,
         "cd": 10,
         "atk_pct": 1,
-        "true_dps": 12491.501396892221,
-        "predicted_dps": 11774.042637322122
+        "true_dps": 13565.59898427479,
+        "predicted_dps": 12645.516571603666
       },
       {
         "cr": 13,
         "cd": 11,
         "atk_pct": 0,
-        "true_dps": 12443.616549154489,
-        "predicted_dps": 12058.793397805697
+        "true_dps": 13509.762059674547,
+        "predicted_dps": 12853.468706822845
       },
       {
         "cr": 14,
         "cd": 0,
         "atk_pct": 10,
-        "true_dps": 12827.717817351078,
-        "predicted_dps": 8651.574285248227
+        "true_dps": 13969.512215351804,
+        "predicted_dps": 10245.497034146323
       },
       {
         "cr": 14,
         "cd": 1,
         "atk_pct": 9,
-        "true_dps": 12802.102017884163,
-        "predicted_dps": 8900.926743187963
+        "true_dps": 13936.854372244985,
+        "predicted_dps": 10442.746611366936
       },
       {
         "cr": 14,
         "cd": 2,
         "atk_pct": 8,
-        "true_dps": 12774.340586405247,
-        "predicted_dps": 9149.36700992437
+        "true_dps": 13901.963215048754,
+        "predicted_dps": 10639.678531641803
       },
       {
         "cr": 14,
         "cd": 3,
         "atk_pct": 7,
-        "true_dps": 12744.43352291434,
-        "predicted_dps": 9425.799251025572
+        "true_dps": 13864.838743763119,
+        "predicted_dps": 10839.832892814238
       },
       {
         "cr": 14,
         "cd": 4,
         "atk_pct": 6,
-        "true_dps": 12712.380827411436,
-        "predicted_dps": 9742.565889573169
+        "true_dps": 13825.480958388074,
+        "predicted_dps": 11039.939208905067
       },
       {
         "cr": 14,
         "cd": 5,
         "atk_pct": 5,
-        "true_dps": 12678.182499896533,
-        "predicted_dps": 10057.656969163058
+        "true_dps": 13783.889858923616,
+        "predicted_dps": 11238.858454470646
       },
       {
         "cr": 14,
         "cd": 6,
         "atk_pct": 4,
-        "true_dps": 12641.838540369636,
-        "predicted_dps": 10368.831893508046
+        "true_dps": 13740.065445369746,
+        "predicted_dps": 11464.474362069031
       },
       {
         "cr": 14,
         "cd": 7,
         "atk_pct": 3,
-        "true_dps": 12603.34894883074,
-        "predicted_dps": 10679.499054885693
+        "true_dps": 13694.007717726474,
+        "predicted_dps": 11696.993144875009
       },
       {
         "cr": 14,
         "cd": 8,
         "atk_pct": 2,
-        "true_dps": 12562.713725279853,
-        "predicted_dps": 10989.644301925517
+        "true_dps": 13645.71667599379,
+        "predicted_dps": 11925.740514689738
       },
       {
         "cr": 14,
         "cd": 9,
         "atk_pct": 1,
-        "true_dps": 12519.932869716964,
-        "predicted_dps": 11299.24501431604
+        "true_dps": 13595.192320171695,
+        "predicted_dps": 12148.447440043494
       },
       {
         "cr": 14,
         "cd": 10,
         "atk_pct": 0,
-        "true_dps": 12475.006382142079,
-        "predicted_dps": 11574.899859003304
+        "true_dps": 13542.43465026019,
+        "predicted_dps": 12369.151867258157
       },
       {
         "cr": 15,
         "cd": 0,
         "atk_pct": 9,
-        "true_dps": 12795.76798535333,
-        "predicted_dps": 8517.081075901122
+        "true_dps": 13930.261497038613,
+        "predicted_dps": 10028.778194547012
       },
       {
         "cr": 15,
         "cd": 1,
         "atk_pct": 8,
-        "true_dps": 12771.83936029121,
-        "predicted_dps": 8765.570449670637
+        "true_dps": 13899.359775367557,
+        "predicted_dps": 10225.710114821879
       },
       {
         "cr": 15,
         "cd": 2,
         "atk_pct": 7,
-        "true_dps": 12745.66794252221,
-        "predicted_dps": 9013.249156305792
+        "true_dps": 13866.123608403042,
+        "predicted_dps": 10422.316101727516
       },
       {
         "cr": 15,
         "cd": 3,
         "atk_pct": 6,
-        "true_dps": 12717.253732046338,
-        "predicted_dps": 9277.657065686088
+        "true_dps": 13830.552996145076,
+        "predicted_dps": 10618.647843743902
       },
       {
         "cr": 15,
         "cd": 4,
         "atk_pct": 5,
-        "true_dps": 12686.59672886358,
-        "predicted_dps": 9574.228259399873
+        "true_dps": 13792.647938593644,
+        "predicted_dps": 10816.467931586556
       },
       {
         "cr": 15,
         "cd": 5,
         "atk_pct": 4,
-        "true_dps": 12653.696932973948,
-        "predicted_dps": 9885.233332006332
+        "true_dps": 13752.408435748754,
+        "predicted_dps": 11009.269476672234
       },
       {
         "cr": 15,
         "cd": 6,
         "atk_pct": 3,
-        "true_dps": 12618.554344377433,
-        "predicted_dps": 10197.240096994577
+        "true_dps": 13709.834487610411,
+        "predicted_dps": 11207.056533571465
       },
       {
         "cr": 15,
         "cd": 7,
         "atk_pct": 2,
-        "true_dps": 12581.168963074042,
-        "predicted_dps": 10506.908626388367
+        "true_dps": 13664.926094178605,
+        "predicted_dps": 11422.502282156864
       },
       {
         "cr": 15,
         "cd": 8,
         "atk_pct": 1,
-        "true_dps": 12541.540789063769,
-        "predicted_dps": 10815.245544315707
+        "true_dps": 13617.683255453343,
+        "predicted_dps": 11649.256933640481
       },
       {
         "cr": 15,
         "cd": 9,
         "atk_pct": 0,
-        "true_dps": 12499.669822346616,
-        "predicted_dps": 11111.994517024867
+        "true_dps": 13568.105971434623,
+        "predicted_dps": 11872.082735697983
       },
       {
         "cr": 16,
         "cd": 0,
         "atk_pct": 8,
-        "true_dps": 12761.834455835053,
-        "predicted_dps": 8379.05265672316
+        "true_dps": 13888.946016642758,
+        "predicted_dps": 9811.741698001953
       },
       {
         "cr": 16,
         "cd": 1,
         "atk_pct": 7,
-        "true_dps": 12739.495844482848,
-        "predicted_dps": 8624.21964882534
+        "true_dps": 13859.699285203416,
+        "predicted_dps": 10008.347684907592
       },
       {
         "cr": 16,
         "cd": 2,
         "atk_pct": 6,
-        "true_dps": 12714.817279728888,
-        "predicted_dps": 8869.316945066272
+        "true_dps": 13828.016977266574,
+        "predicted_dps": 10204.619134288052
       },
       {
         "cr": 16,
         "cd": 3,
         "atk_pct": 5,
-        "true_dps": 12687.79876157316,
-        "predicted_dps": 9126.842231843479
+        "true_dps": 13793.899092832222,
+        "predicted_dps": 10400.547096719642
       },
       {
         "cr": 16,
         "cd": 4,
         "atk_pct": 4,
-        "true_dps": 12658.440290015671,
-        "predicted_dps": 9415.85706912107
+        "true_dps": 13757.345631900358,
+        "predicted_dps": 10591.518164781824
       },
       {
         "cr": 16,
         "cd": 5,
         "atk_pct": 3,
-        "true_dps": 12626.74186505642,
-        "predicted_dps": 9710.828208049737
+        "true_dps": 13718.356594470992,
+        "predicted_dps": 10782.183122694732
       },
       {
         "cr": 16,
         "cd": 6,
         "atk_pct": 2,
-        "true_dps": 12592.703486695409,
-        "predicted_dps": 10015.266060279771
+        "true_dps": 13676.93198054412,
+        "predicted_dps": 10970.242711769397
       },
       {
         "cr": 16,
         "cd": 7,
         "atk_pct": 1,
-        "true_dps": 12556.325154932634,
-        "predicted_dps": 10323.671917856114
+        "true_dps": 13633.071790119735,
+        "predicted_dps": 11164.410536928099
       },
       {
         "cr": 16,
         "cd": 8,
         "atk_pct": 0,
-        "true_dps": 12517.606869768097,
-        "predicted_dps": 10631.467612504868
+        "true_dps": 13586.776023197845,
+        "predicted_dps": 11374.033224913761
       },
       {
         "cr": 17,
         "cd": 0,
         "atk_pct": 7,
-        "true_dps": 12725.917228796252,
-        "predicted_dps": 8260.542002034423
+        "true_dps": 13845.565774164244,
+        "predicted_dps": 9592.150538893422
       },
       {
         "cr": 17,
         "cd": 1,
         "atk_pct": 6,
-        "true_dps": 12705.071470459085,
-        "predicted_dps": 8498.060280297428
+        "true_dps": 13817.872901752571,
+        "predicted_dps": 9790.618550810228
       },
       {
         "cr": 17,
         "cd": 2,
         "atk_pct": 5,
-        "true_dps": 12681.788598025265,
-        "predicted_dps": 8734.940225551563
+        "true_dps": 13787.643321639342,
+        "predicted_dps": 9986.578679899716
       },
       {
         "cr": 17,
         "cd": 3,
         "atk_pct": 4,
-        "true_dps": 12656.06861149481,
-        "predicted_dps": 8984.9984817468
+        "true_dps": 13754.87703382456,
+        "predicted_dps": 10180.721688747028
       },
       {
         "cr": 17,
         "cd": 4,
         "atk_pct": 3,
-        "true_dps": 12627.911510867705,
-        "predicted_dps": 9260.402869692924
+        "true_dps": 13719.57403830822,
+        "predicted_dps": 10366.118177315322
       },
       {
         "cr": 17,
         "cd": 5,
         "atk_pct": 2,
-        "true_dps": 12597.317296143958,
-        "predicted_dps": 9548.592320682383
+        "true_dps": 13681.734335090323,
+        "predicted_dps": 10551.01811958967
       },
       {
         "cr": 17,
         "cd": 6,
         "atk_pct": 1,
-        "true_dps": 12564.285967323563,
-        "predicted_dps": 9842.627539272808
+        "true_dps": 13641.35792417087,
+        "predicted_dps": 10738.671162294078
       },
       {
         "cr": 17,
         "cd": 7,
         "atk_pct": 0,
-        "true_dps": 12528.817524406522,
-        "predicted_dps": 10138.989422594655
+        "true_dps": 13598.444805549861,
+        "predicted_dps": 10925.884542876296
       },
       {
         "cr": 18,
         "cd": 0,
         "atk_pct": 6,
-        "true_dps": 12688.016304236928,
-        "predicted_dps": 8136.578523388504
+        "true_dps": 13800.120769603069,
+        "predicted_dps": 9375.512724528267
       },
       {
         "cr": 18,
         "cd": 1,
         "atk_pct": 5,
-        "true_dps": 12668.566238219906,
-        "predicted_dps": 8373.458468642639
+        "true_dps": 13773.88062501501,
+        "predicted_dps": 9573.850280908791
       },
       {
         "cr": 18,
         "cd": 2,
         "atk_pct": 4,
-        "true_dps": 12646.58189741136,
-        "predicted_dps": 8609.941472972703
+        "true_dps": 13745.00264152135,
+        "predicted_dps": 9768.04404500668
       },
       {
         "cr": 18,
         "cd": 3,
         "atk_pct": 3,
-        "true_dps": 12622.063281811284,
-        "predicted_dps": 8858.63956134292
+        "true_dps": 13713.486819122088,
+        "predicted_dps": 9955.093496021484
       },
       {
         "cr": 18,
         "cd": 4,
         "atk_pct": 2,
-        "true_dps": 12595.010391419682,
-        "predicted_dps": 9130.623996753933
+        "true_dps": 13679.33315781722,
+        "predicted_dps": 10139.47311758373
       },
       {
         "cr": 18,
         "cd": 5,
         "atk_pct": 1,
-        "true_dps": 12565.423226236551,
-        "predicted_dps": 9417.470029036813
+        "true_dps": 13642.541657606746,
+        "predicted_dps": 10323.400058209263
       },
       {
         "cr": 18,
         "cd": 6,
         "atk_pct": 0,
-        "true_dps": 12533.301786261893,
-        "predicted_dps": 9703.848558565356
+        "true_dps": 13603.112318490665,
+        "predicted_dps": 10507.678937819554
       },
       {
         "cr": 19,
         "cd": 0,
         "atk_pct": 5,
-        "true_dps": 12648.131682157076,
-        "predicted_dps": 8015.477259120181
+        "true_dps": 13752.611002959227,
+        "predicted_dps": 9161.35782488788
       },
       {
         "cr": 19,
         "cd": 1,
         "atk_pct": 4,
-        "true_dps": 12629.980147765325,
-        "predicted_dps": 8248.45971606378
+        "true_dps": 13727.722454990742,
+        "predicted_dps": 9366.664258705452
       },
       {
         "cr": 19,
         "cd": 2,
         "atk_pct": 3,
-        "true_dps": 12609.197177887161,
-        "predicted_dps": 8484.534868761253
+        "true_dps": 13700.094936912603,
+        "predicted_dps": 9548.536869504976
       },
       {
         "cr": 19,
         "cd": 3,
         "atk_pct": 2,
-        "true_dps": 12585.782772522587,
-        "predicted_dps": 8731.858267989493
+        "true_dps": 13669.728448724809,
+        "predicted_dps": 9728.376377957386
       },
       {
         "cr": 19,
         "cd": 4,
         "atk_pct": 1,
-        "true_dps": 12559.736931671603,
-        "predicted_dps": 9000.390650395262
+        "true_dps": 13636.622990427364,
+        "predicted_dps": 9912.477335692993
       },
       {
         "cr": 19,
         "cd": 5,
         "atk_pct": 0,
-        "true_dps": 12531.059655334207,
-        "predicted_dps": 9286.769179923805
+        "true_dps": 13600.778562020263,
+        "predicted_dps": 10095.93088725859
       },
       {
         "cr": 20,
         "cd": 0,
         "atk_pct": 4,
-        "true_dps": 12606.263362556701,
-        "predicted_dps": 7905.507834917618
+        "true_dps": 13703.03647423273,
+        "predicted_dps": 8945.140126260721
       },
       {
         "cr": 20,
         "cd": 1,
         "atk_pct": 3,
-        "true_dps": 12589.313199095333,
-        "predicted_dps": 8131.919909937273
+        "true_dps": 13679.398391679762,
+        "predicted_dps": 9158.762061092853
       },
       {
         "cr": 20,
         "cd": 2,
         "atk_pct": 2,
-        "true_dps": 12569.634439452671,
-        "predicted_dps": 8358.70904607889
+        "true_dps": 13652.920207813097,
+        "predicted_dps": 9337.936142046368
       },
       {
         "cr": 20,
         "cd": 3,
         "atk_pct": 1,
-        "true_dps": 12547.227083628717,
-        "predicted_dps": 8604.64266377567
+        "true_dps": 13623.601922632724,
+        "predicted_dps": 9514.15427140886
       },
       {
         "cr": 20,
         "cd": 4,
         "atk_pct": 0,
-        "true_dps": 12522.091131623467,
-        "predicted_dps": 8869.689801282255
+        "true_dps": 13591.443536138651,
+        "predicted_dps": 9688.980435011614
       },
       {
         "cr": 21,
         "cd": 0,
         "atk_pct": 3,
-        "true_dps": 12562.411345435801,
-        "predicted_dps": 7795.229686281336
+        "true_dps": 13651.397183423569,
+        "predicted_dps": 8732.577565144205
       },
       {
         "cr": 21,
         "cd": 1,
         "atk_pct": 2,
-        "true_dps": 12546.565392209937,
-        "predicted_dps": 8021.324432707225
+        "true_dps": 13628.908435082074,
+        "predicted_dps": 8943.769315063682
       },
       {
         "cr": 21,
         "cd": 2,
         "atk_pct": 1,
-        "true_dps": 12527.893682107893,
-        "predicted_dps": 8247.092881592667
+        "true_dps": 13603.47845422283,
+        "predicted_dps": 9129.190228990876
       },
       {
         "cr": 21,
         "cd": 3,
         "atk_pct": 0,
-        "true_dps": 12506.396215129671,
-        "predicted_dps": 8482.272378045376
+        "true_dps": 13575.107240845833,
+        "predicted_dps": 9302.956575231836
       },
       {
         "cr": 22,
         "cd": 0,
         "atk_pct": 2,
-        "true_dps": 12516.57563079438,
-        "predicted_dps": 7684.634209051292
+        "true_dps": 13597.693130531747,
+        "predicted_dps": 8540.271303725936
       },
       {
         "cr": 22,
         "cd": 1,
         "atk_pct": 1,
-        "true_dps": 12501.736727109128,
-        "predicted_dps": 7910.402657936732
+        "true_dps": 13576.252585197673,
+        "predicted_dps": 8725.367175996862
       },
       {
         "cr": 22,
         "cd": 2,
         "atk_pct": 0,
-        "true_dps": 12483.97490585282,
-        "predicted_dps": 8135.835454631559
+        "true_dps": 13551.7696761418,
+        "predicted_dps": 8916.932715452054
       },
       {
         "cr": 23,
         "cd": 0,
         "atk_pct": 1,
-        "true_dps": 12468.756218632428,
-        "predicted_dps": 7573.712434280799
+        "true_dps": 13541.924315557262,
+        "predicted_dps": 8358.246230721112
       },
       {
         "cr": 23,
         "cd": 1,
         "atk_pct": 0,
-        "true_dps": 12454.827203792915,
-        "predicted_dps": 7799.145230975624
+        "true_dps": 13521.43084202656,
+        "predicted_dps": 8522.35080186676
       },
       {
         "cr": 24,
         "cd": 0,
         "atk_pct": 0,
-        "true_dps": 12418.953108949952,
-        "predicted_dps": 7462.45500731969
+        "true_dps": 13484.090738500114,
+        "predicted_dps": 8168.044940015483
       }
     ]
   }

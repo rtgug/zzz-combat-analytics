@@ -29,465 +29,465 @@
   "environment": {
     "res_profile": "neutral",
     "weather": "none",
-    "bangboo": "none"
+    "team_config": "dedicated（每队专属邦布）"
   },
   "teams": [
     {
       "team_id": "t_miyabi",
-      "true_crossover_def": 1196.1580648605395,
-      "predicted_crossover_def": 1184.0412981600184,
-      "delta_crossover": -12.116766700521111,
-      "best_agreement": 1.0,
+      "true_crossover_def": 1196.1580648605411,
+      "predicted_crossover_def": 1240.3324150926176,
+      "delta_crossover": 44.17435023207645,
+      "best_agreement": 0.96,
       "points": [
         {
           "enemy_def": 600.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 33030.13415005191,
-          "predicted_dps": 33025.17454972418
+          "true_dps": 33647.73075715025,
+          "predicted_dps": 33478.9830323161
         },
         {
           "enemy_def": 600.0,
           "disc5_choice": "elem",
-          "true_dps": 33882.39966478286,
-          "predicted_dps": 33931.724784477985
+          "true_dps": 34522.04757371341,
+          "predicted_dps": 34342.205386102825
         },
         {
           "enemy_def": 600.0,
           "disc5_choice": "pen",
-          "true_dps": 32753.940478551023,
-          "predicted_dps": 32810.933526039524
+          "true_dps": 33364.390920623155,
+          "predicted_dps": 33275.98850674891
         },
         {
           "enemy_def": 700.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 30819.28179730413,
-          "predicted_dps": 30786.46692340089
+          "true_dps": 31395.53994341864,
+          "predicted_dps": 31300.81387287161
         },
         {
           "enemy_def": 700.0,
           "disc5_choice": "elem",
-          "true_dps": 31614.50142751493,
-          "predicted_dps": 31521.045640096556
+          "true_dps": 32211.334884709828,
+          "predicted_dps": 32188.023355610603
         },
         {
           "enemy_def": 700.0,
           "disc5_choice": "pen",
-          "true_dps": 30788.52421660018,
-          "predicted_dps": 30728.502263156195
+          "true_dps": 31363.98654887029,
+          "predicted_dps": 31198.872068265373
         },
         {
           "enemy_def": 800.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 28885.826226582416,
-          "predicted_dps": 28895.54256002217
+          "true_dps": 29425.932669678456,
+          "predicted_dps": 29298.38864624798
         },
         {
           "enemy_def": 800.0,
           "disc5_choice": "elem",
-          "true_dps": 29631.157548749885,
-          "predicted_dps": 29620.14161509794
+          "true_dps": 30190.54850549341,
+          "predicted_dps": 30148.789907164064
         },
         {
           "enemy_def": 800.0,
           "disc5_choice": "pen",
-          "true_dps": 29046.648296136285,
-          "predicted_dps": 29038.823953761614
+          "true_dps": 29590.915808682767,
+          "predicted_dps": 29386.1871217641
         },
         {
           "enemy_def": 900.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 27180.64167955866,
-          "predicted_dps": 27281.39865934546
+          "true_dps": 27688.86462542353,
+          "predicted_dps": 27554.167573032617
         },
         {
           "enemy_def": 900.0,
           "disc5_choice": "elem",
-          "true_dps": 27881.974694632416,
-          "predicted_dps": 27998.65082683257
+          "true_dps": 28408.343753103007,
+          "predicted_dps": 28257.032756584802
         },
         {
           "enemy_def": 900.0,
           "disc5_choice": "pen",
-          "true_dps": 27492.07220928644,
-          "predicted_dps": 27521.96327987859
+          "true_dps": 28008.353029712805,
+          "predicted_dps": 27834.680530243102
         },
         {
           "enemy_def": 1000.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 25665.55574424324,
-          "predicted_dps": 25763.157348650362
+          "true_dps": 26145.44965187707,
+          "predicted_dps": 25972.586974454167
         },
         {
           "enemy_def": 1000.0,
           "disc5_choice": "elem",
-          "true_dps": 26327.795503181333,
-          "predicted_dps": 26407.57254431257
+          "true_dps": 26824.824034423906,
+          "predicted_dps": 26670.153076253075
         },
         {
           "enemy_def": 1000.0,
           "disc5_choice": "pen",
-          "true_dps": 26096.017477454694,
-          "predicted_dps": 26040.801748570106
+          "true_dps": 26587.049042828028,
+          "predicted_dps": 26434.418571171052
         },
         {
           "enemy_def": 1100.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 24310.45776408256,
-          "predicted_dps": 24331.403727036413
+          "true_dps": 24765.01408419612,
+          "predicted_dps": 24618.90216008935
         },
         {
           "enemy_def": 1100.0,
           "disc5_choice": "elem",
-          "true_dps": 24937.732382633214,
-          "predicted_dps": 24931.101694354045
+          "true_dps": 25408.518647178716,
+          "predicted_dps": 25274.879708425367
         },
         {
           "enemy_def": 1100.0,
           "disc5_choice": "pen",
-          "true_dps": 24835.334283028686,
-          "predicted_dps": 24808.343544882715
+          "true_dps": 25303.471125108543,
+          "predicted_dps": 25137.591577213832
         },
         {
           "enemy_def": 1200.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 23091.27733458996,
-          "predicted_dps": 23055.155443140564
+          "true_dps": 23523.03745008398,
+          "predicted_dps": 23433.84744386604
         },
         {
           "enemy_def": 1200.0,
           "disc5_choice": "elem",
-          "true_dps": 23687.093847897348,
-          "predicted_dps": 23667.09513076856
+          "true_dps": 24134.2699687846,
+          "predicted_dps": 24082.29354252311
         },
         {
           "enemy_def": 1200.0,
           "disc5_choice": "pen",
-          "true_dps": 23691.185099709197,
-          "predicted_dps": 23690.405821449596
+          "true_dps": 24138.46707660847,
+          "predicted_dps": 24045.507331371435
         },
         {
           "enemy_def": 1300.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 21988.54202730295,
-          "predicted_dps": 21952.040269320176
+          "true_dps": 22399.68322610671,
+          "predicted_dps": 22316.954925132777
         },
         {
           "enemy_def": 1300.0,
           "disc5_choice": "elem",
-          "true_dps": 22555.905029946185,
-          "predicted_dps": 22545.172087695897
+          "true_dps": 22981.726035222775,
+          "predicted_dps": 22953.90617631621
         },
         {
           "enemy_def": 1300.0,
           "disc5_choice": "pen",
-          "true_dps": 22648.082350031807,
-          "predicted_dps": 22610.67630330011
+          "true_dps": 23076.2883279163,
+          "predicted_dps": 23008.3275238173
         },
         {
           "enemy_def": 1400.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 20986.329537453224,
-          "predicted_dps": 20959.453151610385
+          "true_dps": 21378.731392646972,
+          "predicted_dps": 21303.173581890722
         },
         {
           "enemy_def": 1400.0,
           "disc5_choice": "elem",
-          "true_dps": 21527.832786101782,
-          "predicted_dps": 21553.116808246785
+          "true_dps": 21934.24535905036,
+          "predicted_dps": 21912.33793356725
         },
         {
           "enemy_def": 1400.0,
           "disc5_choice": "pen",
-          "true_dps": 21693.173465081352,
-          "predicted_dps": 21646.864017275715
+          "true_dps": 22103.86402083494,
+          "predicted_dps": 22010.62501272601
         },
         {
           "enemy_def": 1500.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 20071.493899377667,
-          "predicted_dps": 20089.397525355955
+          "true_dps": 20446.790181110486,
+          "predicted_dps": 20441.897673010164
         },
         {
           "enemy_def": 1500.0,
           "disc5_choice": "elem",
-          "true_dps": 20589.391949741635,
-          "predicted_dps": 20642.421248805582
+          "true_dps": 20978.088194314078,
+          "predicted_dps": 21058.90243417889
         },
         {
           "enemy_def": 1500.0,
           "disc5_choice": "pen",
-          "true_dps": 20815.70200269602,
-          "predicted_dps": 20760.698525720196
+          "true_dps": 21210.25373619662,
+          "predicted_dps": 21172.276707907546
         },
         {
           "enemy_def": 1600.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 19233.085632904083,
-          "predicted_dps": 19279.75260810593
+          "true_dps": 19592.705378223665,
+          "predicted_dps": 19626.508160288107
         },
         {
           "enemy_def": 1600.0,
           "disc5_choice": "elem",
-          "true_dps": 19729.350514915335,
-          "predicted_dps": 19816.07949712326
+          "true_dps": 20101.810491961776,
+          "predicted_dps": 20230.229133039888
         },
         {
           "enemy_def": 1600.0,
           "disc5_choice": "pen",
-          "true_dps": 20006.596118536076,
-          "predicted_dps": 19957.579051370063
+          "true_dps": 20386.22947803367,
+          "predicted_dps": 20381.7902958424
         },
         {
           "enemy_def": 1700.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 18461.911389403518,
-          "predicted_dps": 18513.571794175765
+          "true_dps": 18807.111738359046,
+          "predicted_dps": 18858.93693734797
         },
         {
           "enemy_def": 1700.0,
           "disc5_choice": "elem",
-          "true_dps": 18938.277920091143,
-          "predicted_dps": 19017.915867053005
+          "true_dps": 19295.8036558767,
+          "predicted_dps": 19440.711064787054
         },
         {
           "enemy_def": 1700.0,
           "disc5_choice": "pen",
-          "true_dps": 19258.150531727497,
-          "predicted_dps": 19187.251699278997
+          "true_dps": 19623.95257036133,
+          "predicted_dps": 19634.33883040424
         },
         {
           "enemy_def": 1800.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 17750.195453034838,
-          "predicted_dps": 17793.886412782187
+          "true_dps": 18082.088155538724,
+          "predicted_dps": 18156.914873343638
         },
         {
           "enemy_def": 1800.0,
           "disc5_choice": "elem",
-          "true_dps": 18208.197815230265,
-          "predicted_dps": 18263.07378733896
+          "true_dps": 18551.940754724943,
+          "predicted_dps": 18696.30782061172
         },
         {
           "enemy_def": 1800.0,
           "disc5_choice": "pen",
-          "true_dps": 18563.778058805587,
-          "predicted_dps": 18459.507852402516
+          "true_dps": 18916.721191363482,
+          "predicted_dps": 18929.598409495222
         },
         {
           "enemy_def": 1900.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 17091.316631467103,
-          "predicted_dps": 17125.553937206536
+          "true_dps": 17410.889634546198,
+          "predicted_dps": 17492.838435629164
         },
         {
           "enemy_def": 1900.0,
           "disc5_choice": "elem",
-          "true_dps": 17532.31816358846,
-          "predicted_dps": 17590.74346738955
+          "true_dps": 17863.301528491644,
+          "predicted_dps": 17992.00717015663
         },
         {
           "enemy_def": 1900.0,
           "disc5_choice": "pen",
-          "true_dps": 17917.813553744105,
-          "predicted_dps": 17777.075031282486
+          "true_dps": 18258.771128628006,
+          "predicted_dps": 18285.13020506305
         },
         {
           "enemy_def": 2000.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 16479.601648236356,
-          "predicted_dps": 16487.489138908953
+          "true_dps": 16787.736820138674,
+          "predicted_dps": 16862.81505992705
         },
         {
           "enemy_def": 2000.0,
           "disc5_choice": "elem",
-          "true_dps": 16904.81930304485,
-          "predicted_dps": 16950.938616421117
+          "true_dps": 17223.956448731744,
+          "predicted_dps": 17316.02850132837
         },
         {
           "enemy_def": 2000.0,
           "disc5_choice": "pen",
-          "true_dps": 17315.35777427272,
-          "predicted_dps": 17181.792428715802
+          "true_dps": 17645.1170882702,
+          "predicted_dps": 17676.76354306073
         },
         {
           "enemy_def": 2100.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 15910.161370135582,
-          "predicted_dps": 15912.966065591696
+          "true_dps": 16207.64916222096,
+          "predicted_dps": 16249.100425142564
         },
         {
           "enemy_def": 2100.0,
           "disc5_choice": "elem",
-          "true_dps": 16320.685947721946,
-          "predicted_dps": 16342.341224164127
+          "true_dps": 16628.79554863735,
+          "predicted_dps": 16686.25963391406
         },
         {
           "enemy_def": 2100.0,
           "disc5_choice": "pen",
-          "true_dps": 16752.151984918317,
-          "predicted_dps": 16626.593716954318
+          "true_dps": 17071.425228679895,
+          "predicted_dps": 17100.12095945222
         },
         {
           "enemy_def": 2200.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 15378.759854766991,
-          "predicted_dps": 15398.259321838166
+          "true_dps": 15666.31151485219,
+          "predicted_dps": 15715.472490009499
         },
         {
           "enemy_def": 2200.0,
           "disc5_choice": "elem",
-          "true_dps": 15775.57285661567,
-          "predicted_dps": 15789.328609458329
+          "true_dps": 16073.391555696893,
+          "predicted_dps": 16121.448296145527
         },
         {
           "enemy_def": 2200.0,
           "disc5_choice": "pen",
-          "true_dps": 16224.476451183045,
-          "predicted_dps": 16144.405258838095
+          "true_dps": 16533.90996804848,
+          "predicted_dps": 16550.268464109533
         },
         {
           "enemy_def": 2300.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 14881.708792880532,
-          "predicted_dps": 14906.425970162649
+          "true_dps": 15159.96660486989,
+          "predicted_dps": 15212.215952450984
         },
         {
           "enemy_def": 2300.0,
           "disc5_choice": "elem",
-          "true_dps": 15265.696552264804,
-          "predicted_dps": 15287.087757443478
+          "true_dps": 15553.889566178568,
+          "predicted_dps": 15606.542907692286
         },
         {
           "enemy_def": 2300.0,
           "disc5_choice": "pen",
-          "true_dps": 15729.067670448143,
-          "predicted_dps": 15683.645091281178
+          "true_dps": 16029.249831183852,
+          "predicted_dps": 16034.067087138954
         },
         {
           "enemy_def": 2400.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 14415.781779953779,
-          "predicted_dps": 14435.519246048736
+          "true_dps": 14685.327700522057,
+          "predicted_dps": 14731.175078505878
         },
         {
           "enemy_def": 2400.0,
           "disc5_choice": "elem",
-          "true_dps": 14787.747380309114,
-          "predicted_dps": 14801.634462243022
+          "true_dps": 15066.917444507357,
+          "predicted_dps": 15113.54582061169
         },
         {
           "enemy_def": 2400.0,
           "disc5_choice": "pen",
-          "true_dps": 15263.050419789104,
-          "predicted_dps": 15241.709827647797
+          "true_dps": 15554.518354315522,
+          "predicted_dps": 15566.231038593802
         },
         {
           "enemy_def": 2500.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 13978.14420314887,
-          "predicted_dps": 13983.830808280727
+          "true_dps": 14239.507187452175,
+          "predicted_dps": 14284.299761703853
         },
         {
           "enemy_def": 2500.0,
           "disc5_choice": "elem",
-          "true_dps": 14338.817587342839,
-          "predicted_dps": 14338.571135087246
+          "true_dps": 14609.51254333834,
+          "predicted_dps": 14641.739965320141
         },
         {
           "enemy_def": 2500.0,
           "disc5_choice": "pen",
-          "true_dps": 14823.88161205414,
-          "predicted_dps": 14814.793892483014
+          "true_dps": 15107.12699163475,
+          "predicted_dps": 15107.16149193544
         },
         {
           "enemy_def": 2600.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 13566.295523032519,
-          "predicted_dps": 13569.687190103208
+          "true_dps": 13819.957771204317,
+          "predicted_dps": 13863.941476184853
         },
         {
           "enemy_def": 2600.0,
           "disc5_choice": "elem",
-          "true_dps": 13916.342113349237,
-          "predicted_dps": 13898.495055585316
+          "true_dps": 14179.061378242926,
+          "predicted_dps": 14206.88021017622
         },
         {
           "enemy_def": 2600.0,
           "disc5_choice": "pen",
-          "true_dps": 14409.303630890552,
-          "predicted_dps": 14396.270608416238
+          "true_dps": 14684.777657096389,
+          "predicted_dps": 14673.413143279116
         },
         {
           "enemy_def": 2700.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 13178.021466849563,
-          "predicted_dps": 13185.934418661614
+          "true_dps": 13424.423776607742,
+          "predicted_dps": 13465.692055675594
         },
         {
           "enemy_def": 2700.0,
           "disc5_choice": "elem",
-          "true_dps": 13518.049551433118,
-          "predicted_dps": 13503.586075525685
+          "true_dps": 13773.249661636088,
+          "predicted_dps": 13779.00597388598
         },
         {
           "enemy_def": 2700.0,
           "disc5_choice": "pen",
-          "true_dps": 14017.305326715805,
-          "predicted_dps": 13978.667418767494
+          "true_dps": 14285.423054259783,
+          "predicted_dps": 14263.568136610587
         },
         {
           "enemy_def": 2800.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 12811.354202886025,
-          "predicted_dps": 12828.48165715587
+          "true_dps": 13050.900577481207,
+          "predicted_dps": 13090.141801656944
         },
         {
           "enemy_def": 2800.0,
           "disc5_choice": "elem",
-          "true_dps": 13141.921294576327,
-          "predicted_dps": 13141.861030024234
+          "true_dps": 13390.020678285056,
+          "predicted_dps": 13377.318550261665
         },
         {
           "enemy_def": 2800.0,
           "disc5_choice": "pen",
-          "true_dps": 13646.089243911774,
-          "predicted_dps": 13594.220150207815
+          "true_dps": 13907.23334130745,
+          "predicted_dps": 13886.467213280193
         },
         {
           "enemy_def": 2900.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 12464.538983533397,
-          "predicted_dps": 12477.955815075791
+          "true_dps": 12697.600615990106,
+          "predicted_dps": 12737.355628235398
         },
         {
           "enemy_def": 2900.0,
           "disc5_choice": "elem",
-          "true_dps": 12786.157318004143,
-          "predicted_dps": 12799.449241342647
+          "true_dps": 13027.540421699105,
+          "predicted_dps": 12998.917470858869
         },
         {
           "enemy_def": 2900.0,
           "disc5_choice": "pen",
-          "true_dps": 13294.043946840557,
-          "predicted_dps": 13263.297594436053
+          "true_dps": 13548.56798039298,
+          "predicted_dps": 13523.299328439638
         },
         {
           "enemy_def": 3000.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 12136.006063566781,
-          "predicted_dps": 12149.449621813934
+          "true_dps": 12362.924795853309,
+          "predicted_dps": 12392.63101451697
         },
         {
           "enemy_def": 3000.0,
           "disc5_choice": "elem",
-          "true_dps": 12449.147372880156,
-          "predicted_dps": 12468.642958855045
+          "true_dps": 12684.168244005403,
+          "predicted_dps": 12650.313232376493
         },
         {
           "enemy_def": 3000.0,
           "disc5_choice": "pen",
-          "true_dps": 12959.720541738434,
-          "predicted_dps": 12953.003605088565
+          "true_dps": 13207.951853576482,
+          "predicted_dps": 13179.929364833522
         }
       ]
     },
@@ -501,1829 +501,3206 @@
         {
           "enemy_def": 600.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 17743.697563900496,
-          "predicted_dps": 17785.277240943517
+          "true_dps": 18956.621969580014,
+          "predicted_dps": 19063.064238550636
         },
         {
           "enemy_def": 600.0,
           "disc5_choice": "elem",
-          "true_dps": 18864.663267828684,
-          "predicted_dps": 19037.79161026915
+          "true_dps": 20140.12149062119,
+          "predicted_dps": 20282.611523120035
         },
         {
           "enemy_def": 600.0,
           "disc5_choice": "pen",
-          "true_dps": 17314.160655168118,
-          "predicted_dps": 17299.181888344985
+          "true_dps": 18542.852594846125,
+          "predicted_dps": 18626.519396475374
         },
         {
           "enemy_def": 700.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 17152.252176051825,
-          "predicted_dps": 17068.542048177904
+          "true_dps": 18314.550061655653,
+          "predicted_dps": 18411.01442976899
         },
         {
           "enemy_def": 700.0,
           "disc5_choice": "elem",
-          "true_dps": 18270.213804415023,
-          "predicted_dps": 18278.972946061553
+          "true_dps": 19493.849025615928,
+          "predicted_dps": 19599.13906802296
         },
         {
           "enemy_def": 700.0,
           "disc5_choice": "pen",
-          "true_dps": 16749.347186537572,
-          "predicted_dps": 16640.791334907204
+          "true_dps": 17926.321504219635,
+          "predicted_dps": 17944.7299599475
         },
         {
           "enemy_def": 800.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 16635.01574527325,
-          "predicted_dps": 16496.577123650834
+          "true_dps": 17753.03924631904,
+          "predicted_dps": 17825.704716670778
         },
         {
           "enemy_def": 800.0,
           "disc5_choice": "elem",
-          "true_dps": 17750.35022097798,
-          "predicted_dps": 17690.911481700048
+          "true_dps": 18928.66469925625,
+          "predicted_dps": 19019.671554193512
         },
         {
           "enemy_def": 800.0,
           "disc5_choice": "pen",
-          "true_dps": 16253.141684363065,
-          "predicted_dps": 16108.827022314084
+          "true_dps": 17384.84933573085,
+          "predicted_dps": 17378.943167079513
         },
         {
           "enemy_def": 900.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 16178.846189439015,
-          "predicted_dps": 16044.900175164097
+          "true_dps": 17257.822505992655,
+          "predicted_dps": 17305.475504429287
         },
         {
           "enemy_def": 900.0,
           "disc5_choice": "elem",
-          "true_dps": 17291.863683991593,
-          "predicted_dps": 17219.544871748614
+          "true_dps": 18430.208156410106,
+          "predicted_dps": 18506.566079203247
         },
         {
           "enemy_def": 900.0,
           "disc5_choice": "pen",
-          "true_dps": 15813.721953368862,
-          "predicted_dps": 15742.545791199258
+          "true_dps": 16905.476985716257,
+          "predicted_dps": 16856.73885979719
         },
         {
           "enemy_def": 1000.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 15773.53165655174,
-          "predicted_dps": 15683.764703845229
+          "true_dps": 16817.81387495572,
+          "predicted_dps": 16876.527866260694
         },
         {
           "enemy_def": 1000.0,
           "disc5_choice": "elem",
-          "true_dps": 16884.490473313606,
-          "predicted_dps": 16788.61563409287
+          "true_dps": 17987.32090485116,
+          "predicted_dps": 18030.246108280055
         },
         {
           "enemy_def": 1000.0,
           "disc5_choice": "pen",
-          "true_dps": 15421.841155603912,
-          "predicted_dps": 15430.853357738544
+          "true_dps": 16478.073178043596,
+          "predicted_dps": 16430.52485053105
         },
         {
           "enemy_def": 1100.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 15411.01696874232,
-          "predicted_dps": 15391.285719466876
+          "true_dps": 16424.268668526696,
+          "predicted_dps": 16455.560001734353
         },
         {
           "enemy_def": 1100.0,
           "disc5_choice": "elem",
-          "true_dps": 16520.134497131716,
-          "predicted_dps": 16492.901253273674
+          "true_dps": 17591.201050500127,
+          "predicted_dps": 17622.849647430772
         },
         {
           "enemy_def": 1100.0,
           "disc5_choice": "pen",
-          "true_dps": 15070.16131594743,
-          "predicted_dps": 15146.02435990998
+          "true_dps": 16094.601545089006,
+          "predicted_dps": 16042.463377782457
         },
         {
           "enemy_def": 1200.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 15084.862831365137,
-          "predicted_dps": 15079.508487492432
+          "true_dps": 16070.196401558962,
+          "predicted_dps": 16057.997067784521
         },
         {
           "enemy_def": 1200.0,
           "disc5_choice": "elem",
-          "true_dps": 16192.323754267969,
-          "predicted_dps": 16170.074340142095
+          "true_dps": 17234.812375121113,
+          "predicted_dps": 17246.287473082706
         },
         {
           "enemy_def": 1200.0,
           "disc5_choice": "pen",
-          "true_dps": 14752.783981089975,
-          "predicted_dps": 14835.91223130848
+          "true_dps": 15748.604792265412,
+          "predicted_dps": 15686.149781303666
         },
         {
           "enemy_def": 1300.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 14789.859996507268,
-          "predicted_dps": 14795.568774432137
+          "true_dps": 15749.941925132558,
+          "predicted_dps": 15706.396502319069
         },
         {
           "enemy_def": 1300.0,
           "disc5_choice": "elem",
-          "true_dps": 15895.822537943259,
-          "predicted_dps": 15879.099560812207
+          "true_dps": 16912.46273272959,
+          "predicted_dps": 16935.708965178983
         },
         {
           "enemy_def": 1300.0,
           "disc5_choice": "pen",
-          "true_dps": 14464.913091438753,
-          "predicted_dps": 14543.576226236135
+          "true_dps": 15434.834359430643,
+          "predicted_dps": 15390.405404054123
         },
         {
           "enemy_def": 1400.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 14521.748942402166,
-          "predicted_dps": 14547.373769392767
+          "true_dps": 15458.881111096893,
+          "predicted_dps": 15403.913983739472
         },
         {
           "enemy_def": 1400.0,
           "disc5_choice": "elem",
-          "true_dps": 15626.349691383792,
-          "predicted_dps": 15631.499114768822
+          "true_dps": 16619.49774324522,
+          "predicted_dps": 16656.139900098773
         },
         {
           "enemy_def": 1400.0,
           "disc5_choice": "pen",
-          "true_dps": 14202.608503153926,
-          "predicted_dps": 14271.785404853254
+          "true_dps": 15148.979788559449,
+          "predicted_dps": 15143.062195038929
         },
         {
           "enemy_def": 1500.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 14277.012871218172,
-          "predicted_dps": 14313.68396724312
+          "true_dps": 15193.19613089171,
+          "predicted_dps": 15171.456813012313
         },
         {
           "enemy_def": 1500.0,
           "disc5_choice": "elem",
-          "true_dps": 15380.370554201787,
-          "predicted_dps": 15400.025844303198
+          "true_dps": 16352.074601143975,
+          "predicted_dps": 16409.356204040472
         },
         {
           "enemy_def": 1500.0,
           "disc5_choice": "pen",
-          "true_dps": 13962.602905542844,
-          "predicted_dps": 14021.699752948887
+          "true_dps": 14887.467786335115,
+          "predicted_dps": 14903.572652405284
         },
         {
           "enemy_def": 1600.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 14052.722587100507,
-          "predicted_dps": 14094.960298884824
+          "true_dps": 14949.707055465577,
+          "predicted_dps": 14963.009132978888
         },
         {
           "enemy_def": 1600.0,
           "disc5_choice": "elem",
-          "true_dps": 15154.941052540418,
-          "predicted_dps": 15183.48741096738
+          "true_dps": 16106.992573671068,
+          "predicted_dps": 16194.025304500952
         },
         {
           "enemy_def": 1600.0,
           "disc5_choice": "pen",
-          "true_dps": 13742.16386889097,
-          "predicted_dps": 13800.211366397374
+          "true_dps": 14647.31087934218,
+          "predicted_dps": 14676.447819702324
         },
         {
           "enemy_def": 1700.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 13846.418693048417,
-          "predicted_dps": 13889.492949764564
+          "true_dps": 14725.743968445708,
+          "predicted_dps": 14767.194969069671
         },
         {
           "enemy_def": 1700.0,
           "disc5_choice": "elem",
-          "true_dps": 14947.589297604096,
-          "predicted_dps": 14980.072854993115
+          "true_dps": 15881.56427735076,
+          "predicted_dps": 15985.79508175897
         },
         {
           "enemy_def": 1700.0,
           "disc5_choice": "pen",
-          "true_dps": 13538.988540618904,
-          "predicted_dps": 13592.146862051579
+          "true_dps": 14425.991930452537,
+          "predicted_dps": 14467.585010025487
         },
         {
           "enemy_def": 1800.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 13656.021036008822,
-          "predicted_dps": 13695.766463433858
+          "true_dps": 14519.048659916192,
+          "predicted_dps": 14580.071030868103
         },
         {
           "enemy_def": 1800.0,
           "disc5_choice": "elem",
-          "true_dps": 14756.22457080473,
-          "predicted_dps": 14783.503770071342
+          "true_dps": 15673.516728626471,
+          "predicted_dps": 15789.463598570108
         },
         {
           "enemy_def": 1800.0,
           "disc5_choice": "pen",
-          "true_dps": 13351.1223072182,
-          "predicted_dps": 13392.410143711128
+          "true_dps": 14221.374969006816,
+          "predicted_dps": 14270.657087330723
         },
         {
           "enemy_def": 1900.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 13479.7583201006,
-          "predicted_dps": 13512.511261738884
+          "true_dps": 14327.698214677655,
+          "predicted_dps": 14407.340980167559
         },
         {
           "enemy_def": 1900.0,
           "disc5_choice": "elem",
-          "true_dps": 14579.066579476736,
-          "predicted_dps": 14593.082935779328
+          "true_dps": 15480.914432220237,
+          "predicted_dps": 15601.217227281606
         },
         {
           "enemy_def": 1900.0,
           "disc5_choice": "pen",
-          "true_dps": 13176.895284345639,
-          "predicted_dps": 13196.435943451746
+          "true_dps": 14031.635588579316,
+          "predicted_dps": 14084.373492989389
         },
         {
           "enemy_def": 2000.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 13316.112835109216,
-          "predicted_dps": 13335.979538939364
+          "true_dps": 14150.045009613676,
+          "predicted_dps": 14232.388984167112
         },
         {
           "enemy_def": 2000.0,
           "disc5_choice": "elem",
-          "true_dps": 14414.589904636074,
-          "predicted_dps": 14412.426658864035
+          "true_dps": 15302.098985950459,
+          "predicted_dps": 15414.82252763562
         },
         {
           "enemy_def": 2000.0,
           "disc5_choice": "pen",
-          "true_dps": 13014.872232135649,
-          "predicted_dps": 13010.511070672232
+          "true_dps": 13855.20607466933,
+          "predicted_dps": 13908.957063448304
         },
         {
           "enemy_def": 2100.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 13163.776644173904,
-          "predicted_dps": 13162.122291135871
+          "true_dps": 13984.669151133245,
+          "predicted_dps": 14065.970538957039
         },
         {
           "enemy_def": 2100.0,
           "disc5_choice": "elem",
-          "true_dps": 14261.479966135466,
-          "predicted_dps": 14240.083617702
+          "true_dps": 15135.641207011,
+          "predicted_dps": 15235.038205418332
         },
         {
           "enemy_def": 2100.0,
           "disc5_choice": "pen",
-          "true_dps": 12863.812694275333,
-          "predicted_dps": 12835.7563297083
+          "true_dps": 13690.731746053114,
+          "predicted_dps": 13742.633512444714
         },
         {
           "enemy_def": 2200.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 13021.616551497467,
-          "predicted_dps": 13009.221393001244
+          "true_dps": 13830.340444187916,
+          "predicted_dps": 13928.679679249428
         },
         {
           "enemy_def": 2200.0,
           "disc5_choice": "elem",
-          "true_dps": 14118.597812437842,
-          "predicted_dps": 14075.583245277876
+          "true_dps": 14980.302852182398,
+          "predicted_dps": 15063.615142846256
         },
         {
           "enemy_def": 2200.0,
           "disc5_choice": "pen",
-          "true_dps": 12722.639003896013,
-          "predicted_dps": 12670.61721286597
+          "true_dps": 13537.035921974084,
+          "predicted_dps": 13584.045198740481
         },
         {
           "enemy_def": 2300.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 12888.645863648206,
-          "predicted_dps": 12863.930763382157
+          "true_dps": 13685.987736398714,
+          "predicted_dps": 13775.905560613632
         },
         {
           "enemy_def": 2300.0,
           "disc5_choice": "elem",
-          "true_dps": 13984.951738487962,
-          "predicted_dps": 13919.009537470323
+          "true_dps": 14835.005761402184,
+          "predicted_dps": 14899.810062686516
         },
         {
           "enemy_def": 2300.0,
           "disc5_choice": "pen",
-          "true_dps": 12590.41040103332,
-          "predicted_dps": 12531.340448492758
+          "true_dps": 13393.091588612895,
+          "predicted_dps": 13457.560946221736
         },
         {
           "enemy_def": 2400.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 12764.001455564083,
-          "predicted_dps": 12727.541288615648
+          "true_dps": 13550.674020956993,
+          "predicted_dps": 13607.86872174604
         },
         {
           "enemy_def": 2400.0,
           "disc5_choice": "elem",
-          "true_dps": 13859.674235229999,
-          "predicted_dps": 13782.712568809047
+          "true_dps": 14698.806797784164,
+          "predicted_dps": 14748.00331663092
         },
         {
           "enemy_def": 2400.0,
           "disc5_choice": "pen",
-          "true_dps": 12466.301940515603,
-          "predicted_dps": 12414.541515154417
+          "true_dps": 13257.998315201985,
+          "predicted_dps": 13311.204660129753
         },
         {
           "enemy_def": 2500.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 12646.925013969585,
-          "predicted_dps": 12596.71803715071
+          "true_dps": 13423.57607451598,
+          "predicted_dps": 13440.011485770809
         },
         {
           "enemy_def": 2500.0,
           "disc5_choice": "elem",
-          "true_dps": 13742.003137755759,
-          "predicted_dps": 13653.346427713575
+          "true_dps": 14570.87735229717,
+          "predicted_dps": 14599.546578639702
         },
         {
           "enemy_def": 2500.0,
           "disc5_choice": "pen",
-          "true_dps": 12349.58718600061,
-          "predicted_dps": 12302.509290870858
+          "true_dps": 13130.963318148833,
+          "predicted_dps": 13170.541665242432
         },
         {
           "enemy_def": 2600.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 12536.747596629331,
-          "predicted_dps": 12480.555911103093
+          "true_dps": 13303.96769474798,
+          "predicted_dps": 13291.338367677865
         },
         {
           "enemy_def": 2600.0,
           "disc5_choice": "elem",
-          "true_dps": 13631.266106131507,
-          "predicted_dps": 13529.052805653548
+          "true_dps": 14450.486471659146,
+          "predicted_dps": 14442.909002174703
         },
         {
           "enemy_def": 2600.0,
           "disc5_choice": "pen",
-          "true_dps": 12239.623919676136,
-          "predicted_dps": 12192.923147827343
+          "true_dps": 13011.285828226439,
+          "predicted_dps": 13043.66682702301
         },
         {
           "enemy_def": 2700.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 12432.87684313225,
-          "predicted_dps": 12379.173067434382
+          "true_dps": 13191.205816397724,
+          "predicted_dps": 13160.095960667859
         },
         {
           "enemy_def": 2700.0,
           "disc5_choice": "elem",
-          "true_dps": 13526.867771223006,
-          "predicted_dps": 13428.521580061633
+          "true_dps": 14336.986883559073,
+          "predicted_dps": 14309.63895060524
         },
         {
           "enemy_def": 2700.0,
           "disc5_choice": "pen",
-          "true_dps": 12135.842271396294,
-          "predicted_dps": 12083.199510885475
+          "true_dps": 12898.34410715718,
+          "predicted_dps": 12921.579070148497
         },
         {
           "enemy_def": 2800.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 12334.786320770232,
-          "predicted_dps": 12281.476359662798
+          "true_dps": 13084.718945189941,
+          "predicted_dps": 13033.387619633713
         },
         {
           "enemy_def": 2800.0,
           "disc5_choice": "elem",
-          "true_dps": 13428.279026459666,
-          "predicted_dps": 13332.123045799526
+          "true_dps": 14229.803354896954,
+          "predicted_dps": 14181.747766184077
         },
         {
           "enemy_def": 2800.0,
           "disc5_choice": "pen",
-          "true_dps": 12037.734802135234,
-          "predicted_dps": 11977.333502342652
+          "true_dps": 12791.584603786207,
+          "predicted_dps": 12810.364967752545
         },
         {
           "enemy_def": 2900.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 12242.006600918337,
-          "predicted_dps": 12192.245442116962
+          "true_dps": 12983.997470365906,
+          "predicted_dps": 12915.32034796479
         },
         {
           "enemy_def": 2900.0,
           "disc5_choice": "elem",
-          "true_dps": 13335.028058889793,
-          "predicted_dps": 13235.87834523659
+          "true_dps": 14128.42294094313,
+          "predicted_dps": 14071.383322793723
         },
         {
           "enemy_def": 2900.0,
           "disc5_choice": "pen",
-          "true_dps": 11944.848176163485,
-          "predicted_dps": 11874.968666261904
+          "true_dps": 12690.512849221064,
+          "predicted_dps": 12704.516269402997
         },
         {
           "enemy_def": 3000.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 12154.117746635866,
-          "predicted_dps": 12101.396239347736
+          "true_dps": 12888.585509238446,
+          "predicted_dps": 12813.095238450223
         },
         {
           "enemy_def": 3000.0,
           "disc5_choice": "elem",
-          "true_dps": 13246.692798624606,
-          "predicted_dps": 13139.597854555623
+          "true_dps": 14032.386776538795,
+          "predicted_dps": 13956.627791793684
         },
         {
           "enemy_def": 3000.0,
           "disc5_choice": "pen",
-          "true_dps": 11856.776132527946,
-          "predicted_dps": 11777.733495632025
+          "true_dps": 12594.685773860774,
+          "predicted_dps": 12602.255145327836
         }
       ]
     },
     {
       "team_id": "t_ye",
-      "true_crossover_def": 1196.158064860545,
-      "predicted_crossover_def": 1449.1806192073275,
-      "delta_crossover": 253.0225543467825,
-      "best_agreement": 0.88,
-      "points": [
-        {
-          "enemy_def": 600.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 15896.016581338836,
-          "predicted_dps": 15979.711814792308
-        },
-        {
-          "enemy_def": 600.0,
-          "disc5_choice": "elem",
-          "true_dps": 16265.905547240329,
-          "predicted_dps": 16294.56435774664
-        },
-        {
-          "enemy_def": 600.0,
-          "disc5_choice": "pen",
-          "true_dps": 15760.733147687064,
-          "predicted_dps": 15953.14103241775
-        },
-        {
-          "enemy_def": 700.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 14832.026180981486,
-          "predicted_dps": 14842.93879792148
-        },
-        {
-          "enemy_def": 700.0,
-          "disc5_choice": "elem",
-          "true_dps": 15177.156849299206,
-          "predicted_dps": 15155.197556934492
-        },
-        {
-          "enemy_def": 700.0,
-          "disc5_choice": "pen",
-          "true_dps": 14807.395235671482,
-          "predicted_dps": 14857.830358402423
-        },
-        {
-          "enemy_def": 800.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 13901.535203504603,
-          "predicted_dps": 13955.978131404601
-        },
-        {
-          "enemy_def": 800.0,
-          "disc5_choice": "elem",
-          "true_dps": 14225.014010572786,
-          "predicted_dps": 14179.004331532109
-        },
-        {
-          "enemy_def": 800.0,
-          "disc5_choice": "pen",
-          "true_dps": 13963.349304124791,
-          "predicted_dps": 13953.448953333263
-        },
-        {
-          "enemy_def": 900.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 13080.901484289456,
-          "predicted_dps": 13107.174604155829
-        },
-        {
-          "enemy_def": 900.0,
-          "disc5_choice": "elem",
-          "true_dps": 13385.284730137553,
-          "predicted_dps": 13363.59274834586
-        },
-        {
-          "enemy_def": 900.0,
-          "disc5_choice": "pen",
-          "true_dps": 13210.738785971223,
-          "predicted_dps": 13222.06235223778
-        },
-        {
-          "enemy_def": 1000.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 12351.754244362508,
-          "predicted_dps": 12341.535544119834
-        },
-        {
-          "enemy_def": 1000.0,
-          "disc5_choice": "elem",
-          "true_dps": 12639.170754098674,
-          "predicted_dps": 12618.379055386784
-        },
-        {
-          "enemy_def": 1000.0,
-          "disc5_choice": "pen",
-          "true_dps": 12535.411696749841,
-          "predicted_dps": 12594.735038364524
-        },
-        {
-          "enemy_def": 1100.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 11699.602489116334,
-          "predicted_dps": 11722.84649716279
-        },
-        {
-          "enemy_def": 1100.0,
-          "disc5_choice": "elem",
-          "true_dps": 11971.843892741825,
-          "predicted_dps": 11999.329765919876
-        },
-        {
-          "enemy_def": 1100.0,
-          "disc5_choice": "pen",
-          "true_dps": 11926.003782334601,
-          "predicted_dps": 11985.229316024872
-        },
-        {
-          "enemy_def": 1200.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 11112.862143624043,
-          "predicted_dps": 11119.031965969865
-        },
-        {
-          "enemy_def": 1200.0,
-          "disc5_choice": "elem",
-          "true_dps": 11371.450517980451,
-          "predicted_dps": 11406.98886263235
-        },
-        {
-          "enemy_def": 1200.0,
-          "disc5_choice": "pen",
-          "true_dps": 11373.282030825738,
-          "predicted_dps": 11381.47255611642
-        },
-        {
-          "enemy_def": 1300.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 10582.161945743237,
-          "predicted_dps": 10567.138492641063
-        },
-        {
-          "enemy_def": 1300.0,
-          "disc5_choice": "elem",
-          "true_dps": 10828.4013050874,
-          "predicted_dps": 10846.668410466358
-        },
-        {
-          "enemy_def": 1300.0,
-          "disc5_choice": "pen",
-          "true_dps": 10869.665923728624,
-          "predicted_dps": 10817.813153368636
-        },
-        {
-          "enemy_def": 1400.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 10099.839158790492,
-          "predicted_dps": 10081.17618016605
-        },
-        {
-          "enemy_def": 1400.0,
-          "disc5_choice": "elem",
-          "true_dps": 10334.855210963091,
-          "predicted_dps": 10351.56122129756
-        },
-        {
-          "enemy_def": 1400.0,
-          "disc5_choice": "pen",
-          "true_dps": 10408.872551211596,
-          "predicted_dps": 10324.483254198396
-        },
-        {
-          "enemy_def": 1500.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 9659.567181511045,
-          "predicted_dps": 9663.572803070467
-        },
-        {
-          "enemy_def": 1500.0,
-          "disc5_choice": "elem",
-          "true_dps": 9884.338418854846,
-          "predicted_dps": 9880.250111498206
-        },
-        {
-          "enemy_def": 1500.0,
-          "disc5_choice": "pen",
-          "true_dps": 9985.649652693748,
-          "predicted_dps": 9908.230351342336
-        },
-        {
-          "enemy_def": 1600.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 9256.076488883182,
-          "predicted_dps": 9267.620384875252
-        },
-        {
-          "enemy_def": 1600.0,
-          "disc5_choice": "elem",
-          "true_dps": 9471.458785652889,
-          "predicted_dps": 9445.319824232152
-        },
-        {
-          "enemy_def": 1600.0,
-          "disc5_choice": "pen",
-          "true_dps": 9595.572115187084,
-          "predicted_dps": 9556.68251309279
-        },
-        {
-          "enemy_def": 1700.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 8884.942708254346,
-          "predicted_dps": 8875.344561136517
-        },
-        {
-          "enemy_def": 1700.0,
-          "disc5_choice": "elem",
-          "true_dps": 9091.688986709309,
-          "predicted_dps": 9047.608878642317
-        },
-        {
-          "enemy_def": 1700.0,
-          "disc5_choice": "pen",
-          "true_dps": 9234.884962906986,
-          "predicted_dps": 9226.441149840926
-        },
-        {
-          "enemy_def": 1800.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 8542.423714104216,
-          "predicted_dps": 8526.138389631498
-        },
-        {
-          "enemy_def": 1800.0,
-          "disc5_choice": "elem",
-          "true_dps": 8741.199819912496,
-          "predicted_dps": 8707.479224423087
-        },
-        {
-          "enemy_def": 1800.0,
-          "disc5_choice": "pen",
-          "true_dps": 8900.380875880057,
-          "predicted_dps": 8915.070514955283
-        },
-        {
-          "enemy_def": 1900.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 8225.333004597751,
-          "predicted_dps": 8204.074177589642
-        },
-        {
-          "enemy_def": 1900.0,
-          "disc5_choice": "elem",
-          "true_dps": 8416.730635802902,
-          "predicted_dps": 8381.934446214043
-        },
-        {
-          "enemy_def": 1900.0,
-          "disc5_choice": "pen",
-          "true_dps": 8589.303674896972,
-          "predicted_dps": 8604.85823859638
-        },
-        {
-          "enemy_def": 2000.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 7930.940270002268,
-          "predicted_dps": 7898.525041165236
-        },
-        {
-          "enemy_def": 2000.0,
-          "disc5_choice": "elem",
-          "true_dps": 8115.487592288124,
-          "predicted_dps": 8071.367825436684
-        },
-        {
-          "enemy_def": 2000.0,
-          "disc5_choice": "pen",
-          "true_dps": 8299.271558203309,
-          "predicted_dps": 8300.516333643685
-        },
-        {
-          "enemy_def": 2100.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 7656.892575807306,
-          "predicted_dps": 7607.879530502418
-        },
-        {
-          "enemy_def": 2100.0,
-          "disc5_choice": "elem",
-          "true_dps": 7835.0630037501805,
-          "predicted_dps": 7775.702580500229
-        },
-        {
-          "enemy_def": 2100.0,
-          "disc5_choice": "pen",
-          "true_dps": 8028.215521799199,
-          "predicted_dps": 8012.4217527614255
-        },
-        {
-          "enemy_def": 2200.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 7401.151340810402,
-          "predicted_dps": 7330.751119380848
-        },
-        {
-          "enemy_def": 2200.0,
-          "disc5_choice": "elem",
-          "true_dps": 7573.37085265632,
-          "predicted_dps": 7493.042733463621
-        },
-        {
-          "enemy_def": 2200.0,
-          "disc5_choice": "pen",
-          "true_dps": 7774.329565919959,
-          "predicted_dps": 7740.566018067722
-        },
-        {
-          "enemy_def": 2300.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 7161.941536647168,
-          "predicted_dps": 7075.9888275560825
-        },
-        {
-          "enemy_def": 2300.0,
-          "disc5_choice": "elem",
-          "true_dps": 7328.594806998388,
-          "predicted_dps": 7234.754807118694
-        },
-        {
-          "enemy_def": 2300.0,
-          "disc5_choice": "pen",
-          "true_dps": 7536.030133426104,
-          "predicted_dps": 7486.290292574539
-        },
-        {
-          "enemy_def": 2400.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 6937.710430302549,
-          "predicted_dps": 6848.673450346132
-        },
-        {
-          "enemy_def": 2400.0,
-          "disc5_choice": "elem",
-          "true_dps": 7099.146002771765,
-          "predicted_dps": 7022.621726870742
-        },
-        {
-          "enemy_def": 2400.0,
-          "disc5_choice": "pen",
-          "true_dps": 7311.922840338076,
-          "predicted_dps": 7242.599290054337
-        },
-        {
-          "enemy_def": 2500.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 6727.093841647341,
-          "predicted_dps": 6655.995367622461
-        },
-        {
-          "enemy_def": 2500.0,
-          "disc5_choice": "elem",
-          "true_dps": 6883.628516348821,
-          "predicted_dps": 6823.909872992825
-        },
-        {
-          "enemy_def": 2500.0,
-          "disc5_choice": "pen",
-          "true_dps": 7100.775011578847,
-          "predicted_dps": 7010.284948406397
-        },
-        {
-          "enemy_def": 2600.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 6528.888366053725,
-          "predicted_dps": 6474.976686797867
-        },
-        {
-          "enemy_def": 2600.0,
-          "disc5_choice": "elem",
-          "true_dps": 6680.810940734536,
-          "predicted_dps": 6637.829262335879
-        },
-        {
-          "enemy_def": 2600.0,
-          "disc5_choice": "pen",
-          "true_dps": 6901.492872116857,
-          "predicted_dps": 6813.5922893231145
-        },
-        {
-          "enemy_def": 2700.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 6342.028367025283,
-          "predicted_dps": 6297.763331220283
-        },
-        {
-          "enemy_def": 2700.0,
-          "disc5_choice": "elem",
-          "true_dps": 6489.60284283143,
-          "predicted_dps": 6458.773665610241
-        },
-        {
-          "enemy_def": 2700.0,
-          "disc5_choice": "pen",
-          "true_dps": 6713.102497110077,
-          "predicted_dps": 6634.206967354821
-        },
-        {
-          "enemy_def": 2800.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 6165.5668097903,
-          "predicted_dps": 6125.473995388204
-        },
-        {
-          "enemy_def": 2800.0,
-          "disc5_choice": "elem",
-          "true_dps": 6309.035151044244,
-          "predicted_dps": 6300.457568963391
-        },
-        {
-          "enemy_def": 2800.0,
-          "disc5_choice": "pen",
-          "true_dps": 6534.733816845446,
-          "predicted_dps": 6462.329736393975
-        },
-        {
-          "enemy_def": 2900.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 5998.659208009297,
-          "predicted_dps": 5979.6525370908475
-        },
-        {
-          "enemy_def": 2900.0,
-          "disc5_choice": "elem",
-          "true_dps": 6138.243728438825,
-          "predicted_dps": 6156.982177571077
-        },
-        {
-          "enemy_def": 2900.0,
-          "disc5_choice": "pen",
-          "true_dps": 6365.607119264724,
-          "predicted_dps": 6296.482429118803
-        },
-        {
-          "enemy_def": 3000.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 5840.550109221492,
-          "predicted_dps": 5836.060048629615
-        },
-        {
-          "enemy_def": 3000.0,
-          "disc5_choice": "elem",
-          "true_dps": 5976.455543714555,
-          "predicted_dps": 6017.280893970568
-        },
-        {
-          "enemy_def": 3000.0,
-          "disc5_choice": "pen",
-          "true_dps": 6205.021606188573,
-          "predicted_dps": 6151.24135912239
-        }
-      ]
-    },
-    {
-      "team_id": "t_remielle",
-      "true_crossover_def": 1196.1580648605443,
-      "predicted_crossover_def": 1049.8786397465294,
-      "delta_crossover": -146.27942511401488,
-      "best_agreement": 0.96,
-      "points": [
-        {
-          "enemy_def": 600.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 28022.8045623151,
-          "predicted_dps": 28050.19971010633
-        },
-        {
-          "enemy_def": 600.0,
-          "disc5_choice": "elem",
-          "true_dps": 28345.828589164226,
-          "predicted_dps": 28403.99164414614
-        },
-        {
-          "enemy_def": 600.0,
-          "disc5_choice": "pen",
-          "true_dps": 27931.983796901946,
-          "predicted_dps": 27916.058177981125
-        },
-        {
-          "enemy_def": 700.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 26147.114832575127,
-          "predicted_dps": 26040.857822993195
-        },
-        {
-          "enemy_def": 700.0,
-          "disc5_choice": "elem",
-          "true_dps": 26448.51743861776,
-          "predicted_dps": 26407.943818772386
-        },
-        {
-          "enemy_def": 700.0,
-          "disc5_choice": "pen",
-          "true_dps": 26145.60318931662,
-          "predicted_dps": 26115.253151296893
-        },
-        {
-          "enemy_def": 800.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 24506.768858135034,
-          "predicted_dps": 24392.959570040366
-        },
-        {
-          "enemy_def": 800.0,
-          "disc5_choice": "elem",
-          "true_dps": 24789.262894162443,
-          "predicted_dps": 24761.21408504912
-        },
-        {
-          "enemy_def": 800.0,
-          "disc5_choice": "pen",
-          "true_dps": 24574.903249458766,
-          "predicted_dps": 24452.186231488133
-        },
-        {
-          "enemy_def": 900.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 23060.088287997194,
-          "predicted_dps": 23022.711007081325
-        },
-        {
-          "enemy_def": 900.0,
-          "disc5_choice": "elem",
-          "true_dps": 23325.906170776234,
-          "predicted_dps": 23413.813445764918
-        },
-        {
-          "enemy_def": 900.0,
-          "disc5_choice": "pen",
-          "true_dps": 23182.915520321818,
-          "predicted_dps": 23128.63255666465
-        },
-        {
-          "enemy_def": 1000.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 21774.687603047518,
-          "predicted_dps": 21805.235985314226
-        },
-        {
-          "enemy_def": 1000.0,
-          "disc5_choice": "elem",
-          "true_dps": 22025.68843550442,
-          "predicted_dps": 22072.92758176315
-        },
-        {
-          "enemy_def": 1000.0,
-          "disc5_choice": "pen",
-          "true_dps": 21940.687462427057,
-          "predicted_dps": 21980.049301087027
-        },
-        {
-          "enemy_def": 1100.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 20625.020886941522,
-          "predicted_dps": 20720.14245825048
-        },
-        {
-          "enemy_def": 1100.0,
-          "disc5_choice": "elem",
-          "true_dps": 20862.76929952214,
-          "predicted_dps": 20930.59881563014
-        },
-        {
-          "enemy_def": 1100.0,
-          "disc5_choice": "pen",
-          "true_dps": 20825.216394839434,
-          "predicted_dps": 21023.929062588504
-        },
-        {
-          "enemy_def": 1200.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 19590.666780274445,
-          "predicted_dps": 19747.272952876607
-        },
-        {
-          "enemy_def": 1200.0,
-          "disc5_choice": "elem",
-          "true_dps": 19816.492002655435,
-          "predicted_dps": 19929.274992912236
-        },
-        {
-          "enemy_def": 1200.0,
-          "disc5_choice": "pen",
-          "true_dps": 19817.992405396468,
-          "predicted_dps": 20132.713570979053
-        },
-        {
-          "enemy_def": 1300.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 18655.104851894575,
-          "predicted_dps": 18857.2597253801
-        },
-        {
-          "enemy_def": 1300.0,
-          "disc5_choice": "elem",
-          "true_dps": 18870.145679701494,
-          "predicted_dps": 19028.89006694805
-        },
-        {
-          "enemy_def": 1300.0,
-          "disc5_choice": "pen",
-          "true_dps": 18903.950273033322,
-          "predicted_dps": 19224.224253269767
-        },
-        {
-          "enemy_def": 1400.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 17804.82659975718,
-          "predicted_dps": 18024.353779685174
-        },
-        {
-          "enemy_def": 1400.0,
-          "disc5_choice": "elem",
-          "true_dps": 18010.06611362577,
-          "predicted_dps": 18196.063852823423
-        },
-        {
-          "enemy_def": 1400.0,
-          "disc5_choice": "pen",
-          "true_dps": 18070.702226814134,
-          "predicted_dps": 18332.11188245828
-        },
-        {
-          "enemy_def": 1500.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 17028.67897117142,
-          "predicted_dps": 17238.2894128676
-        },
-        {
-          "enemy_def": 1500.0,
-          "disc5_choice": "elem",
-          "true_dps": 17224.971688445916,
-          "predicted_dps": 17390.888736437628
-        },
-        {
-          "enemy_def": 1500.0,
-          "disc5_choice": "pen",
-          "true_dps": 17307.967367859466,
-          "predicted_dps": 17523.785012468416
-        },
-        {
-          "enemy_def": 1600.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 16317.372414313802,
-          "predicted_dps": 16465.64939150344
-        },
-        {
-          "enemy_def": 1600.0,
-          "disc5_choice": "elem",
-          "true_dps": 16505.465769964463,
-          "predicted_dps": 16628.9459654427
-        },
-        {
-          "enemy_def": 1600.0,
-          "disc5_choice": "pen",
-          "true_dps": 16607.141267524272,
-          "predicted_dps": 16750.198757783368
-        },
-        {
-          "enemy_def": 1700.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 15663.107281422312,
-          "predicted_dps": 15723.769004060445
-        },
-        {
-          "enemy_def": 1700.0,
-          "disc5_choice": "elem",
-          "true_dps": 15843.65880244384,
-          "predicted_dps": 15885.030421078245
-        },
-        {
-          "enemy_def": 1700.0,
-          "disc5_choice": "pen",
-          "true_dps": 15960.967089822027,
-          "predicted_dps": 16022.271992466849
-        },
-        {
-          "enemy_def": 1800.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 15059.286646055221,
-          "predicted_dps": 15063.829082952641
-        },
-        {
-          "enemy_def": 1800.0,
-          "disc5_choice": "elem",
-          "true_dps": 15232.877815456799,
-          "predicted_dps": 15214.390803589597
-        },
-        {
-          "enemy_def": 1800.0,
-          "disc5_choice": "pen",
-          "true_dps": 15363.28131948283,
-          "predicted_dps": 15335.940586748915
-        },
-        {
-          "enemy_def": 1900.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 14500.293080871288,
-          "predicted_dps": 14507.955899362722
-        },
-        {
-          "enemy_def": 1900.0,
-          "disc5_choice": "elem",
-          "true_dps": 14667.440628543036,
-          "predicted_dps": 14672.596184515025
-        },
-        {
-          "enemy_def": 1900.0,
-          "disc5_choice": "pen",
-          "true_dps": 14808.815045627403,
-          "predicted_dps": 14747.172905994707
-        },
-        {
-          "enemy_def": 2000.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 13981.313371462864,
-          "predicted_dps": 13994.141826362964
-        },
-        {
-          "enemy_def": 2000.0,
-          "disc5_choice": "elem",
-          "true_dps": 14142.478544486376,
-          "predicted_dps": 14134.523188426763
-        },
-        {
-          "enemy_def": 2000.0,
-          "disc5_choice": "pen",
-          "true_dps": 14293.037120652785,
-          "predicted_dps": 14255.586707876886
-        },
-        {
-          "enemy_def": 2100.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 13498.199571481426,
-          "predicted_dps": 13500.936331083105
-        },
-        {
-          "enemy_def": 2100.0,
-          "disc5_choice": "elem",
-          "true_dps": 13653.795802797144,
-          "predicted_dps": 13640.985472118038
-        },
-        {
-          "enemy_def": 2100.0,
-          "disc5_choice": "pen",
-          "true_dps": 13812.029237120994,
-          "predicted_dps": 13788.13039005657
-        },
-        {
-          "enemy_def": 2200.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 13047.357902427271,
-          "predicted_dps": 13029.705634435122
-        },
-        {
-          "enemy_def": 2200.0,
-          "disc5_choice": "elem",
-          "true_dps": 13197.757198829306,
-          "predicted_dps": 13169.913938084905
-        },
-        {
-          "enemy_def": 2200.0,
-          "disc5_choice": "pen",
-          "true_dps": 13362.38558513353,
-          "predicted_dps": 13362.01377174589
-        },
-        {
-          "enemy_def": 2300.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 12625.659198405701,
-          "predicted_dps": 12577.938550008059
-        },
-        {
-          "enemy_def": 2300.0,
-          "disc5_choice": "elem",
-          "true_dps": 12771.197496216848,
-          "predicted_dps": 12719.77666229784
-        },
-        {
-          "enemy_def": 2300.0,
-          "disc5_choice": "pen",
-          "true_dps": 12941.131620981485,
-          "predicted_dps": 12956.580366074384
-        },
-        {
-          "enemy_def": 2400.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 12230.366174034829,
-          "predicted_dps": 12162.79760196898
-        },
-        {
-          "enemy_def": 2400.0,
-          "disc5_choice": "elem",
-          "true_dps": 12371.347856385388,
-          "predicted_dps": 12289.464285936972
-        },
-        {
-          "enemy_def": 2400.0,
-          "disc5_choice": "pen",
-          "true_dps": 12545.657827038429,
-          "predicted_dps": 12569.036831101497
-        },
-        {
-          "enemy_def": 2500.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 11859.073940457572,
-          "predicted_dps": 11791.907031336648
-        },
-        {
-          "enemy_def": 2500.0,
-          "disc5_choice": "elem",
-          "true_dps": 11995.77566888128,
-          "predicted_dps": 11918.67781643567
-        },
-        {
-          "enemy_def": 2500.0,
-          "disc5_choice": "pen",
-          "true_dps": 12173.665328507224,
-          "predicted_dps": 12197.309427530483
-        },
-        {
-          "enemy_def": 2600.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 11509.661037085223,
-          "predicted_dps": 11448.498234328901
-        },
-        {
-          "enemy_def": 2600.0,
-          "disc5_choice": "elem",
-          "true_dps": 11642.335018649068,
-          "predicted_dps": 11573.198901120453
-        },
-        {
-          "enemy_def": 2600.0,
-          "disc5_choice": "pen",
-          "true_dps": 11823.120960497272,
-          "predicted_dps": 11840.15766418993
-        },
-        {
-          "enemy_def": 2700.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 11180.24887231461,
-          "predicted_dps": 11141.550382738631
-        },
-        {
-          "enemy_def": 2700.0,
-          "disc5_choice": "elem",
-          "true_dps": 11309.125659214349,
-          "predicted_dps": 11239.953890567935
-        },
-        {
-          "enemy_def": 2700.0,
-          "disc5_choice": "pen",
-          "true_dps": 11492.219921841192,
-          "predicted_dps": 11508.472245671159
-        },
-        {
-          "enemy_def": 2800.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 10869.167935411031,
-          "predicted_dps": 10845.762718151891
-        },
-        {
-          "enemy_def": 2800.0,
-          "disc5_choice": "elem",
-          "true_dps": 10994.458835084844,
-          "predicted_dps": 10934.773723795874
-        },
-        {
-          "enemy_def": 2800.0,
-          "disc5_choice": "pen",
-          "true_dps": 11179.354560870679,
-          "predicted_dps": 11203.433892359184
-        },
-        {
-          "enemy_def": 2900.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 10574.929496444842,
-          "predicted_dps": 10560.352094402097
-        },
-        {
-          "enemy_def": 2900.0,
-          "disc5_choice": "elem",
-          "true_dps": 10696.828655466958,
-          "predicted_dps": 10660.302096625728
-        },
-        {
-          "enemy_def": 2900.0,
-          "disc5_choice": "pen",
-          "true_dps": 10883.088148914343,
-          "predicted_dps": 10912.754429180874
-        },
-        {
-          "enemy_def": 3000.0,
-          "disc5_choice": "atk_pct",
-          "true_dps": 10296.201781725684,
-          "predicted_dps": 10284.61501248482
-        },
-        {
-          "enemy_def": 3000.0,
-          "disc5_choice": "elem",
-          "true_dps": 10414.88799506983,
-          "predicted_dps": 10395.43400523043
-        },
-        {
-          "enemy_def": 3000.0,
-          "disc5_choice": "pen",
-          "true_dps": 10602.13273513563,
-          "predicted_dps": 10633.429455781574
-        }
-      ]
-    },
-    {
-      "team_id": "t_wanchang",
-      "true_crossover_def": 1196.1580648605316,
-      "predicted_crossover_def": 1159.121051224462,
-      "delta_crossover": -37.03701363606956,
+      "true_crossover_def": 1085.9749577467435,
+      "predicted_crossover_def": 1031.500942270284,
+      "delta_crossover": -54.4740154764595,
       "best_agreement": 1.0,
       "points": [
         {
           "enemy_def": 600.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 8407.224592559365,
-          "predicted_dps": 8385.117773793005
+          "true_dps": 17362.470353366647,
+          "predicted_dps": 17345.712278820243
         },
         {
           "enemy_def": 600.0,
           "disc5_choice": "elem",
-          "true_dps": 8585.667327692763,
-          "predicted_dps": 8631.363512231157
+          "true_dps": 17689.47893826724,
+          "predicted_dps": 17612.093894406746
         },
         {
           "enemy_def": 600.0,
           "disc5_choice": "pen",
-          "true_dps": 8479.832940120059,
-          "predicted_dps": 8525.848091070857
+          "true_dps": 17213.58764135995,
+          "predicted_dps": 17230.49532191675
         },
         {
           "enemy_def": 700.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 7844.492022776273,
-          "predicted_dps": 7800.332024584181
+          "true_dps": 16200.323743368877,
+          "predicted_dps": 16234.349229988
         },
         {
           "enemy_def": 700.0,
           "disc5_choice": "elem",
-          "true_dps": 8010.990799734745,
-          "predicted_dps": 8054.838494900174
+          "true_dps": 16505.444203443458,
+          "predicted_dps": 16449.93728842824
         },
         {
           "enemy_def": 700.0,
           "disc5_choice": "pen",
-          "true_dps": 7933.525178175072,
-          "predicted_dps": 7888.638109015207
+          "true_dps": 16173.216788451682,
+          "predicted_dps": 16131.110626626616
         },
         {
           "enemy_def": 800.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 7352.365798009884,
-          "predicted_dps": 7333.927036768346
+          "true_dps": 15183.992266369578,
+          "predicted_dps": 15270.890228110384
         },
         {
           "enemy_def": 800.0,
           "disc5_choice": "elem",
-          "true_dps": 7508.419231369957,
-          "predicted_dps": 7536.360903489529
+          "true_dps": 15469.970915899956,
+          "predicted_dps": 15511.66811564056
         },
         {
           "enemy_def": 800.0,
           "disc5_choice": "pen",
-          "true_dps": 7453.600076600606,
-          "predicted_dps": 7347.901966798708
+          "true_dps": 15252.020188873948,
+          "predicted_dps": 15253.454213841553
         },
         {
           "enemy_def": 900.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 6918.341842991591,
-          "predicted_dps": 6952.114004415911
+          "true_dps": 14287.652699287548,
+          "predicted_dps": 14391.813535566329
         },
         {
           "enemy_def": 900.0,
           "disc5_choice": "elem",
-          "true_dps": 7065.183149234777,
-          "predicted_dps": 7072.832831479296
+          "true_dps": 14556.74949229311,
+          "predicted_dps": 14636.221730871828
         },
         {
           "enemy_def": 900.0,
           "disc5_choice": "pen",
-          "true_dps": 7028.615507929593,
-          "predicted_dps": 6947.893300190739
+          "true_dps": 14430.54181048331,
+          "predicted_dps": 14438.316563849625
         },
         {
           "enemy_def": 1000.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 6532.704059101312,
-          "predicted_dps": 6563.94878557373
+          "true_dps": 13491.239505347328,
+          "predicted_dps": 13565.170217370374
         },
         {
           "enemy_def": 1000.0,
           "disc5_choice": "elem",
-          "true_dps": 6671.360231217231,
-          "predicted_dps": 6689.040145755442
+          "true_dps": 13745.33647711512,
+          "predicted_dps": 13776.628092524774
         },
         {
           "enemy_def": 1000.0,
           "disc5_choice": "pen",
-          "true_dps": 6649.6225505772245,
-          "predicted_dps": 6627.251142810961
+          "true_dps": 13693.359002565667,
+          "predicted_dps": 13737.325016016934
         },
         {
           "enemy_def": 1100.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 6187.788322084347,
-          "predicted_dps": 6212.77528752199
+          "true_dps": 12778.924853533847,
+          "predicted_dps": 12817.203591611385
         },
         {
           "enemy_def": 1100.0,
           "disc5_choice": "elem",
-          "true_dps": 6319.123682578516,
-          "predicted_dps": 6341.246143269293
+          "true_dps": 13019.605934500805,
+          "predicted_dps": 13027.19188733238
         },
         {
           "enemy_def": 1100.0,
           "disc5_choice": "pen",
-          "true_dps": 6309.520109589366,
-          "predicted_dps": 6337.767558810536
+          "true_dps": 13028.084988121524,
+          "predicted_dps": 13112.65675005192
         },
         {
           "enemy_def": 1200.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 5877.467944848422,
-          "predicted_dps": 5892.15236416189
+          "true_dps": 12138.056004309483,
+          "predicted_dps": 12138.683834512085
         },
         {
           "enemy_def": 1200.0,
           "disc5_choice": "elem",
-          "true_dps": 6002.2167777350605,
-          "predicted_dps": 6024.336082986627
+          "true_dps": 12366.666820433566,
+          "predicted_dps": 12353.697254422816
         },
         {
           "enemy_def": 1200.0,
           "disc5_choice": "pen",
-          "true_dps": 6002.6004824673155,
-          "predicted_dps": 6026.741332435948
+          "true_dps": 12424.654429707729,
+          "predicted_dps": 12485.234135605075
         },
         {
           "enemy_def": 1300.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 5596.786572124047,
-          "predicted_dps": 5612.691047639653
+          "true_dps": 11558.397169337682,
+          "predicted_dps": 11585.13264356091
         },
         {
           "enemy_def": 1300.0,
           "disc5_choice": "elem",
-          "true_dps": 5715.577963134532,
-          "predicted_dps": 5735.412834009672
+          "true_dps": 11776.090563488311,
+          "predicted_dps": 11816.260902143546
         },
         {
           "enemy_def": 1300.0,
           "disc5_choice": "pen",
-          "true_dps": 5724.222963625804,
-          "predicted_dps": 5746.197888868459
+          "true_dps": 11874.802295965077,
+          "predicted_dps": 11883.084445413742
         },
         {
           "enemy_def": 1400.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 5341.691468563243,
-          "predicted_dps": 5355.719027498068
+          "true_dps": 11031.578702184643,
+          "predicted_dps": 11069.762574809956
         },
         {
           "enemy_def": 1400.0,
           "disc5_choice": "elem",
-          "true_dps": 5455.068484413725,
-          "predicted_dps": 5467.89580000426
+          "true_dps": 11239.349881469703,
+          "predicted_dps": 11306.363647474842
         },
         {
           "enemy_def": 1400.0,
           "disc5_choice": "pen",
-          "true_dps": 5470.575229995805,
-          "predicted_dps": 5487.417859981426
+          "true_dps": 11371.677473499947,
+          "predicted_dps": 11392.082168440624
         },
         {
           "enemy_def": 1500.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 5108.836565835987,
-          "predicted_dps": 5116.196708473521
+          "true_dps": 10550.690354225417,
+          "predicted_dps": 10583.331768789727
         },
         {
           "enemy_def": 1500.0,
           "disc5_choice": "elem",
-          "true_dps": 5217.271253183832,
-          "predicted_dps": 5218.830652900902
+          "true_dps": 10749.404376610517,
+          "predicted_dps": 10804.559792340002
         },
         {
           "enemy_def": 1500.0,
           "disc5_choice": "pen",
-          "true_dps": 5238.496111068106,
-          "predicted_dps": 5242.621638590093
+          "true_dps": 10909.552051752193,
+          "predicted_dps": 10911.441333160057
         },
         {
           "enemy_def": 1600.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 4895.434871356622,
-          "predicted_dps": 4882.225756005846
+          "true_dps": 10109.976471425693,
+          "predicted_dps": 10120.11933766558
         },
         {
           "enemy_def": 1600.0,
           "disc5_choice": "elem",
-          "true_dps": 4999.340123142737,
-          "predicted_dps": 4985.835384618618
+          "true_dps": 10300.38999162261,
+          "predicted_dps": 10322.431509808932
         },
         {
           "enemy_def": 1600.0,
           "disc5_choice": "pen",
-          "true_dps": 5025.342054824825,
-          "predicted_dps": 5007.075992068752
+          "true_dps": 10483.599672686554,
+          "predicted_dps": 10460.113412897765
         },
         {
           "enemy_def": 1700.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 4699.146384133021,
-          "predicted_dps": 4677.818464812519
+          "true_dps": 9704.604519884964,
+          "predicted_dps": 9709.618952688088
         },
         {
           "enemy_def": 1700.0,
           "disc5_choice": "elem",
-          "true_dps": 4798.885426946155,
-          "predicted_dps": 4779.620365405302
+          "true_dps": 9887.383175599249,
+          "predicted_dps": 9895.322981069832
         },
         {
           "enemy_def": 1700.0,
           "disc5_choice": "pen",
-          "true_dps": 4828.885202185576,
-          "predicted_dps": 4786.164946673362
+          "true_dps": 10089.724489951164,
+          "predicted_dps": 10044.091262355729
         },
         {
           "enemy_def": 1800.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 4517.991936016867,
-          "predicted_dps": 4502.349967579581
+          "true_dps": 9330.48715211762,
+          "predicted_dps": 9309.389486648251
         },
         {
           "enemy_def": 1800.0,
           "disc5_choice": "elem",
-          "true_dps": 4613.885988744684,
-          "predicted_dps": 4586.897393282785
+          "true_dps": 9506.219599053404,
+          "predicted_dps": 9497.03576161063
         },
         {
           "enemy_def": 1800.0,
           "disc5_choice": "pen",
-          "true_dps": 4647.234662556637,
-          "predicted_dps": 4592.970657894972
+          "true_dps": 9724.427722583829,
+          "predicted_dps": 9692.563216775801
         },
         {
           "enemy_def": 1900.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 4350.28622198506,
-          "predicted_dps": 4345.357823193135
+          "true_dps": 8984.143902224612,
+          "predicted_dps": 8951.565269603523
         },
         {
           "enemy_def": 1900.0,
           "disc5_choice": "elem",
-          "true_dps": 4442.620733037756,
-          "predicted_dps": 4424.379170431068
+          "true_dps": 9153.353244225882,
+          "predicted_dps": 9140.51632412327
         },
         {
           "enemy_def": 1900.0,
           "disc5_choice": "pen",
-          "true_dps": 4478.775047723658,
-          "predicted_dps": 4441.334568906448
+          "true_dps": 9384.702485210677,
+          "predicted_dps": 9367.21686182917
         },
         {
           "enemy_def": 2000.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 4194.585211892539,
-          "predicted_dps": 4196.357163998418
+          "true_dps": 8662.592581457806,
+          "predicted_dps": 8625.061589475787
         },
         {
           "enemy_def": 2000.0,
           "disc5_choice": "elem",
-          "true_dps": 4283.614980244707,
-          "predicted_dps": 4276.942950615421
+          "true_dps": 8825.745755169837,
+          "predicted_dps": 8809.55470634752
         },
         {
           "enemy_def": 2000.0,
           "disc5_choice": "pen",
-          "true_dps": 4322.11800118472,
-          "predicted_dps": 4308.331633334252
+          "true_dps": 9067.950130597543,
+          "predicted_dps": 9077.698085080308
         },
         {
           "enemy_def": 2100.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 4049.644465109798,
-          "predicted_dps": 4054.624239508681
+          "true_dps": 8363.26319025332,
+          "predicted_dps": 8344.212012163025
         },
         {
           "enemy_def": 2100.0,
           "disc5_choice": "elem",
-          "true_dps": 4135.597876573501,
-          "predicted_dps": 4136.698157584837
+          "true_dps": 8520.778728384425,
+          "predicted_dps": 8518.636255569361
         },
         {
           "enemy_def": 2100.0,
           "disc5_choice": "pen",
-          "true_dps": 4176.063623462922,
-          "predicted_dps": 4181.755155348179
+          "true_dps": 8771.913131619329,
+          "predicted_dps": 8797.827673566786
         },
         {
           "enemy_def": 2200.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 3914.385798940466,
-          "predicted_dps": 3932.2038300079676
+          "true_dps": 8083.929082362427,
+          "predicted_dps": 8077.35605373928
         },
         {
           "enemy_def": 2200.0,
           "disc5_choice": "elem",
-          "true_dps": 3997.4683549778597,
-          "predicted_dps": 4010.105216208889
+          "true_dps": 8236.183580475796,
+          "predicted_dps": 8254.215938027566
         },
         {
           "enemy_def": 2200.0,
           "disc5_choice": "pen",
-          "true_dps": 4039.5695116611314,
-          "predicted_dps": 4057.1264748168433
+          "true_dps": 8494.620803561422,
+          "predicted_dps": 8518.005448019498
         },
         {
           "enemy_def": 2300.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 3787.8704208234494,
-          "predicted_dps": 3825.1191764151336
+          "true_dps": 7822.651477890467,
+          "predicted_dps": 7822.359083058472
         },
         {
           "enemy_def": 2300.0,
           "disc5_choice": "elem",
-          "true_dps": 3868.2676970923435,
-          "predicted_dps": 3902.0227729577437
+          "true_dps": 7969.98501614238,
+          "predicted_dps": 8002.493962288579
         },
         {
           "enemy_def": 2300.0,
           "disc5_choice": "pen",
-          "true_dps": 3911.725714103636,
-          "predicted_dps": 3938.036250325873
+          "true_dps": 8234.34508527325,
+          "predicted_dps": 8265.877222166382
         },
         {
           "enemy_def": 2400.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 3669.277107710631,
-          "predicted_dps": 3722.317312960522
+          "true_dps": 7577.734399684753,
+          "predicted_dps": 7586.765493505036
         },
         {
           "enemy_def": 2400.0,
           "disc5_choice": "elem",
-          "true_dps": 3747.1572494689135,
-          "predicted_dps": 3800.7925560005115
+          "true_dps": 7720.455115824835,
+          "predicted_dps": 7761.482305435891
         },
         {
           "enemy_def": 2400.0,
           "disc5_choice": "pen",
-          "true_dps": 3791.7343212040314,
-          "predicted_dps": 3824.013101432074
+          "true_dps": 7989.564266570465,
+          "predicted_dps": 8028.71170902233
         },
         {
           "enemy_def": 2500.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 3557.8843600569994,
-          "predicted_dps": 3619.9273228690545
+          "true_dps": 7347.687818030695,
+          "predicted_dps": 7362.59478954287
         },
         {
           "enemy_def": 2500.0,
           "disc5_choice": "elem",
-          "true_dps": 3633.400198786798,
-          "predicted_dps": 3691.6529508867698
+          "true_dps": 7486.07578626124,
+          "predicted_dps": 7530.306632647372
         },
         {
           "enemy_def": 2500.0,
           "disc5_choice": "pen",
-          "true_dps": 3678.89272046168,
-          "predicted_dps": 3714.643378393739
+          "true_dps": 7758.933042249683,
+          "predicted_dps": 7801.225214056565
         },
         {
           "enemy_def": 2600.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 3453.0557106740584,
-          "predicted_dps": 3507.464288085297
+          "true_dps": 7131.197310722777,
+          "predicted_dps": 7147.213944761846
         },
         {
           "enemy_def": 2600.0,
           "disc5_choice": "elem",
-          "true_dps": 3526.3465688873634,
-          "predicted_dps": 3583.7999732158496
+          "true_dps": 7265.507849129207,
+          "predicted_dps": 7303.656918780648
         },
         {
           "enemy_def": 2600.0,
           "disc5_choice": "pen",
-          "true_dps": 3572.5797698240403,
-          "predicted_dps": 3615.5749169973624
+          "true_dps": 7541.257640144848,
+          "predicted_dps": 7583.310190672243
         },
         {
           "enemy_def": 2700.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 3354.227556390313,
-          "predicted_dps": 3402.218652936417
+          "true_dps": 6927.098933197798,
+          "predicted_dps": 6929.557261479233
         },
         {
           "enemy_def": 2700.0,
           "disc5_choice": "elem",
-          "true_dps": 3425.420794162482,
-          "predicted_dps": 3480.016368043429
+          "true_dps": 7057.565437877655,
+          "predicted_dps": 7082.032952132041
         },
         {
           "enemy_def": 2700.0,
           "disc5_choice": "pen",
-          "true_dps": 3472.2443123400576,
-          "predicted_dps": 3524.2047206883635
+          "true_dps": 7335.475046600991,
+          "predicted_dps": 7361.08257478625
         },
         {
           "enemy_def": 2800.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 3260.8990211540777,
-          "predicted_dps": 3301.2501837009204
+          "true_dps": 6734.35828397137,
+          "predicted_dps": 6717.35978688429
         },
         {
           "enemy_def": 2800.0,
           "disc5_choice": "elem",
-          "true_dps": 3330.1113675024244,
-          "predicted_dps": 3379.3678903584114
+          "true_dps": 6861.194668877164,
+          "predicted_dps": 6868.466917472364
         },
         {
           "enemy_def": 2800.0,
           "disc5_choice": "pen",
-          "true_dps": 3377.3955819451967,
-          "predicted_dps": 3436.1566146695386
+          "true_dps": 7140.635562054378,
+          "predicted_dps": 7145.729697120135
         },
         {
           "enemy_def": 2900.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 3172.6234656274373,
-          "predicted_dps": 3203.8239647143128
+          "true_dps": 6552.0529703825405,
+          "predicted_dps": 6540.873099889176
         },
         {
           "enemy_def": 2900.0,
           "disc5_choice": "elem",
-          "true_dps": 3239.962169681568,
-          "predicted_dps": 3279.811941932181
+          "true_dps": 6675.455776920554,
+          "predicted_dps": 6680.538599747971
         },
         {
           "enemy_def": 2900.0,
           "disc5_choice": "pen",
-          "true_dps": 3287.595146554002,
-          "predicted_dps": 3351.197477195261
+          "true_dps": 6955.88807951739,
+          "predicted_dps": 6948.0343044151605
         },
         {
           "enemy_def": 3000.0,
           "disc5_choice": "atk_pct",
-          "true_dps": 3089.00133949071,
-          "predicted_dps": 3109.286392545191
+          "true_dps": 6379.357847283371,
+          "predicted_dps": 6377.271927350635
         },
         {
           "enemy_def": 3000.0,
           "disc5_choice": "elem",
-          "true_dps": 3154.565169953535,
-          "predicted_dps": 3183.630284971081
+          "true_dps": 6499.50807589471,
+          "predicted_dps": 6505.565300900683
         },
         {
           "enemy_def": 3000.0,
           "disc5_choice": "pen",
-          "true_dps": 3202.4501083690825,
-          "predicted_dps": 3269.1178953577473
+          "true_dps": 6780.467602209289,
+          "predicted_dps": 6763.998034336139
+        }
+      ]
+    },
+    {
+      "team_id": "t_remielle",
+      "true_crossover_def": 1156.4679249159453,
+      "predicted_crossover_def": 1163.676068571063,
+      "delta_crossover": 7.208143655117738,
+      "best_agreement": 1.0,
+      "points": [
+        {
+          "enemy_def": 600.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 31596.20344027129,
+          "predicted_dps": 31531.774858986693
+        },
+        {
+          "enemy_def": 600.0,
+          "disc5_choice": "elem",
+          "true_dps": 31975.47851778458,
+          "predicted_dps": 31970.348193111822
+        },
+        {
+          "enemy_def": 600.0,
+          "disc5_choice": "pen",
+          "true_dps": 31545.503297608608,
+          "predicted_dps": 31478.055493530734
+        },
+        {
+          "enemy_def": 700.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 29481.33038536692,
+          "predicted_dps": 29286.961471746697
+        },
+        {
+          "enemy_def": 700.0,
+          "disc5_choice": "elem",
+          "true_dps": 29835.218911507167,
+          "predicted_dps": 29710.54427956981
+        },
+        {
+          "enemy_def": 700.0,
+          "disc5_choice": "pen",
+          "true_dps": 29525.277057894953,
+          "predicted_dps": 29374.37859977405
+        },
+        {
+          "enemy_def": 800.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 27631.81154061366,
+          "predicted_dps": 27424.474467714306
+        },
+        {
+          "enemy_def": 800.0,
+          "disc5_choice": "elem",
+          "true_dps": 27963.49877904122,
+          "predicted_dps": 27825.609366784083
+        },
+        {
+          "enemy_def": 800.0,
+          "disc5_choice": "pen",
+          "true_dps": 27749.256945928606,
+          "predicted_dps": 27567.584837859868
+        },
+        {
+          "enemy_def": 900.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 26000.653834556182,
+          "predicted_dps": 25844.26726665088
+        },
+        {
+          "enemy_def": 900.0,
+          "disc5_choice": "elem",
+          "true_dps": 26312.76095265154,
+          "predicted_dps": 26224.449591376426
+        },
+        {
+          "enemy_def": 900.0,
+          "disc5_choice": "pen",
+          "true_dps": 26175.54111201812,
+          "predicted_dps": 26017.08765889003
+        },
+        {
+          "enemy_def": 1000.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 24551.342026609906,
+          "predicted_dps": 24430.491846748
+        },
+        {
+          "enemy_def": 1000.0,
+          "disc5_choice": "elem",
+          "true_dps": 24846.05186944911,
+          "predicted_dps": 24810.381604285423
+        },
+        {
+          "enemy_def": 1000.0,
+          "disc5_choice": "pen",
+          "true_dps": 24771.321740017414,
+          "predicted_dps": 24655.890605640743
+        },
+        {
+          "enemy_def": 1100.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 23255.07264822501,
+          "predicted_dps": 23151.44767801036
+        },
+        {
+          "enemy_def": 1100.0,
+          "disc5_choice": "elem",
+          "true_dps": 23534.222309288125,
+          "predicted_dps": 23531.0727496927
+        },
+        {
+          "enemy_def": 1100.0,
+          "disc5_choice": "pen",
+          "true_dps": 23510.539201958472,
+          "predicted_dps": 23446.718283247752
+        },
+        {
+          "enemy_def": 1200.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 22088.820258645024,
+          "predicted_dps": 22030.09580773183
+        },
+        {
+          "enemy_def": 1200.0,
+          "disc5_choice": "elem",
+          "true_dps": 22353.970438210486,
+          "predicted_dps": 22326.989224246983
+        },
+        {
+          "enemy_def": 1200.0,
+          "disc5_choice": "pen",
+          "true_dps": 22372.22814482947,
+          "predicted_dps": 22375.109121150657
+        },
+        {
+          "enemy_def": 1300.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 21033.957782109923,
+          "predicted_dps": 20967.16874540936
+        },
+        {
+          "enemy_def": 1300.0,
+          "disc5_choice": "elem",
+          "true_dps": 21286.445584427755,
+          "predicted_dps": 21249.14419093775
+        },
+        {
+          "enemy_def": 1300.0,
+          "disc5_choice": "pen",
+          "true_dps": 21339.328167235642,
+          "predicted_dps": 21325.20445293153
+        },
+        {
+          "enemy_def": 1400.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 20075.25414573299,
+          "predicted_dps": 20066.879880744855
+        },
+        {
+          "enemy_def": 1400.0,
+          "disc5_choice": "elem",
+          "true_dps": 20316.233844025395,
+          "predicted_dps": 20352.97190590384
+        },
+        {
+          "enemy_def": 1400.0,
+          "disc5_choice": "pen",
+          "true_dps": 20397.81340206203,
+          "predicted_dps": 20421.7514304249
+        },
+        {
+          "enemy_def": 1500.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 19200.134087069822,
+          "predicted_dps": 19261.04880411736
+        },
+        {
+          "enemy_def": 1500.0,
+          "disc5_choice": "elem",
+          "true_dps": 19430.609003396563,
+          "predicted_dps": 19492.530963380836
+        },
+        {
+          "enemy_def": 1500.0,
+          "disc5_choice": "pen",
+          "true_dps": 19536.045361412223,
+          "predicted_dps": 19596.99968134263
+        },
+        {
+          "enemy_def": 1600.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 18398.123473574844,
+          "predicted_dps": 18490.138869254093
+        },
+        {
+          "enemy_def": 1600.0,
+          "disc5_choice": "elem",
+          "true_dps": 18618.971200414246,
+          "predicted_dps": 18671.59382658059
+        },
+        {
+          "enemy_def": 1600.0,
+          "disc5_choice": "pen",
+          "true_dps": 18744.28487762887,
+          "predicted_dps": 18808.86496517741
+        },
+        {
+          "enemy_def": 1700.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 17660.428065652835,
+          "predicted_dps": 17749.299218415596
+        },
+        {
+          "enemy_def": 1700.0,
+          "disc5_choice": "elem",
+          "true_dps": 17872.420631031157,
+          "predicted_dps": 17906.69226373029
+        },
+        {
+          "enemy_def": 1700.0,
+          "disc5_choice": "pen",
+          "true_dps": 18014.319244779013,
+          "predicted_dps": 18084.67804057191
+        },
+        {
+          "enemy_def": 1800.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 16979.60971308334,
+          "predicted_dps": 17045.406656855146
+        },
+        {
+          "enemy_def": 1800.0,
+          "disc5_choice": "elem",
+          "true_dps": 17183.42985882487,
+          "predicted_dps": 17181.51116405279
+        },
+        {
+          "enemy_def": 1800.0,
+          "disc5_choice": "pen",
+          "true_dps": 17339.17399750017,
+          "predicted_dps": 17401.872772722032
+        },
+        {
+          "enemy_def": 1900.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 16349.33466805426,
+          "predicted_dps": 16411.166681908035
+        },
+        {
+          "enemy_def": 1900.0,
+          "disc5_choice": "elem",
+          "true_dps": 16545.589106826916,
+          "predicted_dps": 16545.16248072225
+        },
+        {
+          "enemy_def": 1900.0,
+          "disc5_choice": "pen",
+          "true_dps": 16712.887702896816,
+          "predicted_dps": 16747.93489208741
+        },
+        {
+          "enemy_def": 2000.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 15764.175946935642,
+          "predicted_dps": 15827.405471019625
+        },
+        {
+          "enemy_def": 2000.0,
+          "disc5_choice": "elem",
+          "true_dps": 15953.406246883216,
+          "predicted_dps": 15959.477359524924
+        },
+        {
+          "enemy_def": 2000.0,
+          "disc5_choice": "pen",
+          "true_dps": 16130.3342396949,
+          "predicted_dps": 16173.110368621054
+        },
+        {
+          "enemy_def": 2100.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 15219.456667497641,
+          "predicted_dps": 15269.804823116216
+        },
+        {
+          "enemy_def": 2100.0,
+          "disc5_choice": "elem",
+          "true_dps": 15402.148256320563,
+          "predicted_dps": 15402.359924568187
+        },
+        {
+          "enemy_def": 2100.0,
+          "disc5_choice": "pen",
+          "true_dps": 15587.081266542622,
+          "predicted_dps": 15637.407354462608
+        },
+        {
+          "enemy_def": 2200.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 14711.124781475677,
+          "predicted_dps": 14739.854553196601
+        },
+        {
+          "enemy_def": 2200.0,
+          "disc5_choice": "elem",
+          "true_dps": 14887.71444682422,
+          "predicted_dps": 14871.15244365582
+        },
+        {
+          "enemy_def": 2200.0,
+          "disc5_choice": "pen",
+          "true_dps": 15079.276555387358,
+          "predicted_dps": 15125.008165694533
+        },
+        {
+          "enemy_def": 2300.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 14235.652099462888,
+          "predicted_dps": 14242.554313109384
+        },
+        {
+          "enemy_def": 2300.0,
+          "disc5_choice": "elem",
+          "true_dps": 14406.534277243602,
+          "predicted_dps": 14363.551641950864
+        },
+        {
+          "enemy_def": 2300.0,
+          "disc5_choice": "pen",
+          "true_dps": 14603.555986465466,
+          "predicted_dps": 14645.2216574765
+        },
+        {
+          "enemy_def": 2400.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 13789.952284201057,
+          "predicted_dps": 13785.749873111636
+        },
+        {
+          "enemy_def": 2400.0,
+          "disc5_choice": "elem",
+          "true_dps": 13955.484362489577,
+          "predicted_dps": 13907.520675797112
+        },
+        {
+          "enemy_def": 2400.0,
+          "disc5_choice": "pen",
+          "true_dps": 14156.968532532714,
+          "predicted_dps": 14184.001832962902
+        },
+        {
+          "enemy_def": 2500.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 13371.313781341281,
+          "predicted_dps": 13383.263813193438
+        },
+        {
+          "enemy_def": 2500.0,
+          "disc5_choice": "elem",
+          "true_dps": 13531.820599208171,
+          "predicted_dps": 13497.130865991847
+        },
+        {
+          "enemy_def": 2500.0,
+          "disc5_choice": "pen",
+          "true_dps": 13736.914678308101,
+          "predicted_dps": 13765.584493824235
+        },
+        {
+          "enemy_def": 2600.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 12977.344606876304,
+          "predicted_dps": 13000.81059997879
+        },
+        {
+          "enemy_def": 2600.0,
+          "disc5_choice": "elem",
+          "true_dps": 13133.1222904513,
+          "predicted_dps": 13117.328913405925
+        },
+        {
+          "enemy_def": 2600.0,
+          "disc5_choice": "pen",
+          "true_dps": 13341.095546827373,
+          "predicted_dps": 13363.57353350748
+        },
+        {
+          "enemy_def": 2700.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 12605.926615838058,
+          "predicted_dps": 12623.911752505332
+        },
+        {
+          "enemy_def": 2700.0,
+          "disc5_choice": "elem",
+          "true_dps": 12757.24586542407,
+          "predicted_dps": 12747.936685060706
+        },
+        {
+          "enemy_def": 2700.0,
+          "disc5_choice": "pen",
+          "true_dps": 12967.470620232956,
+          "predicted_dps": 12977.285525659978
+        },
+        {
+          "enemy_def": 2800.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 12255.177405603275,
+          "predicted_dps": 12267.617132567368
+        },
+        {
+          "enemy_def": 2800.0,
+          "disc5_choice": "elem",
+          "true_dps": 12402.286325484618,
+          "predicted_dps": 12391.975032380458
+        },
+        {
+          "enemy_def": 2800.0,
+          "disc5_choice": "pen",
+          "true_dps": 12614.222406157463,
+          "predicted_dps": 12629.484618550105
+        },
+        {
+          "enemy_def": 2900.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 11923.418407075847,
+          "predicted_dps": 11932.689245905927
+        },
+        {
+          "enemy_def": 2900.0,
+          "disc5_choice": "elem",
+          "true_dps": 12066.544952298786,
+          "predicted_dps": 12060.625982566546
+        },
+        {
+          "enemy_def": 2900.0,
+          "disc5_choice": "pen",
+          "true_dps": 12279.72675299363,
+          "predicted_dps": 12293.885519183797
+        },
+        {
+          "enemy_def": 3000.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 11609.148022071213,
+          "predicted_dps": 11609.113210412208
+        },
+        {
+          "enemy_def": 3000.0,
+          "disc5_choice": "elem",
+          "true_dps": 11748.502122770615,
+          "predicted_dps": 11732.283339759937
+        },
+        {
+          "enemy_def": 3000.0,
+          "disc5_choice": "pen",
+          "true_dps": 11962.527787018927,
+          "predicted_dps": 11969.661020678603
+        }
+      ]
+    },
+    {
+      "team_id": "t_wanchang",
+      "true_crossover_def": 1196.158064860549,
+      "predicted_crossover_def": 1070.618810097351,
+      "delta_crossover": -125.53925476319819,
+      "best_agreement": 0.96,
+      "points": [
+        {
+          "enemy_def": 600.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 9160.501522868593,
+          "predicted_dps": 9110.746624531024
+        },
+        {
+          "enemy_def": 600.0,
+          "disc5_choice": "elem",
+          "true_dps": 9338.944258001991,
+          "predicted_dps": 9320.740968868173
+        },
+        {
+          "enemy_def": 600.0,
+          "disc5_choice": "pen",
+          "true_dps": 9233.109870429287,
+          "predicted_dps": 9172.850155105387
+        },
+        {
+          "enemy_def": 700.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 8547.34881049452,
+          "predicted_dps": 8505.499788185403
+        },
+        {
+          "enemy_def": 700.0,
+          "disc5_choice": "elem",
+          "true_dps": 8713.847587452994,
+          "predicted_dps": 8692.618734405973
+        },
+        {
+          "enemy_def": 700.0,
+          "disc5_choice": "pen",
+          "true_dps": 8636.38196589332,
+          "predicted_dps": 8536.203030615088
+        },
+        {
+          "enemy_def": 800.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 8011.128684365633,
+          "predicted_dps": 7981.495418236145
+        },
+        {
+          "enemy_def": 800.0,
+          "disc5_choice": "elem",
+          "true_dps": 8167.182117725706,
+          "predicted_dps": 8150.093494062802
+        },
+        {
+          "enemy_def": 800.0,
+          "disc5_choice": "pen",
+          "true_dps": 8112.362962956354,
+          "predicted_dps": 8004.536425640731
+        },
+        {
+          "enemy_def": 900.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 7538.216719527048,
+          "predicted_dps": 7487.057597943068
+        },
+        {
+          "enemy_def": 900.0,
+          "disc5_choice": "elem",
+          "true_dps": 7685.058025770233,
+          "predicted_dps": 7649.120192958436
+        },
+        {
+          "enemy_def": 900.0,
+          "disc5_choice": "pen",
+          "true_dps": 7648.490384465049,
+          "predicted_dps": 7567.503314220662
+        },
+        {
+          "enemy_def": 1000.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 7118.026266933565,
+          "predicted_dps": 7061.326499531746
+        },
+        {
+          "enemy_def": 1000.0,
+          "disc5_choice": "elem",
+          "true_dps": 7256.682439049485,
+          "predicted_dps": 7222.765900609186
+        },
+        {
+          "enemy_def": 1000.0,
+          "disc5_choice": "pen",
+          "true_dps": 7234.944758409479,
+          "predicted_dps": 7185.775916991692
+        },
+        {
+          "enemy_def": 1100.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 6742.206506271815,
+          "predicted_dps": 6701.051511012471
+        },
+        {
+          "enemy_def": 1100.0,
+          "disc5_choice": "elem",
+          "true_dps": 6873.541866765984,
+          "predicted_dps": 6821.297055660134
+        },
+        {
+          "enemy_def": 1100.0,
+          "disc5_choice": "pen",
+          "true_dps": 6863.938293776834,
+          "predicted_dps": 6836.686860892809
+        },
+        {
+          "enemy_def": 1200.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 6404.081806859989,
+          "predicted_dps": 6376.694682114507
+        },
+        {
+          "enemy_def": 1200.0,
+          "disc5_choice": "elem",
+          "true_dps": 6528.830639746629,
+          "predicted_dps": 6462.0332927983345
+        },
+        {
+          "enemy_def": 1200.0,
+          "disc5_choice": "pen",
+          "true_dps": 6529.214344478882,
+          "predicted_dps": 6506.820496155479
+        },
+        {
+          "enemy_def": 1300.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 6098.251730123599,
+          "predicted_dps": 6066.467207161633
+        },
+        {
+          "enemy_def": 1300.0,
+          "disc5_choice": "elem",
+          "true_dps": 6217.043121134086,
+          "predicted_dps": 6131.0481222039725
+        },
+        {
+          "enemy_def": 1300.0,
+          "disc5_choice": "pen",
+          "true_dps": 6225.688121625358,
+          "predicted_dps": 6209.055048224145
+        },
+        {
+          "enemy_def": 1400.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 5820.300420637565,
+          "predicted_dps": 5783.667846539924
+        },
+        {
+          "enemy_def": 1400.0,
+          "disc5_choice": "elem",
+          "true_dps": 5933.6774364880475,
+          "predicted_dps": 5852.498245104634
+        },
+        {
+          "enemy_def": 1400.0,
+          "disc5_choice": "pen",
+          "true_dps": 5949.1841820701275,
+          "predicted_dps": 5915.900515743846
+        },
+        {
+          "enemy_def": 1500.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 5566.582006485971,
+          "predicted_dps": 5541.8495095204435
+        },
+        {
+          "enemy_def": 1500.0,
+          "disc5_choice": "elem",
+          "true_dps": 5675.016693833817,
+          "predicted_dps": 5617.007018791841
+        },
+        {
+          "enemy_def": 1500.0,
+          "disc5_choice": "pen",
+          "true_dps": 5696.24155171809,
+          "predicted_dps": 5657.807925725496
+        },
+        {
+          "enemy_def": 1600.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 5334.059783992822,
+          "predicted_dps": 5326.671220368662
+        },
+        {
+          "enemy_def": 1600.0,
+          "disc5_choice": "elem",
+          "true_dps": 5437.965035778937,
+          "predicted_dps": 5399.592688120112
+        },
+        {
+          "enemy_def": 1600.0,
+          "disc5_choice": "pen",
+          "true_dps": 5463.966967461026,
+          "predicted_dps": 5436.088571498378
+        },
+        {
+          "enemy_def": 1700.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 5120.184090969854,
+          "predicted_dps": 5124.124119718965
+        },
+        {
+          "enemy_def": 1700.0,
+          "disc5_choice": "elem",
+          "true_dps": 5219.92313378299,
+          "predicted_dps": 5198.245958862457
+        },
+        {
+          "enemy_def": 1700.0,
+          "disc5_choice": "pen",
+          "true_dps": 5249.92290902241,
+          "predicted_dps": 5232.057135198738
+        },
+        {
+          "enemy_def": 1800.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 4922.798428249352,
+          "predicted_dps": 4933.447017701168
+        },
+        {
+          "enemy_def": 1800.0,
+          "disc5_choice": "elem",
+          "true_dps": 5018.692480977169,
+          "predicted_dps": 5003.520396281156
+        },
+        {
+          "enemy_def": 1800.0,
+          "disc5_choice": "pen",
+          "true_dps": 5052.041154789121,
+          "predicted_dps": 5041.615327000638
+        },
+        {
+          "enemy_def": 1900.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 4740.066489561551,
+          "predicted_dps": 4732.168773362497
+        },
+        {
+          "enemy_def": 1900.0,
+          "disc5_choice": "elem",
+          "true_dps": 4832.401000614245,
+          "predicted_dps": 4808.2451554264735
+        },
+        {
+          "enemy_def": 1900.0,
+          "disc5_choice": "pen",
+          "true_dps": 4868.555315300147,
+          "predicted_dps": 4846.231858088144
+        },
+        {
+          "enemy_def": 2000.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 4570.414861445532,
+          "predicted_dps": 4559.670269881428
+        },
+        {
+          "enemy_def": 2000.0,
+          "disc5_choice": "elem",
+          "true_dps": 4659.4446297977,
+          "predicted_dps": 4625.4151754285795
+        },
+        {
+          "enemy_def": 2000.0,
+          "disc5_choice": "pen",
+          "true_dps": 4697.947650737714,
+          "predicted_dps": 4660.867424643866
+        },
+        {
+          "enemy_def": 2100.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 4412.487602929792,
+          "predicted_dps": 4414.11540880857
+        },
+        {
+          "enemy_def": 2100.0,
+          "disc5_choice": "elem",
+          "true_dps": 4498.441014393496,
+          "predicted_dps": 4463.276550090273
+        },
+        {
+          "enemy_def": 2100.0,
+          "disc5_choice": "pen",
+          "true_dps": 4538.906761282916,
+          "predicted_dps": 4494.523159634826
+        },
+        {
+          "enemy_def": 2200.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 4265.109927481235,
+          "predicted_dps": 4275.722209879554
+        },
+        {
+          "enemy_def": 2200.0,
+          "disc5_choice": "elem",
+          "true_dps": 4348.192483518629,
+          "predicted_dps": 4321.783168078082
+        },
+        {
+          "enemy_def": 2200.0,
+          "disc5_choice": "pen",
+          "true_dps": 4390.293640201901,
+          "predicted_dps": 4361.511281825486
+        },
+        {
+          "enemy_def": 2300.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 4127.258927885849,
+          "predicted_dps": 4140.605751519834
+        },
+        {
+          "enemy_def": 2300.0,
+          "disc5_choice": "elem",
+          "true_dps": 4207.656204154743,
+          "predicted_dps": 4190.290376798839
+        },
+        {
+          "enemy_def": 2300.0,
+          "disc5_choice": "pen",
+          "true_dps": 4251.114221166035,
+          "predicted_dps": 4234.410406483255
+        },
+        {
+          "enemy_def": 2400.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 3998.039800525616,
+          "predicted_dps": 4010.4990146393156
+        },
+        {
+          "enemy_def": 2400.0,
+          "disc5_choice": "elem",
+          "true_dps": 4075.9199422838997,
+          "predicted_dps": 4064.392368103503
+        },
+        {
+          "enemy_def": 2400.0,
+          "disc5_choice": "pen",
+          "true_dps": 4120.497014019017,
+          "predicted_dps": 4111.221595076253
+        },
+        {
+          "enemy_def": 2500.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 3876.6664003882265,
+          "predicted_dps": 3885.7020947498495
+        },
+        {
+          "enemy_def": 2500.0,
+          "disc5_choice": "elem",
+          "true_dps": 3952.182239118026,
+          "predicted_dps": 3943.2708025239335
+        },
+        {
+          "enemy_def": 2500.0,
+          "disc5_choice": "pen",
+          "true_dps": 3997.674760792907,
+          "predicted_dps": 3991.4267679633576
+        },
+        {
+          "enemy_def": 2600.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 3762.445233611909,
+          "predicted_dps": 3765.79853216658
+        },
+        {
+          "enemy_def": 2600.0,
+          "disc5_choice": "elem",
+          "true_dps": 3835.736091825214,
+          "predicted_dps": 3822.439955152822
+        },
+        {
+          "enemy_def": 2600.0,
+          "disc5_choice": "pen",
+          "true_dps": 3881.9692927618908,
+          "predicted_dps": 3876.3291632900637
+        },
+        {
+          "enemy_def": 2700.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 3654.7621988777382,
+          "predicted_dps": 3650.4190195500832
+        },
+        {
+          "enemy_def": 2700.0,
+          "disc5_choice": "elem",
+          "true_dps": 3725.955436649908,
+          "predicted_dps": 3706.074713106993
+        },
+        {
+          "enemy_def": 2700.0,
+          "disc5_choice": "pen",
+          "true_dps": 3772.7789548274827,
+          "predicted_dps": 3768.2753787613983
+        },
+        {
+          "enemy_def": 2800.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 3553.0715422589924,
+          "predicted_dps": 3541.594865654828
+        },
+        {
+          "enemy_def": 2800.0,
+          "disc5_choice": "elem",
+          "true_dps": 3622.283888607339,
+          "predicted_dps": 3593.356794394762
+        },
+        {
+          "enemy_def": 2800.0,
+          "disc5_choice": "pen",
+          "true_dps": 3669.5681030501114,
+          "predicted_dps": 3669.2189126305802
+        },
+        {
+          "enemy_def": 2900.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 3456.8866060852242,
+          "predicted_dps": 3438.2048102489207
+        },
+        {
+          "enemy_def": 2900.0,
+          "disc5_choice": "elem",
+          "true_dps": 3524.225310139355,
+          "predicted_dps": 3484.5933287770004
+        },
+        {
+          "enemy_def": 2900.0,
+          "disc5_choice": "pen",
+          "true_dps": 3571.8582870117884,
+          "predicted_dps": 3575.205912852847
+        },
+        {
+          "enemy_def": 3000.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 3365.77204082204,
+          "predicted_dps": 3343.2760633970283
+        },
+        {
+          "enemy_def": 3000.0,
+          "disc5_choice": "elem",
+          "true_dps": 3431.3358712848644,
+          "predicted_dps": 3386.723984528735
+        },
+        {
+          "enemy_def": 3000.0,
+          "disc5_choice": "pen",
+          "true_dps": 3479.220809700412,
+          "predicted_dps": 3484.379335059697
+        }
+      ]
+    },
+    {
+      "team_id": "t_yixuan_fufu",
+      "true_crossover_def": null,
+      "predicted_crossover_def": null,
+      "delta_crossover": null,
+      "best_agreement": 1.0,
+      "points": [
+        {
+          "enemy_def": 600.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 18752.48033365998,
+          "predicted_dps": 18747.73808016819
+        },
+        {
+          "enemy_def": 600.0,
+          "disc5_choice": "elem",
+          "true_dps": 19977.948458677387,
+          "predicted_dps": 20036.599209218
+        },
+        {
+          "enemy_def": 600.0,
+          "disc5_choice": "pen",
+          "true_dps": 18274.142069512454,
+          "predicted_dps": 18313.995882966337
+        },
+        {
+          "enemy_def": 700.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 18124.072524525447,
+          "predicted_dps": 18120.193958175656
+        },
+        {
+          "enemy_def": 700.0,
+          "disc5_choice": "elem",
+          "true_dps": 19342.530948956177,
+          "predicted_dps": 19370.031143196815
+        },
+        {
+          "enemy_def": 700.0,
+          "disc5_choice": "pen",
+          "true_dps": 17698.207308548797,
+          "predicted_dps": 17696.82379121384
+        },
+        {
+          "enemy_def": 800.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 17574.511366474293,
+          "predicted_dps": 17576.47799655608
+        },
+        {
+          "enemy_def": 800.0,
+          "disc5_choice": "elem",
+          "true_dps": 18786.839601056956,
+          "predicted_dps": 18791.798202940157
+        },
+        {
+          "enemy_def": 800.0,
+          "disc5_choice": "pen",
+          "true_dps": 17189.940276391368,
+          "predicted_dps": 17162.7376215661
+        },
+        {
+          "enemy_def": 900.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 17089.833462030125,
+          "predicted_dps": 17098.934508032085
+        },
+        {
+          "enemy_def": 900.0,
+          "disc5_choice": "elem",
+          "true_dps": 18296.755259993537,
+          "predicted_dps": 18306.845305428633
+        },
+        {
+          "enemy_def": 900.0,
+          "disc5_choice": "pen",
+          "true_dps": 16738.024320991048,
+          "predicted_dps": 16693.76845116949
+        },
+        {
+          "enemy_def": 1000.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 16659.18876878374,
+          "predicted_dps": 16669.241519101553
+        },
+        {
+          "enemy_def": 1000.0,
+          "disc5_choice": "elem",
+          "true_dps": 17861.30685438869,
+          "predicted_dps": 17870.02811831303
+        },
+        {
+          "enemy_def": 1000.0,
+          "disc5_choice": "pen",
+          "true_dps": 16333.542803158773,
+          "predicted_dps": 16291.604805608205
+        },
+        {
+          "enemy_def": 1100.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 16274.018699956197,
+          "predicted_dps": 16284.227160144108
+        },
+        {
+          "enemy_def": 1100.0,
+          "disc5_choice": "elem",
+          "true_dps": 17471.84032899555,
+          "predicted_dps": 17502.463760728257
+        },
+        {
+          "enemy_def": 1100.0,
+          "disc5_choice": "pen",
+          "true_dps": 15969.372720558513,
+          "predicted_dps": 15937.86853857254
+        },
+        {
+          "enemy_def": 1200.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 15927.481536728208,
+          "predicted_dps": 15928.358388984143
+        },
+        {
+          "enemy_def": 1200.0,
+          "disc5_choice": "elem",
+          "true_dps": 17121.437647673938,
+          "predicted_dps": 17185.950639138675
+        },
+        {
+          "enemy_def": 1200.0,
+          "disc5_choice": "pen",
+          "true_dps": 15639.75388434774,
+          "predicted_dps": 15582.599568375841
+        },
+        {
+          "enemy_def": 1300.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 15614.042478870606,
+          "predicted_dps": 15600.968019118322
+        },
+        {
+          "enemy_def": 1300.0,
+          "disc5_choice": "elem",
+          "true_dps": 16804.502271158595,
+          "predicted_dps": 16879.371159988525
+        },
+        {
+          "enemy_def": 1300.0,
+          "disc5_choice": "pen",
+          "true_dps": 15339.976926945901,
+          "predicted_dps": 15255.767504932535
+        },
+        {
+          "enemy_def": 1400.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 15329.175805503217,
+          "predicted_dps": 15309.993896288306
+        },
+        {
+          "enemy_def": 1400.0,
+          "disc5_choice": "elem",
+          "true_dps": 16516.457995510646,
+          "predicted_dps": 16588.288326395897
+        },
+        {
+          "enemy_def": 1400.0,
+          "disc5_choice": "pen",
+          "true_dps": 15066.153488524295,
+          "predicted_dps": 15016.285069825359
+        },
+        {
+          "enemy_def": 1500.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 15069.144936265502,
+          "predicted_dps": 15059.016332925801
+        },
+        {
+          "enemy_def": 1500.0,
+          "disc5_choice": "elem",
+          "true_dps": 16253.526559936621,
+          "predicted_dps": 16344.866411229577
+        },
+        {
+          "enemy_def": 1500.0,
+          "disc5_choice": "pen",
+          "true_dps": 14815.04433270411,
+          "predicted_dps": 14808.094029192674
+        },
+        {
+          "enemy_def": 1600.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 14830.83761500086,
+          "predicted_dps": 14821.891239649989
+        },
+        {
+          "enemy_def": 1600.0,
+          "disc5_choice": "elem",
+          "true_dps": 16012.560991996186,
+          "predicted_dps": 16117.1502691295
+        },
+        {
+          "enemy_def": 1600.0,
+          "disc5_choice": "pen",
+          "true_dps": 14583.929005723608,
+          "predicted_dps": 14595.443544232221
+        },
+        {
+          "enemy_def": 1700.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 14611.640744519274,
+          "predicted_dps": 14620.829603948478
+        },
+        {
+          "enemy_def": 1700.0,
+          "disc5_choice": "elem",
+          "true_dps": 15790.919046184095,
+          "predicted_dps": 15902.932643666183
+        },
+        {
+          "enemy_def": 1700.0,
+          "disc5_choice": "pen",
+          "true_dps": 14370.505754772852,
+          "predicted_dps": 14395.205880977974
+        },
+        {
+          "enemy_def": 1800.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 14409.344172455698,
+          "predicted_dps": 14442.078897461512
+        },
+        {
+          "enemy_def": 1800.0,
+          "disc5_choice": "elem",
+          "true_dps": 15586.365916548724,
+          "predicted_dps": 15701.629559709474
+        },
+        {
+          "enemy_def": 1800.0,
+          "disc5_choice": "pen",
+          "true_dps": 14172.813799694623,
+          "predicted_dps": 14194.84185260154
+        },
+        {
+          "enemy_def": 1900.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 14222.06590566781,
+          "predicted_dps": 14276.164737851152
+        },
+        {
+          "enemy_def": 1900.0,
+          "disc5_choice": "elem",
+          "true_dps": 15396.998616878862,
+          "predicted_dps": 15513.417289969388
+        },
+        {
+          "enemy_def": 1900.0,
+          "disc5_choice": "pen",
+          "true_dps": 13989.172331982227,
+          "predicted_dps": 14004.859117194988
+        },
+        {
+          "enemy_def": 2000.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 14048.193384534034,
+          "predicted_dps": 14106.487677200243
+        },
+        {
+          "enemy_def": 2000.0,
+          "disc5_choice": "elem",
+          "true_dps": 15221.186599934113,
+          "predicted_dps": 15334.856325002293
+        },
+        {
+          "enemy_def": 2000.0,
+          "disc5_choice": "pen",
+          "true_dps": 13818.132179757058,
+          "predicted_dps": 13825.902312926748
+        },
+        {
+          "enemy_def": 2100.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 13886.33693258711,
+          "predicted_dps": 13937.05007921939
+        },
+        {
+          "enemy_def": 2100.0,
+          "disc5_choice": "elem",
+          "true_dps": 15057.524687823143,
+          "predicted_dps": 15161.345409960773
+        },
+        {
+          "enemy_def": 2100.0,
+          "disc5_choice": "pen",
+          "true_dps": 13658.437168292568,
+          "predicted_dps": 13656.240487430947
+        },
+        {
+          "enemy_def": 2200.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 13735.292534878454,
+          "predicted_dps": 13775.492544043273
+        },
+        {
+          "enemy_def": 2200.0,
+          "disc5_choice": "elem",
+          "true_dps": 14904.79543517182,
+          "predicted_dps": 14994.804389587605
+        },
+        {
+          "enemy_def": 2200.0,
+          "disc5_choice": "pen",
+          "true_dps": 13508.992977140393,
+          "predicted_dps": 13494.46915292655
+        },
+        {
+          "enemy_def": 2300.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 13594.01183450068,
+          "predicted_dps": 13621.114570608064
+        },
+        {
+          "enemy_def": 2300.0,
+          "disc5_choice": "elem",
+          "true_dps": 14761.938790965964,
+          "predicted_dps": 14835.60061758641
+        },
+        {
+          "enemy_def": 2300.0,
+          "disc5_choice": "pen",
+          "true_dps": 13368.841847772588,
+          "predicted_dps": 13339.852095207427
+        },
+        {
+          "enemy_def": 2400.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 13461.577765330028,
+          "predicted_dps": 13444.965547067832
+        },
+        {
+          "enemy_def": 2400.0,
+          "disc5_choice": "elem",
+          "true_dps": 14628.027459484332,
+          "predicted_dps": 14675.628378697931
+        },
+        {
+          "enemy_def": 2400.0,
+          "disc5_choice": "pen",
+          "true_dps": 13237.141896705178,
+          "predicted_dps": 13186.446333672013
+        },
+        {
+          "enemy_def": 2500.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 13337.184623249275,
+          "predicted_dps": 13285.152351756822
+        },
+        {
+          "enemy_def": 2500.0,
+          "disc5_choice": "elem",
+          "true_dps": 14502.246749221984,
+          "predicted_dps": 14524.295812478067
+        },
+        {
+          "enemy_def": 2500.0,
+          "disc5_choice": "pen",
+          "true_dps": 13113.15008331051,
+          "predicted_dps": 13026.112955762828
+        },
+        {
+          "enemy_def": 2600.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 13220.121660430796,
+          "predicted_dps": 13145.684339348598
+        },
+        {
+          "enemy_def": 2600.0,
+          "disc5_choice": "elem",
+          "true_dps": 14383.877984172503,
+          "predicted_dps": 14349.156817576042
+        },
+        {
+          "enemy_def": 2600.0,
+          "disc5_choice": "pen",
+          "true_dps": 12996.208099692294,
+          "predicted_dps": 12897.273047744025
+        },
+        {
+          "enemy_def": 2700.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 13109.759496857792,
+          "predicted_dps": 13032.334746566115
+        },
+        {
+          "enemy_def": 2700.0,
+          "disc5_choice": "elem",
+          "true_dps": 14272.284763773821,
+          "predicted_dps": 14220.53609464066
+        },
+        {
+          "enemy_def": 2700.0,
+          "disc5_choice": "pen",
+          "true_dps": 12885.730613355237,
+          "predicted_dps": 12783.664359243412
+        },
+        {
+          "enemy_def": 2800.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 13005.538800372879,
+          "predicted_dps": 12929.830205797816
+        },
+        {
+          "enemy_def": 2800.0,
+          "disc5_choice": "elem",
+          "true_dps": 14166.901516686143,
+          "predicted_dps": 14115.834919122148
+        },
+        {
+          "enemy_def": 2800.0,
+          "disc5_choice": "pen",
+          "true_dps": 12781.195416849845,
+          "predicted_dps": 12674.186320956913
+        },
+        {
+          "enemy_def": 2900.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 12906.960805376051,
+          "predicted_dps": 12832.146896755808
+        },
+        {
+          "enemy_def": 2900.0,
+          "disc5_choice": "elem",
+          "true_dps": 14067.223913728818,
+          "predicted_dps": 14020.684901524062
+        },
+        {
+          "enemy_def": 2900.0,
+          "disc5_choice": "pen",
+          "true_dps": 12682.135132669891,
+          "predicted_dps": 12584.823536920212
+        },
+        {
+          "enemy_def": 3000.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 12813.579330937833,
+          "predicted_dps": 12734.999931994143
+        },
+        {
+          "enemy_def": 3000.0,
+          "disc5_choice": "elem",
+          "true_dps": 13972.800796957963,
+          "predicted_dps": 13934.9156273618
+        },
+        {
+          "enemy_def": 3000.0,
+          "disc5_choice": "pen",
+          "true_dps": 12588.13019398713,
+          "predicted_dps": 12501.143083136063
+        }
+      ]
+    },
+    {
+      "team_id": "t_evelyn",
+      "true_crossover_def": 1196.1580648605416,
+      "predicted_crossover_def": 1181.389182589365,
+      "delta_crossover": -14.768882271176608,
+      "best_agreement": 1.0,
+      "points": [
+        {
+          "enemy_def": 600.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 18859.65293745488,
+          "predicted_dps": 18861.997176709978
+        },
+        {
+          "enemy_def": 600.0,
+          "disc5_choice": "elem",
+          "true_dps": 19380.905883778847,
+          "predicted_dps": 19396.576364531327
+        },
+        {
+          "enemy_def": 600.0,
+          "disc5_choice": "pen",
+          "true_dps": 18672.31421137749,
+          "predicted_dps": 18652.77984157411
+        },
+        {
+          "enemy_def": 700.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 17597.293303087084,
+          "predicted_dps": 17706.499821769423
+        },
+        {
+          "enemy_def": 700.0,
+          "disc5_choice": "elem",
+          "true_dps": 18083.65649396768,
+          "predicted_dps": 18142.89449756921
+        },
+        {
+          "enemy_def": 700.0,
+          "disc5_choice": "pen",
+          "true_dps": 17565.001871462573,
+          "predicted_dps": 17507.442133262106
+        },
+        {
+          "enemy_def": 800.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 16493.32258143796,
+          "predicted_dps": 16548.566374318434
+        },
+        {
+          "enemy_def": 800.0,
+          "disc5_choice": "elem",
+          "true_dps": 16949.173652438967,
+          "predicted_dps": 17003.04566913804
+        },
+        {
+          "enemy_def": 800.0,
+          "disc5_choice": "pen",
+          "true_dps": 16582.143640280032,
+          "predicted_dps": 16498.732145124646
+        },
+        {
+          "enemy_def": 900.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 15519.690787964646,
+          "predicted_dps": 15544.196914241791
+        },
+        {
+          "enemy_def": 900.0,
+          "disc5_choice": "elem",
+          "true_dps": 15948.63211451459,
+          "predicted_dps": 15958.136881533146
+        },
+        {
+          "enemy_def": 900.0,
+          "disc5_choice": "pen",
+          "true_dps": 15703.801235794632,
+          "predicted_dps": 15635.310943691962
+        },
+        {
+          "enemy_def": 1000.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 14654.602115279882,
+          "predicted_dps": 14676.812925298287
+        },
+        {
+          "enemy_def": 1000.0,
+          "disc5_choice": "elem",
+          "true_dps": 15059.633668889473,
+          "predicted_dps": 15089.539561524034
+        },
+        {
+          "enemy_def": 1000.0,
+          "disc5_choice": "pen",
+          "true_dps": 14914.09364326928,
+          "predicted_dps": 14934.341865191327
+        },
+        {
+          "enemy_def": 1100.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 13880.863883216529,
+          "predicted_dps": 13892.049436466288
+        },
+        {
+          "enemy_def": 1100.0,
+          "disc5_choice": "elem",
+          "true_dps": 14264.510455114949,
+          "predicted_dps": 14300.144700895982
+        },
+        {
+          "enemy_def": 1100.0,
+          "disc5_choice": "pen",
+          "true_dps": 14200.211771090955,
+          "predicted_dps": 14225.272093318774
+        },
+        {
+          "enemy_def": 1200.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 13184.73229428892,
+          "predicted_dps": 13174.68669395309
+        },
+        {
+          "enemy_def": 1200.0,
+          "disc5_choice": "elem",
+          "true_dps": 13549.138817446195,
+          "predicted_dps": 13576.823592459943
+        },
+        {
+          "enemy_def": 1200.0,
+          "disc5_choice": "pen",
+          "true_dps": 13551.707831017038,
+          "predicted_dps": 13593.944300450192
+        },
+        {
+          "enemy_def": 1300.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 12555.088918248379,
+          "predicted_dps": 12514.460168012365
+        },
+        {
+          "enemy_def": 1300.0,
+          "disc5_choice": "elem",
+          "true_dps": 12902.093028647427,
+          "predicted_dps": 12904.753757695797
+        },
+        {
+          "enemy_def": 1300.0,
+          "disc5_choice": "pen",
+          "true_dps": 12959.973794025436,
+          "predicted_dps": 12991.5569559007
+        },
+        {
+          "enemy_def": 1400.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 11982.842385967233,
+          "predicted_dps": 11957.179989237846
+        },
+        {
+          "enemy_def": 1400.0,
+          "disc5_choice": "elem",
+          "true_dps": 12314.030447578722,
+          "predicted_dps": 12279.57499555322
+        },
+        {
+          "enemy_def": 1400.0,
+          "disc5_choice": "pen",
+          "true_dps": 12417.852570402081,
+          "predicted_dps": 12419.02766970079
+        },
+        {
+          "enemy_def": 1500.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 11460.48657140894,
+          "predicted_dps": 11463.118803920566
+        },
+        {
+          "enemy_def": 1500.0,
+          "disc5_choice": "elem",
+          "true_dps": 11777.237489968487,
+          "predicted_dps": 11728.902340949136
+        },
+        {
+          "enemy_def": 1500.0,
+          "disc5_choice": "pen",
+          "true_dps": 11919.34401970455,
+          "predicted_dps": 11946.47866237276
+        },
+        {
+          "enemy_def": 1600.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 10981.769504934045,
+          "predicted_dps": 10972.398109716787
+        },
+        {
+          "enemy_def": 1600.0,
+          "disc5_choice": "elem",
+          "true_dps": 11285.289390972312,
+          "predicted_dps": 11203.611555987041
+        },
+        {
+          "enemy_def": 1600.0,
+          "disc5_choice": "pen",
+          "true_dps": 11459.379804105944,
+          "predicted_dps": 11478.97289131801
+        },
+        {
+          "enemy_def": 1700.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 10541.441938577427,
+          "predicted_dps": 10524.751141303983
+        },
+        {
+          "enemy_def": 1700.0,
+          "disc5_choice": "elem",
+          "true_dps": 10832.791821165883,
+          "predicted_dps": 10716.174140760908
+        },
+        {
+          "enemy_def": 1700.0,
+          "disc5_choice": "pen",
+          "true_dps": 11033.648947059515,
+          "predicted_dps": 11032.643439976897
+        },
+        {
+          "enemy_def": 1800.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 10135.064068932963,
+          "predicted_dps": 10143.873128610692
+        },
+        {
+          "enemy_def": 1800.0,
+          "disc5_choice": "elem",
+          "true_dps": 10415.182267535742,
+          "predicted_dps": 10315.904792442472
+        },
+        {
+          "enemy_def": 1800.0,
+          "disc5_choice": "pen",
+          "true_dps": 10638.461232820495,
+          "predicted_dps": 10604.95047267664
+        },
+        {
+          "enemy_def": 1900.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 9758.855306166335,
+          "predicted_dps": 9784.007572523788
+        },
+        {
+          "enemy_def": 1900.0,
+          "disc5_choice": "elem",
+          "true_dps": 10028.575650329516,
+          "predicted_dps": 9943.070451597592
+        },
+        {
+          "enemy_def": 1900.0,
+          "disc5_choice": "pen",
+          "true_dps": 10270.639188423029,
+          "predicted_dps": 10225.760277718495
+        },
+        {
+          "enemy_def": 2000.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 9409.576304513997,
+          "predicted_dps": 9466.106055596156
+        },
+        {
+          "enemy_def": 2000.0,
+          "disc5_choice": "elem",
+          "true_dps": 9669.643093052153,
+          "predicted_dps": 9618.150149395971
+        },
+        {
+          "enemy_def": 2000.0,
+          "disc5_choice": "pen",
+          "true_dps": 9927.43189521862,
+          "predicted_dps": 9887.982691457233
+        },
+        {
+          "enemy_def": 2100.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 9084.43545086804,
+          "predicted_dps": 9193.00028700689
+        },
+        {
+          "enemy_def": 2100.0,
+          "disc5_choice": "elem",
+          "true_dps": 9335.51582653342,
+          "predicted_dps": 9322.742699575023
+        },
+        {
+          "enemy_def": 2100.0,
+          "disc5_choice": "pen",
+          "true_dps": 9606.445643589781,
+          "predicted_dps": 9578.668747113283
+        },
+        {
+          "enemy_def": 2200.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 8781.014093123616,
+          "predicted_dps": 8942.468172577677
+        },
+        {
+          "enemy_def": 2200.0,
+          "disc5_choice": "elem",
+          "true_dps": 9023.7083506973,
+          "predicted_dps": 9048.4838555643
+        },
+        {
+          "enemy_def": 2200.0,
+          "disc5_choice": "pen",
+          "true_dps": 9305.58770681619,
+          "predicted_dps": 9302.996023354497
+        },
+        {
+          "enemy_def": 2300.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 8497.206268523627,
+          "predicted_dps": 8703.069619833866
+        },
+        {
+          "enemy_def": 2300.0,
+          "disc5_choice": "elem",
+          "true_dps": 8732.056497087173,
+          "predicted_dps": 8798.134277235018
+        },
+        {
+          "enemy_def": 2300.0,
+          "disc5_choice": "pen",
+          "true_dps": 9023.020423458687,
+          "predicted_dps": 9058.24755015326
+        },
+        {
+          "enemy_def": 2400.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 8231.169754167848,
+          "predicted_dps": 8473.857046416164
+        },
+        {
+          "enemy_def": 2400.0,
+          "disc5_choice": "elem",
+          "true_dps": 8458.667126483315,
+          "predicted_dps": 8543.079503539166
+        },
+        {
+          "enemy_def": 2400.0,
+          "disc5_choice": "pen",
+          "true_dps": 8757.123446172825,
+          "predicted_dps": 8830.906464069752
+        },
+        {
+          "enemy_def": 2500.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 7981.286033640593,
+          "predicted_dps": 8253.998921861581
+        },
+        {
+          "enemy_def": 2500.0,
+          "disc5_choice": "elem",
+          "true_dps": 8201.876989067308,
+          "predicted_dps": 8284.499303734534
+        },
+        {
+          "enemy_def": 2500.0,
+          "disc5_choice": "pen",
+          "true_dps": 8506.462509470259,
+          "predicted_dps": 8612.843449134682
+        },
+        {
+          "enemy_def": 2600.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 7746.127340840339,
+          "predicted_dps": 7996.140153719188
+        },
+        {
+          "enemy_def": 2600.0,
+          "disc5_choice": "elem",
+          "true_dps": 7960.218857391785,
+          "predicted_dps": 8036.058178765026
+        },
+        {
+          "enemy_def": 2600.0,
+          "disc5_choice": "pen",
+          "true_dps": 8269.76343853922,
+          "predicted_dps": 8403.330807464372
+        },
+        {
+          "enemy_def": 2700.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 7524.429363140271,
+          "predicted_dps": 7757.815379544302
+        },
+        {
+          "enemy_def": 2700.0,
+          "disc5_choice": "elem",
+          "true_dps": 7732.393475096655,
+          "predicted_dps": 7812.479158316043
+        },
+        {
+          "enemy_def": 2700.0,
+          "disc5_choice": "pen",
+          "true_dps": 8045.8904000008715,
+          "predicted_dps": 8180.955691268834
+        },
+        {
+          "enemy_def": 2800.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 7315.068501617169,
+          "predicted_dps": 7536.614070696367
+        },
+        {
+          "enemy_def": 2800.0,
+          "disc5_choice": "elem",
+          "true_dps": 7517.246188644327,
+          "predicted_dps": 7590.246736647316
+        },
+        {
+          "enemy_def": 2800.0,
+          "disc5_choice": "pen",
+          "true_dps": 7833.827607582213,
+          "predicted_dps": 7963.452772186803
+        },
+        {
+          "enemy_def": 2900.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 7117.042824800246,
+          "predicted_dps": 7326.043524265272
+        },
+        {
+          "enemy_def": 2900.0,
+          "disc5_choice": "elem",
+          "true_dps": 7313.747374658286,
+          "predicted_dps": 7379.976393092536
+        },
+        {
+          "enemy_def": 2900.0,
+          "disc5_choice": "pen",
+          "true_dps": 7632.663858398571,
+          "predicted_dps": 7768.208802258049
+        },
+        {
+          "enemy_def": 3000.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 6929.456034478679,
+          "predicted_dps": 7122.531480190749
+        },
+        {
+          "enemy_def": 3000.0,
+          "disc5_choice": "elem",
+          "true_dps": 7120.975962569245,
+          "predicted_dps": 7184.619348870792
+        },
+        {
+          "enemy_def": 3000.0,
+          "disc5_choice": "pen",
+          "true_dps": 7441.5794013277455,
+          "predicted_dps": 7584.96290132037
+        }
+      ]
+    },
+    {
+      "team_id": "t_clara",
+      "true_crossover_def": 1196.1580648605284,
+      "predicted_crossover_def": 1084.9908737579926,
+      "delta_crossover": -111.16719110253575,
+      "best_agreement": 0.72,
+      "points": [
+        {
+          "enemy_def": 600.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 10267.66466709872,
+          "predicted_dps": 10204.203663197517
+        },
+        {
+          "enemy_def": 600.0,
+          "disc5_choice": "elem",
+          "true_dps": 10456.126232095667,
+          "predicted_dps": 10416.41781720171
+        },
+        {
+          "enemy_def": 600.0,
+          "disc5_choice": "pen",
+          "true_dps": 10333.178253183076,
+          "predicted_dps": 10271.147755407093
+        },
+        {
+          "enemy_def": 700.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 9580.404649220625,
+          "predicted_dps": 9445.943107975298
+        },
+        {
+          "enemy_def": 700.0,
+          "disc5_choice": "elem",
+          "true_dps": 9756.251651634107,
+          "predicted_dps": 9632.280575558994
+        },
+        {
+          "enemy_def": 700.0,
+          "disc5_choice": "pen",
+          "true_dps": 9666.259714000164,
+          "predicted_dps": 9509.70037369482
+        },
+        {
+          "enemy_def": 800.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 8979.375499332256,
+          "predicted_dps": 8832.329710200105
+        },
+        {
+          "enemy_def": 800.0,
+          "disc5_choice": "elem",
+          "true_dps": 9144.190694818923,
+          "predicted_dps": 8991.402885382366
+        },
+        {
+          "enemy_def": 800.0,
+          "disc5_choice": "pen",
+          "true_dps": 9080.507194217964,
+          "predicted_dps": 8880.27564676078
+        },
+        {
+          "enemy_def": 900.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 8449.306107400009,
+          "predicted_dps": 8352.43720302503
+        },
+        {
+          "enemy_def": 900.0,
+          "disc5_choice": "elem",
+          "true_dps": 8604.391952503755,
+          "predicted_dps": 8499.363917630066
+        },
+        {
+          "enemy_def": 900.0,
+          "disc5_choice": "pen",
+          "true_dps": 8561.911264561146,
+          "predicted_dps": 8417.11534988266
+        },
+        {
+          "enemy_def": 1000.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 7978.330293163665,
+          "predicted_dps": 7946.662403002281
+        },
+        {
+          "enemy_def": 1000.0,
+          "disc5_choice": "elem",
+          "true_dps": 8124.771442330746,
+          "predicted_dps": 8078.956247206335
+        },
+        {
+          "enemy_def": 1000.0,
+          "disc5_choice": "pen",
+          "true_dps": 8099.518743635815,
+          "predicted_dps": 8019.321730485235
+        },
+        {
+          "enemy_def": 1100.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 7557.087933440134,
+          "predicted_dps": 7532.0618058019045
+        },
+        {
+          "enemy_def": 1100.0,
+          "disc5_choice": "elem",
+          "true_dps": 7695.7972373502425,
+          "predicted_dps": 7642.9003035575615
+        },
+        {
+          "enemy_def": 1100.0,
+          "disc5_choice": "pen",
+          "true_dps": 7684.640751103799,
+          "predicted_dps": 7653.431575331479
+        },
+        {
+          "enemy_def": 1200.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 7178.0965626557745,
+          "predicted_dps": 7147.793781231361
+        },
+        {
+          "enemy_def": 1200.0,
+          "disc5_choice": "elem",
+          "true_dps": 7309.849532367782,
+          "predicted_dps": 7252.302124016449
+        },
+        {
+          "enemy_def": 1200.0,
+          "disc5_choice": "pen",
+          "true_dps": 7310.295282774733,
+          "predicted_dps": 7296.9630592076965
+        },
+        {
+          "enemy_def": 1300.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 6835.3030305327675,
+          "predicted_dps": 6813.035754411344
+        },
+        {
+          "enemy_def": 1300.0,
+          "disc5_choice": "elem",
+          "true_dps": 6960.764072369321,
+          "predicted_dps": 6919.925691770084
+        },
+        {
+          "enemy_def": 1300.0,
+          "disc5_choice": "pen",
+          "true_dps": 6970.806983397366,
+          "predicted_dps": 6962.324883676343
+        },
+        {
+          "enemy_def": 1400.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 6523.757769341666,
+          "predicted_dps": 6537.959629967299
+        },
+        {
+          "enemy_def": 1400.0,
+          "disc5_choice": "elem",
+          "true_dps": 6643.500440994239,
+          "predicted_dps": 6633.547962354223
+        },
+        {
+          "enemy_def": 1400.0,
+          "disc5_choice": "pen",
+          "true_dps": 6661.514652372545,
+          "predicted_dps": 6665.815495997991
+        },
+        {
+          "enemy_def": 1500.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 6239.37425716461,
+          "predicted_dps": 6278.73514825273
+        },
+        {
+          "enemy_def": 1500.0,
+          "disc5_choice": "elem",
+          "true_dps": 6353.897108780017,
+          "predicted_dps": 6365.1516688375905
+        },
+        {
+          "enemy_def": 1500.0,
+          "disc5_choice": "pen",
+          "true_dps": 6378.554060451663,
+          "predicted_dps": 6392.492983854711
+        },
+        {
+          "enemy_def": 1600.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 5978.748766054977,
+          "predicted_dps": 6038.817337723471
+        },
+        {
+          "enemy_def": 1600.0,
+          "disc5_choice": "elem",
+          "true_dps": 6088.487872824294,
+          "predicted_dps": 6119.141550562574
+        },
+        {
+          "enemy_def": 1600.0,
+          "disc5_choice": "pen",
+          "true_dps": 6118.694358839436,
+          "predicted_dps": 6136.805454768259
+        },
+        {
+          "enemy_def": 1700.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 5739.023474713558,
+          "predicted_dps": 5820.110495742891
+        },
+        {
+          "enemy_def": 1700.0,
+          "disc5_choice": "elem",
+          "true_dps": 5844.362456913135,
+          "predicted_dps": 5888.725858199834
+        },
+        {
+          "enemy_def": 1700.0,
+          "disc5_choice": "pen",
+          "true_dps": 5879.21324424334,
+          "predicted_dps": 5911.151096811949
+        },
+        {
+          "enemy_def": 1800.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 5517.781243614348,
+          "predicted_dps": 5609.605804288603
+        },
+        {
+          "enemy_def": 1800.0,
+          "disc5_choice": "elem",
+          "true_dps": 5619.0593552588125,
+          "predicted_dps": 5670.908547197083
+        },
+        {
+          "enemy_def": 1800.0,
+          "disc5_choice": "pen",
+          "true_dps": 5657.800563467517,
+          "predicted_dps": 5700.60813712311
+        },
+        {
+          "enemy_def": 1900.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 5312.963825514334,
+          "predicted_dps": 5404.154159330945
+        },
+        {
+          "enemy_def": 1900.0,
+          "disc5_choice": "elem",
+          "true_dps": 5410.482541774818,
+          "predicted_dps": 5464.864675672328
+        },
+        {
+          "enemy_def": 1900.0,
+          "disc5_choice": "pen",
+          "true_dps": 5452.48306751649,
+          "predicted_dps": 5495.798188661649
+        },
+        {
+          "enemy_def": 2000.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 5122.80763991969,
+          "predicted_dps": 5200.863282124104
+        },
+        {
+          "enemy_def": 2000.0,
+          "disc5_choice": "elem",
+          "true_dps": 5216.836065691252,
+          "predicted_dps": 5269.386492577127
+        },
+        {
+          "enemy_def": 2000.0,
+          "disc5_choice": "pen",
+          "true_dps": 5261.565087280307,
+          "predicted_dps": 5300.392891370015
+        },
+        {
+          "enemy_def": 2100.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 4945.792863142922,
+          "predicted_dps": 5007.215071482564
+        },
+        {
+          "enemy_def": 2100.0,
+          "disc5_choice": "elem",
+          "true_dps": 5036.572207167022,
+          "predicted_dps": 5093.303115827861
+        },
+        {
+          "enemy_def": 2100.0,
+          "disc5_choice": "pen",
+          "true_dps": 5083.5813306603195,
+          "predicted_dps": 5106.072512896093
+        },
+        {
+          "enemy_def": 2200.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 4780.602720753379,
+          "predicted_dps": 4823.438505335878
+        },
+        {
+          "enemy_def": 2200.0,
+          "disc5_choice": "elem",
+          "true_dps": 4868.350022558905,
+          "predicted_dps": 4918.758135940008
+        },
+        {
+          "enemy_def": 2200.0,
+          "disc5_choice": "pen",
+          "true_dps": 4917.259004250083,
+          "predicted_dps": 4913.117966342834
+        },
+        {
+          "enemy_def": 2300.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 4626.090674187335,
+          "predicted_dps": 4647.359932098785
+        },
+        {
+          "enemy_def": 2300.0,
+          "disc5_choice": "elem",
+          "true_dps": 4711.001928746399,
+          "predicted_dps": 4747.628389446485
+        },
+        {
+          "enemy_def": 2300.0,
+          "disc5_choice": "pen",
+          "true_dps": 4761.487177271288,
+          "predicted_dps": 4735.979526666364
+        },
+        {
+          "enemy_def": 2400.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 4481.2537714263035,
+          "predicted_dps": 4483.8382055928105
+        },
+        {
+          "enemy_def": 2400.0,
+          "disc5_choice": "elem",
+          "true_dps": 4563.506564665423,
+          "predicted_dps": 4595.407974515148
+        },
+        {
+          "enemy_def": 2400.0,
+          "disc5_choice": "pen",
+          "true_dps": 4615.291820869691,
+          "predicted_dps": 4574.90411177758
+        },
+        {
+          "enemy_def": 2500.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 4345.210851832307,
+          "predicted_dps": 4347.513170875372
+        },
+        {
+          "enemy_def": 2500.0,
+          "disc5_choice": "elem",
+          "true_dps": 4424.966596096346,
+          "predicted_dps": 4456.809723084474
+        },
+        {
+          "enemy_def": 2500.0,
+          "disc5_choice": "pen",
+          "true_dps": 4477.815331973629,
+          "predicted_dps": 4432.908362432754
+        },
+        {
+          "enemy_def": 2600.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 4217.1846039881,
+          "predicted_dps": 4217.999274724098
+        },
+        {
+          "enemy_def": 2600.0,
+          "disc5_choice": "elem",
+          "true_dps": 4294.590444178362,
+          "predicted_dps": 4327.893253177906
+        },
+        {
+          "enemy_def": 2600.0,
+          "disc5_choice": "pen",
+          "true_dps": 4348.299628349899,
+          "predicted_dps": 4308.4078636823415
+        },
+        {
+          "enemy_def": 2700.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 4096.4867046180925,
+          "predicted_dps": 4092.0504553433802
+        },
+        {
+          "enemy_def": 2700.0,
+          "disc5_choice": "elem",
+          "true_dps": 4171.677151557344,
+          "predicted_dps": 4209.032431818205
+        },
+        {
+          "enemy_def": 2700.0,
+          "disc5_choice": "pen",
+          "true_dps": 4226.072108220699,
+          "predicted_dps": 4191.766610954257
+        },
+        {
+          "enemy_def": 2800.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 3982.5054384907103,
+          "predicted_dps": 3966.837572627497
+        },
+        {
+          "enemy_def": 2800.0,
+          "disc5_choice": "elem",
+          "true_dps": 4055.603775053244,
+          "predicted_dps": 4079.6930964174207
+        },
+        {
+          "enemy_def": 2800.0,
+          "disc5_choice": "pen",
+          "true_dps": 4110.533923311671,
+          "predicted_dps": 4086.01589614154
+        },
+        {
+          "enemy_def": 2900.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 3874.6953291650284,
+          "predicted_dps": 3847.8551545670434
+        },
+        {
+          "enemy_def": 2900.0,
+          "disc5_choice": "elem",
+          "true_dps": 3945.8148260804983,
+          "predicted_dps": 3953.196051382103
+        },
+        {
+          "enemy_def": 2900.0,
+          "disc5_choice": "pen",
+          "true_dps": 4001.1501322165386,
+          "predicted_dps": 3986.714547646523
+        },
+        {
+          "enemy_def": 3000.0,
+          "disc5_choice": "atk_pct",
+          "true_dps": 3772.5684095771257,
+          "predicted_dps": 3732.905457445004
+        },
+        {
+          "enemy_def": 3000.0,
+          "disc5_choice": "elem",
+          "true_dps": 3841.813381007212,
+          "predicted_dps": 3830.986423685221
+        },
+        {
+          "enemy_def": 3000.0,
+          "disc5_choice": "pen",
+          "true_dps": 3897.441391274678,
+          "predicted_dps": 3894.320657990618
         }
       ]
     }

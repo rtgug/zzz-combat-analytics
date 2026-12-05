@@ -1,153 +1,218 @@
 [
   {
     "feature": "enemy_def",
-    "delta_mae": 5633.916546071176,
-    "delta_mae_std": 76.05790978571447
-  },
-  {
-    "feature": "anomaly_proficiency",
-    "delta_mae": 3652.797791410752,
-    "delta_mae_std": 41.14193334562152
+    "delta_mae": 3670.518899849475,
+    "delta_mae_std": 66.85162622517653
   },
   {
     "feature": "crit_dmg",
-    "delta_mae": 2554.683238805761,
-    "delta_mae_std": 57.45021821422498
+    "delta_mae": 2288.831159975579,
+    "delta_mae_std": 65.44183674327277
   },
   {
     "feature": "dmg_bonus",
-    "delta_mae": 1708.5569351069712,
-    "delta_mae_std": 30.69838283139754
-  },
-  {
-    "feature": "res_physical",
-    "delta_mae": 927.9153586505475,
-    "delta_mae_std": 55.34796966230378
-  },
-  {
-    "feature": "pen_ratio",
-    "delta_mae": 791.2328988535745,
-    "delta_mae_std": 29.068484864851285
+    "delta_mae": 1499.664394346496,
+    "delta_mae_std": 31.531599625899727
   },
   {
     "feature": "atk_pct",
-    "delta_mae": 790.607375459521,
-    "delta_mae_std": 21.602812135281187
+    "delta_mae": 843.1139816143505,
+    "delta_mae_std": 11.819220363714521
   },
   {
-    "feature": "atk_panel",
-    "delta_mae": 598.709439696608,
-    "delta_mae_std": 10.868963318886294
-  },
-  {
-    "feature": "impact",
-    "delta_mae": 585.5634931715831,
-    "delta_mae_std": 17.622458103475285
-  },
-  {
-    "feature": "res_ice",
-    "delta_mae": 581.0043740101912,
-    "delta_mae_std": 18.56572249458051
-  },
-  {
-    "feature": "anomaly_mastery",
-    "delta_mae": 557.2650108935952,
-    "delta_mae_std": 19.49358028337201
-  },
-  {
-    "feature": "team_t_remielle",
-    "delta_mae": 472.44856053620805,
-    "delta_mae_std": 10.376528034684002
-  },
-  {
-    "feature": "res_ether",
-    "delta_mae": 442.1675348179475,
-    "delta_mae_std": 28.931277357645133
-  },
-  {
-    "feature": "dead_time_sec",
-    "delta_mae": 361.08537966100425,
-    "delta_mae_std": 6.077363240829934
-  },
-  {
-    "feature": "buff_uptime_mean",
-    "delta_mae": 357.4064951722172,
-    "delta_mae_std": 7.975116391865551
-  },
-  {
-    "feature": "crit_rate",
-    "delta_mae": 333.048490447127,
-    "delta_mae_std": 11.657363233422506
-  },
-  {
-    "feature": "res_fire",
-    "delta_mae": 323.75192601981496,
-    "delta_mae_std": 8.679099437370494
-  },
-  {
-    "feature": "team_t_yixuan",
-    "delta_mae": 306.54631521086907,
-    "delta_mae_std": 15.288745293501268
-  },
-  {
-    "feature": "element_fire",
-    "delta_mae": 302.3717257053243,
-    "delta_mae_std": 12.66949301361469
-  },
-  {
-    "feature": "field_time_share_carry",
-    "delta_mae": 291.31783019621525,
-    "delta_mae_std": 8.516283817844029
-  },
-  {
-    "feature": "element_physical",
-    "delta_mae": 268.3810970864818,
-    "delta_mae_std": 14.154606944776503
-  },
-  {
-    "feature": "hp_panel",
-    "delta_mae": 260.6719344160155,
-    "delta_mae_std": 14.786124836703491
+    "feature": "pen_ratio",
+    "delta_mae": 665.9306584233248,
+    "delta_mae_std": 29.578489660101834
   },
   {
     "feature": "element_ether",
-    "delta_mae": 259.1439464499913,
-    "delta_mae_std": 9.197863108662759
+    "delta_mae": 603.1335935995361,
+    "delta_mae_std": 18.504894205465224
   },
   {
-    "feature": "disorder_freq_per_cycle",
-    "delta_mae": 258.26688650984505,
-    "delta_mae_std": 10.325519107433017
-  },
-  {
-    "feature": "sheer_force",
-    "delta_mae": 252.08309208672708,
-    "delta_mae_std": 11.269647095851974
-  },
-  {
-    "feature": "res_lumiflux",
-    "delta_mae": 252.0124421426346,
-    "delta_mae_std": 13.10329380881577
-  },
-  {
-    "feature": "team_t_wanchang",
-    "delta_mae": 199.91138677954274,
-    "delta_mae_std": 10.13452212382121
-  },
-  {
-    "feature": "team_t_ye",
-    "delta_mae": 182.17791709296552,
-    "delta_mae_std": 9.83998363665061
+    "feature": "crit_rate",
+    "delta_mae": 561.41377241056,
+    "delta_mae_std": 14.331593843829914
   },
   {
     "feature": "element_ice",
-    "delta_mae": 172.3994446424095,
-    "delta_mae_std": 5.128643377545941
+    "delta_mae": 501.6208483727047,
+    "delta_mae_std": 12.500775263643062
+  },
+  {
+    "feature": "res_wind",
+    "delta_mae": 444.16029570207655,
+    "delta_mae_std": 5.80346693906537
+  },
+  {
+    "feature": "res_lumiflux",
+    "delta_mae": 389.6075862966146,
+    "delta_mae_std": 4.322511686801537
+  },
+  {
+    "feature": "element_physical",
+    "delta_mae": 362.70701701362213,
+    "delta_mae_std": 10.158295780266148
+  },
+  {
+    "feature": "atk_panel",
+    "delta_mae": 355.52958030413447,
+    "delta_mae_std": 7.674877223741448
+  },
+  {
+    "feature": "element_fire",
+    "delta_mae": 346.41245441321155,
+    "delta_mae_std": 14.092220546946212
+  },
+  {
+    "feature": "res_ether",
+    "delta_mae": 345.47773266833985,
+    "delta_mae_std": 11.459691428131155
+  },
+  {
+    "feature": "dead_time_sec",
+    "delta_mae": 304.391211315251,
+    "delta_mae_std": 13.682371507881339
+  },
+  {
+    "feature": "team_t_ye",
+    "delta_mae": 297.79564461931733,
+    "delta_mae_std": 4.685657538526256
+  },
+  {
+    "feature": "res_physical",
+    "delta_mae": 291.10351819286245,
+    "delta_mae_std": 7.648043630471683
+  },
+  {
+    "feature": "hp_panel",
+    "delta_mae": 288.77103250415973,
+    "delta_mae_std": 4.2004153303078775
+  },
+  {
+    "feature": "anomaly_proficiency",
+    "delta_mae": 273.7968156042598,
+    "delta_mae_std": 4.9894181174392465
+  },
+  {
+    "feature": "buff_uptime_mean",
+    "delta_mae": 254.52678010853515,
+    "delta_mae_std": 5.609510593612106
+  },
+  {
+    "feature": "sheer_force",
+    "delta_mae": 234.07505338939572,
+    "delta_mae_std": 5.768890993110583
+  },
+  {
+    "feature": "team_t_yixuan_fufu",
+    "delta_mae": 227.08456865518625,
+    "delta_mae_std": 12.450258321867846
+  },
+  {
+    "feature": "anomaly_mastery",
+    "delta_mae": 223.47711405494874,
+    "delta_mae_std": 5.9273408375795515
   },
   {
     "feature": "team_t_miyabi",
-    "delta_mae": 142.50617263333666,
-    "delta_mae_std": 6.82079354475059
+    "delta_mae": 219.4474053730816,
+    "delta_mae_std": 11.117421997415873
+  },
+  {
+    "feature": "disorder_freq_per_cycle",
+    "delta_mae": 211.86593783793236,
+    "delta_mae_std": 13.919162804779045
+  },
+  {
+    "feature": "res_fire",
+    "delta_mae": 195.93079967379032,
+    "delta_mae_std": 6.0928740787333195
+  },
+  {
+    "feature": "team_t_evelyn",
+    "delta_mae": 185.73154503584726,
+    "delta_mae_std": 3.004540513955652
+  },
+  {
+    "feature": "res_electric",
+    "delta_mae": 175.32684191641798,
+    "delta_mae_std": 4.718392231487638
+  },
+  {
+    "feature": "bangboo_b_belion",
+    "delta_mae": 167.7144231022292,
+    "delta_mae_std": 4.437390613562262
+  },
+  {
+    "feature": "bangboo_none",
+    "delta_mae": 161.54956539815447,
+    "delta_mae_std": 9.137694033257532
+  },
+  {
+    "feature": "field_time_share_carry",
+    "delta_mae": 138.31128430144446,
+    "delta_mae_std": 3.73517599279355
+  },
+  {
+    "feature": "team_t_wanchang",
+    "delta_mae": 134.02572421306976,
+    "delta_mae_std": 5.092155830337122
+  },
+  {
+    "feature": "team_t_clara",
+    "delta_mae": 128.9234512053208,
+    "delta_mae_std": 6.387715105839487
+  },
+  {
+    "feature": "element_electric",
+    "delta_mae": 122.52698532261823,
+    "delta_mae_std": 3.8147879782662693
+  },
+  {
+    "feature": "team_t_yixuan",
+    "delta_mae": 121.4351653402692,
+    "delta_mae_std": 3.6838607002370964
+  },
+  {
+    "feature": "impact",
+    "delta_mae": 97.30297952397298,
+    "delta_mae_std": 5.891173909311544
+  },
+  {
+    "feature": "team_t_remielle",
+    "delta_mae": 82.42659630582884,
+    "delta_mae_std": 4.183397326403553
+  },
+  {
+    "feature": "bangboo_b_prism",
+    "delta_mae": 77.94286552826772,
+    "delta_mae_std": 7.271690455106612
+  },
+  {
+    "feature": "bangboo_b_rocketboo",
+    "delta_mae": 60.091186869627144,
+    "delta_mae_std": 2.8437524320889143
+  },
+  {
+    "feature": "bangboo_b_sleepwalker",
+    "delta_mae": 45.13198516073477,
+    "delta_mae_std": 4.081221972896422
+  },
+  {
+    "feature": "res_ice",
+    "delta_mae": 43.59161486550107,
+    "delta_mae_std": 1.6478996470669234
+  },
+  {
+    "feature": "bangboo_b_snap",
+    "delta_mae": 13.93259026125404,
+    "delta_mae_std": 1.4777652757852187
+  },
+  {
+    "feature": "bangboo_b_butler",
+    "delta_mae": 13.447631354137439,
+    "delta_mae_std": 4.399702464385455
   },
   {
     "feature": "pen_flat",

@@ -2,80 +2,138 @@
   "perturbation": [
     {
       "label": "扰动 p0",
-      "groups": 420,
-      "mean_dps": 17462.550115130158,
-      "elem_share": 0.37142857142857144,
-      "pen_share": 0.6285714285714286,
+      "groups": 672,
+      "mean_dps": 16063.082593698411,
+      "elem_share": 0.4107142857142857,
+      "pen_share": 0.5892857142857143,
       "atk_share": 0.0
     },
     {
       "label": "扰动 p1",
-      "groups": 420,
-      "mean_dps": 15828.770496839681,
-      "elem_share": 0.42857142857142855,
-      "pen_share": 0.5714285714285714,
+      "groups": 672,
+      "mean_dps": 14574.340665786212,
+      "elem_share": 0.45982142857142855,
+      "pen_share": 0.5401785714285714,
       "atk_share": 0.0
     },
     {
       "label": "扰动 p2",
-      "groups": 420,
-      "mean_dps": 13709.105650189684,
-      "elem_share": 0.4857142857142857,
-      "pen_share": 0.5142857142857142,
+      "groups": 672,
+      "mean_dps": 12641.032441360614,
+      "elem_share": 0.5178571428571429,
+      "pen_share": 0.48214285714285715,
       "atk_share": 0.0
     }
   ],
   "weather": [
     {
       "label": "无天气",
-      "groups": 630,
-      "mean_dps": 12711.9622045418,
-      "elem_share": 0.5047619047619047,
-      "pen_share": 0.49523809523809526,
+      "groups": 1008,
+      "mean_dps": 11657.058824811178,
+      "elem_share": 0.5327380952380952,
+      "pen_share": 0.46726190476190477,
       "atk_share": 0.0
     },
     {
       "label": "式舆剧变",
-      "groups": 630,
-      "mean_dps": 18621.65530356455,
-      "elem_share": 0.3523809523809524,
-      "pen_share": 0.6476190476190476,
+      "groups": 1008,
+      "mean_dps": 17195.244975752317,
+      "elem_share": 0.39285714285714285,
+      "pen_share": 0.6071428571428571,
       "atk_share": 0.0
     }
   ],
   "bangboo": [
     {
       "label": "不带邦布",
-      "groups": 630,
-      "mean_dps": 15159.35235365926,
-      "elem_share": 0.42857142857142855,
-      "pen_share": 0.5714285714285714,
+      "groups": 1008,
+      "mean_dps": 13949.967430484789,
+      "elem_share": 0.4642857142857143,
+      "pen_share": 0.5357142857142857,
       "atk_share": 0.0
     },
     {
-      "label": "带罗宾",
-      "groups": 630,
-      "mean_dps": 16174.26515444709,
-      "elem_share": 0.42857142857142855,
-      "pen_share": 0.5714285714285714,
+      "label": "带专属邦布",
+      "groups": 1008,
+      "mean_dps": 14902.336370078703,
+      "elem_share": 0.46130952380952384,
+      "pen_share": 0.5386904761904762,
       "atk_share": 0.0
+    }
+  ],
+  "bangboo_by_team": [
+    {
+      "team_id": "t_clara",
+      "bangboo_id": "b_rocketboo",
+      "dps_without": 6799.599889005291,
+      "dps_with": 7141.523354325397,
+      "gain_pct": 0.05028582135736906
+    },
+    {
+      "team_id": "t_evelyn",
+      "bangboo_id": "b_rocketboo",
+      "dps_without": 12460.87930918783,
+      "dps_with": 13317.066562703705,
+      "gain_pct": 0.06871001895384529
+    },
+    {
+      "team_id": "t_miyabi",
+      "bangboo_id": "b_butler",
+      "dps_without": 22762.28460311111,
+      "dps_with": 23184.392779089943,
+      "gain_pct": 0.018544191997368273
+    },
+    {
+      "team_id": "t_remielle",
+      "bangboo_id": "b_prism",
+      "dps_without": 19213.867015378302,
+      "dps_with": 21620.878497322752,
+      "gain_pct": 0.1252747029017083
+    },
+    {
+      "team_id": "t_wanchang",
+      "bangboo_id": "b_sleepwalker",
+      "dps_without": 5913.259147161375,
+      "dps_with": 6415.329941899471,
+      "gain_pct": 0.08490593465350021
+    },
+    {
+      "team_id": "t_ye",
+      "bangboo_id": "b_snap",
+      "dps_without": 11253.962733378308,
+      "dps_with": 12242.737688145502,
+      "gain_pct": 0.08786015896734492
+    },
+    {
+      "team_id": "t_yixuan",
+      "bangboo_id": "b_belion",
+      "dps_without": 16653.388269267194,
+      "dps_with": 17702.518774113756,
+      "gain_pct": 0.06299802105633169
+    },
+    {
+      "team_id": "t_yixuan_fufu",
+      "bangboo_id": "b_belion",
+      "dps_without": 16542.498477388886,
+      "dps_with": 17594.2433630291,
+      "gain_pct": 0.06357835771167171
     }
   ],
   "buildup": [
     {
       "label": "幂律（默认）",
-      "groups": 15,
-      "mean_dps": 15291.825503357135,
-      "elem_share": 0.7333333333333333,
-      "pen_share": 0.26666666666666666,
+      "groups": 24,
+      "mean_dps": 14849.26237288573,
+      "elem_share": 0.75,
+      "pen_share": 0.25,
       "atk_share": 0.0
     },
     {
       "label": "线性近似 AM/115",
-      "groups": 15,
-      "mean_dps": 16712.319425943184,
-      "elem_share": 0.7333333333333333,
-      "pen_share": 0.26666666666666666,
+      "groups": 24,
+      "mean_dps": 15841.36865320882,
+      "elem_share": 0.75,
+      "pen_share": 0.25,
       "atk_share": 0.0
     }
   ]

@@ -2,25 +2,25 @@
   {
     "group": "面板",
     "n_features": 12,
-    "delta_mae": 6625.08496144182,
-    "delta_mae_std": 136.77278522940924
+    "delta_mae": 4594.243790548984,
+    "delta_mae_std": 76.71389887082687
   },
   {
     "group": "环境",
     "n_features": 8,
-    "delta_mae": 6411.079317681611,
-    "delta_mae_std": 147.80915914210303
+    "delta_mae": 3955.123476328145,
+    "delta_mae_std": 107.21622236651622
   },
   {
     "group": "队伍",
-    "n_features": 9,
-    "delta_mae": 1799.8824384112406,
-    "delta_mae_std": 70.97125748590311
+    "n_features": 20,
+    "delta_mae": 2835.6549081054295,
+    "delta_mae_std": 77.24021659340849
   },
   {
     "group": "轴",
     "n_features": 5,
-    "delta_mae": 933.7939533278332,
-    "delta_mae_std": 30.297282468391813
+    "delta_mae": 700.1365392651364,
+    "delta_mae_std": 17.512023527529447
   }
 ]

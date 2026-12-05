@@ -16,7 +16,7 @@
 ## A · 交付阻塞（不做会影响提交）
 
 - [ ] **A1　把当前工作提交到 git**
-  - 现状：38 项改动/新增未提交，最后一次提交还停在骨架阶段（`2e9e272`）。
+  - 现状：主体已分 9 个提交入库（`56de331`…`996558f`）；**仍有约 25 个路径待提交**（F16–F20 图表、`figures_extra.py`、报告、AGENTS/docs 更新）。
   - 做法：分 5–6 个提交，顺序建议 `specs → data/params+scenarios → src/schema+etl+engine → src/sim+models+analysis → tests → report`；`data/processed/`、`outputs/models/` 已在 `.gitignore`，不要 `git add -f`。
   - 验收：`git status --short` 只剩被忽略项；`git log --oneline` 能看到本次分提交。
 
@@ -55,8 +55,32 @@
 - [-] **B3　E12 环境聚类（03 §8 选做）**
   - 已决：不排期、不并入验收（见 [HANDOFF](HANDOFF.md) 的关键决策）。若做：三盘 DPS 向量 → KMeans(3–5) → F14 的 PCA 散点。
 
-## C · 可选增强（收益是「绝对数字可信」，工作量大）
+- [x] **B4　邦布重构（归属 + 五个通道）**（完成于 2026-12-05，见 PROGRESS）　详见 [bangboo-refactor.md](bangboo-refactor.md)
+  - 现状：邦布被当成**环境轴**（`none` / `b_robin` 对五队一视同仁），且 02 §9 要求的 8 个字段只落实了 3 个——
+    `team_dmg`、`team_sheer` 连字段都没有，`chain_mv`、`elem_buildup`、`er_flat` 配了但没人读（`panel.py:180`、`timeline.py:178`）。
+  - 做法：邦布移到 `teams.yaml`（每队专属 + 不带两档），环境轴去掉邦布（84 → 42 环境）；补齐五个通道；新建 `data/params/bangboos.yaml`。
+  - **规模不变**：10 个队伍配置 × 42 环境 = 420 底稿，× 3 盘 × 3 扰动 = 3 780 行。
+  - 验收：新增 3 条黄金测试（无邦布 `bangboo_dmg==0`、有邦布与手算一致、`team_dmg` 只进 DMG 括号）；行数/列数不变；
+    反超点**先看新值**，跑偏再按文档第 7 节的 ①②③ 优先级处理；报告第 6 节清单逐条复核。
+  - 影响：**全部数字会变**（DPS 上升约 10–18%，反超点可能移动），报告 4.3/4.4/5.2 与 README 都要同步。
+  - **结果**：环境 84 → **42**、队伍配置 5 → **10**、底稿 420 与行数 3 780 **不变**、列数 **53 不变**；
+    `team_config_id` 进主键；八通道全部落地（新增 `team_dmg`、`team_sheer`、连携、积蓄、回能）。
+    新增 `tests/test_sim_bangboo.py`（12 条，含三条黄金测试）+ 场景/数据集测试更新，**188 passed**。
+    **反超点先看新值**：蕾米埃尔队 1 196 → **1 156**（它的邦布给全队 +30 精通与 +3% 增伤），其余三队仍 1 196，全部落在 1 000–1 300，
+    按文档第 7 节第 3 条**直接采用**，未动校准基线。
+    逐队邦布增益 −0.5% ~ +12.5%（不是施工单估的 10–18% 统一值）：**施工单 §1.4 的估计是上限**。
+    M1 top-1 0.947 → 0.872（邦布的连携/积蓄/回能不进面板特征，属不可观测方差，不是模型退化）；M2 多头反超 M1（H2 由「未支持」翻为「支持」）。
+  - 遗留：`b_knightboo` 的 `er_flat` 记 `provisional`（「能量点」口径是本文的解释，上游只写「折算等效回能」）；E13 未扫邦布通道。
 
+- [x] **B5　配队扩容：8 支队伍 + 用户指定的邦布**（完成于 2026-12-05，见 PROGRESS）
+  - 内容：`agents.csv⟩ 14 → 21 行；`loadouts.yaml⟩ +7；排轴 +3（同职业模板迁移）；`teams.yaml⟩ 5 → 8 队（16 个配置档）；
+    `bangboos.yaml⟩ 5 → 8 只（+巴特勒/咔嚓仔/梦游布）；抗性剖面补电/风；设计矩阵 41 → 48 维。
+  - 验收：`pytest⟩ **210 passed**；`rows=6048 groups=672 configs=16⟩；报告 27 页 / 19 图 / 15 表。
+  - **遗留（阻塞项）**：蕾米埃尔的「艾瑞儿」在 3.4 参考数据里查无此邦布（21 只无此名、ZenlessData 本地化表也没有），
+    现暂用 `b_prism`。要换需补该邦布的八个通道数值（或改选 `b_amillion`/`b_cui`）。
+  - **遗留（规范缺口）**：风属性涡流（02 §7.2）仍未实现，洛克茜按普通紊乱结算（报告 5.2 已点名）。
+
+## C · 可选增强（收益是「绝对数字可信」，工作量大）
 - [ ] **C1　队友增益系统（替换 `TeamBuff` 校准基线）**
   - 现状：队伍增益用 `dmg_bonus=0.78` / `atk_pct=0.44` 的校准值代替（见 `data/scenarios/README.md` §2）。
   - 做法：逐角色建模队友增益（千夏 +1050 攻、诺姆 +8% 锐利、卢西娅 +CD 等），落到 `data/params/` 与 `src/sim/timeline.py`，再把校准基线归零。
@@ -73,17 +97,43 @@
 
 - [-] **C4　扩样到 1.3k 底稿**
   - 已满足：03 §7 的「约 1.3k 底稿 / 3.8k 行」按「队 × 盘 × 环境」计数，当前 420 底稿 × 3 盘 = 1 260，乘 3 档扰动 = 3 780 行，已达标。
+- [ ] **C5　数据扩容（可选，配合 B4 之后做）**
+  - 做法：`data/scenarios/environments.yaml` 敌防 7 档 → 13 档（600–3000 步长 200），行数 3 780 → 7 020。
+  - 验收：反超点与 top-1 结论不变；报告规模数字同步。
+
+- [x] **C6　CLI 选盘工具**（完成于 2026-12-05，见 PROGRESS）
+  - 做法：`python -m src.analysis.recommend --team t_miyabi --def 1200 [--perturbation p1]`，
+    复用 `outputs/models/m1_bpnn.pt` + `predict_samples`，打印三张盘的预测 DPS 与推荐结论。
+  - 验收：`--help` 可读；对八队各跑一次结果非空；报告 4.3 节可加一段「落地演示」。
+  - **结果**：`src/analysis/recommend.py`（`summarise_options` 是纯函数，便于单测）+ `tests/test_recommend.py`（9 条）。
+    支持 `--team/--def/--res/--weather/--perturbation/--artifact/--list-teams`；输出三盘预测、与最优差、仿真真值（参考列）与 1% 等价判定。
+    报告 4.3 已加「落地演示」一段（数字从工具实时取，不是手抄）。
+
+- [ ] **C7　数据集上 HuggingFace（可选）**
+  - 做法：建 `hf_dataset/`（dataset card + samples.csv + run_meta.json + 字段说明），许可用 **CC-BY-4.0**（不是 MIT），
+    命令见 PROGRESS 2026-12-05 的问答记录；**不要**上传 `_refs/` 或解包原始表。
+
+- [ ] **C8　CI（GitHub Actions）**
+  - 做法：`.github/workflows/tests.yml` 跑 `python -m pytest tests -q`；注意数据依赖——先 `python -m src.sim` 再跑测试。
+
 
 ## D · 文档与报告打磨
-
 - [ ] **D1　图表交叉引用（可选）**
   - 现状：图号是手工写在 caption 里的（「图 4-3（F8）」），增删图要手改。
   - 做法：改用题注域（`SEQ 图`）+ `REF` 域。
   - 验收：插入/删除一张图后，正文引用与编号自动更新（Word 里 F9）。
 
-- [ ] **D2　报告「局限」按 E13 的 `exercised` 再写细**
+- [x] **D2　报告「局限」按 E13 的 `exercised` 再写细**（完成于 2026-12-05，见 PROGRESS）
   - 现状：报告 5.2 已列四条缺陷；E13 的 `exercised=False` 两个参数（积蓄加成指数、紊乱 CD）还没在正文里点名。
   - 验收：5.2 里出现「本数据集对这两个参数无杠杆，因此稳健性结论不覆盖它们」的表述。
+  - **结果**：5.2 新增「其八」，点名这两个参数无杠杆、稳健性结论不覆盖它们。
+- [x] **D3　报告图文扩容（2026-12-05 完成）**
+  - 要求：正文 ≥ 18 图 / ≥ 12 表，第 3、4 部分各 ≥ 3 图，图号连续不重号——已固化进 [AGENTS](../AGENTS.md) §5「报告图文下限」。
+  - 做法：新增 `src/analysis/figures_extra.py`（F16 流水线 / F17 环境热力 / F18 三盘胜出 / F19 划分检查 / F20 误差形态），并入 `python -m src.analysis`；报告补 E10 小节与 F13。
+  - 结果：报告 **24 页 / 19 图 / 14 表**，图 3-1…3-5、图 4-1…4-14、表 3-1…3-3、表 4-1…4-10 连续。
+  - 备注：`F16–F20` 已写进 `specs/03-analysis-experiments.md` §11 的图表清单。
+
+
 
 ## 已决事项（不要重新讨论）
 
