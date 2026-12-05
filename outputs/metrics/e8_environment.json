@@ -1,0 +1,82 @@
+{
+  "perturbation": [
+    {
+      "label": "扰动 p0",
+      "groups": 420,
+      "mean_dps": 17462.550115130158,
+      "elem_share": 0.37142857142857144,
+      "pen_share": 0.6285714285714286,
+      "atk_share": 0.0
+    },
+    {
+      "label": "扰动 p1",
+      "groups": 420,
+      "mean_dps": 15828.770496839681,
+      "elem_share": 0.42857142857142855,
+      "pen_share": 0.5714285714285714,
+      "atk_share": 0.0
+    },
+    {
+      "label": "扰动 p2",
+      "groups": 420,
+      "mean_dps": 13709.105650189684,
+      "elem_share": 0.4857142857142857,
+      "pen_share": 0.5142857142857142,
+      "atk_share": 0.0
+    }
+  ],
+  "weather": [
+    {
+      "label": "无天气",
+      "groups": 630,
+      "mean_dps": 12711.9622045418,
+      "elem_share": 0.5047619047619047,
+      "pen_share": 0.49523809523809526,
+      "atk_share": 0.0
+    },
+    {
+      "label": "式舆剧变",
+      "groups": 630,
+      "mean_dps": 18621.65530356455,
+      "elem_share": 0.3523809523809524,
+      "pen_share": 0.6476190476190476,
+      "atk_share": 0.0
+    }
+  ],
+  "bangboo": [
+    {
+      "label": "不带邦布",
+      "groups": 630,
+      "mean_dps": 15159.35235365926,
+      "elem_share": 0.42857142857142855,
+      "pen_share": 0.5714285714285714,
+      "atk_share": 0.0
+    },
+    {
+      "label": "带罗宾",
+      "groups": 630,
+      "mean_dps": 16174.26515444709,
+      "elem_share": 0.42857142857142855,
+      "pen_share": 0.5714285714285714,
+      "atk_share": 0.0
+    }
+  ],
+  "buildup": [
+    {
+      "label": "幂律（默认）",
+      "groups": 15,
+      "mean_dps": 15291.825503357135,
+      "elem_share": 0.7333333333333333,
+      "pen_share": 0.26666666666666666,
+      "atk_share": 0.0
+    },
+    {
+      "label": "线性近似 AM/115",
+      "groups": 15,
+      "mean_dps": 16712.319425943184,
+      "elem_share": 0.7333333333333333,
+      "pen_share": 0.26666666666666666,
+      "atk_share": 0.0
+    }
+  ]
+}

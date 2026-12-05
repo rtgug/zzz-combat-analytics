@@ -1,0 +1,121 @@
+{
+  "rows": {
+    "train": 2646,
+    "val": 567,
+    "test": 567
+  },
+  "features": [
+    "atk_panel",
+    "atk_pct",
+    "crit_rate",
+    "crit_dmg",
+    "pen_ratio",
+    "pen_flat",
+    "dmg_bonus",
+    "hp_panel",
+    "anomaly_mastery",
+    "anomaly_proficiency",
+    "impact",
+    "energy_regen",
+    "sheer_force",
+    "field_time_share_carry",
+    "dead_time_sec",
+    "buff_uptime_mean",
+    "disorder_freq_per_cycle",
+    "ult_count",
+    "enemy_def",
+    "daze_threshold",
+    "stun_duration_sec",
+    "res_physical",
+    "res_fire",
+    "res_ice",
+    "res_ether",
+    "res_lumiflux",
+    "team_t_miyabi",
+    "team_t_remielle",
+    "team_t_wanchang",
+    "team_t_ye",
+    "team_t_yixuan",
+    "element_ether",
+    "element_fire",
+    "element_ice",
+    "element_physical"
+  ],
+  "artifact": "outputs\\models\\m1_bpnn.pt",
+  "M0_ridge": {
+    "regression": {
+      "mae": 2377.919435200077,
+      "rmse": 3367.760087668363,
+      "r2": 0.8823118839783449,
+      "mape": 19.33849804946943
+    },
+    "selection": {
+      "groups": 189.0,
+      "top1_acc": 0.4074074074074074,
+      "regret_mean": 0.018633768032054798,
+      "regret_p95": 0.04474564032595025,
+      "tie_rate": 0.026455026455026454,
+      "spearman": 0.5608465608465608
+    }
+  },
+  "M1_bpnn": {
+    "regression": {
+      "mae": {
+        "mean": 98.00887543096931,
+        "std": 10.15561694163332
+      },
+      "rmse": {
+        "mean": 157.4979219903792,
+        "std": 14.819210939806702
+      },
+      "r2": {
+        "mean": 0.9997403263075879,
+        "std": 4.87730459941907e-05
+      },
+      "mape": {
+        "mean": 0.6526977338407353,
+        "std": 0.06278720284861668
+      }
+    },
+    "selection": {
+      "groups": {
+        "mean": 189.0,
+        "std": 0.0
+      },
+      "top1_acc": {
+        "mean": 0.947089947089947,
+        "std": 0.02194332418341556
+      },
+      "regret_mean": {
+        "mean": 0.004216590342281359,
+        "std": 0.0016362431079732702
+      },
+      "regret_p95": {
+        "mean": 0.009796448166937123,
+        "std": 0.0037041133458228224
+      },
+      "tie_rate": {
+        "mean": 0.03915343915343915,
+        "std": 0.018510958396334286
+      },
+      "spearman": {
+        "mean": 0.9492063492063492,
+        "std": 0.023328473740792173
+      }
+    },
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "epochs": [
+      131,
+      252,
+      241,
+      234,
+      221
+    ]
+  }
+}

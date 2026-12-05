@@ -1,0 +1,294 @@
+{
+  "results": [
+    {
+      "param": "anomaly_level_mult",
+      "level": 1.9,
+      "delta_dps_mean": -0.02292144892727587,
+      "rank_corr": 0.9996047430830038,
+      "flip_rate": 0.0,
+      "delta_crossover": 4.547473508864641e-12
+    },
+    {
+      "param": "anomaly_level_mult",
+      "level": 1.95,
+      "delta_dps_mean": -0.0114607244636379,
+      "rank_corr": 0.9999999999999999,
+      "flip_rate": 0.0,
+      "delta_crossover": 1.8189894035458565e-12
+    },
+    {
+      "param": "anomaly_level_mult",
+      "level": 2.0,
+      "delta_dps_mean": 0.0,
+      "rank_corr": 0.9999999999999999,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    },
+    {
+      "param": "anomaly_level_mult",
+      "level": 2.05,
+      "delta_dps_mean": 0.011460724463637913,
+      "rank_corr": 0.9999999999999999,
+      "flip_rate": 0.0,
+      "delta_crossover": 3.637978807091713e-12
+    },
+    {
+      "param": "anomaly_level_mult",
+      "level": 2.1,
+      "delta_dps_mean": 0.022921448927275916,
+      "rank_corr": 0.9999999999999999,
+      "flip_rate": 0.0,
+      "delta_crossover": -2.2737367544323206e-13
+    },
+    {
+      "param": "buildup_mastery_exp",
+      "level": 0.45,
+      "delta_dps_mean": 0.03197935987466971,
+      "rank_corr": 0.9816864295125164,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    },
+    {
+      "param": "buildup_mastery_exp",
+      "level": 0.5,
+      "delta_dps_mean": -0.0025720718661233024,
+      "rank_corr": 0.9996047430830038,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    },
+    {
+      "param": "buildup_mastery_exp",
+      "level": 0.55,
+      "delta_dps_mean": 0.0,
+      "rank_corr": 0.9999999999999999,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    },
+    {
+      "param": "buildup_mastery_exp",
+      "level": 0.6,
+      "delta_dps_mean": -0.032261425576557666,
+      "rank_corr": 0.9902503293807641,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    },
+    {
+      "param": "buildup_mastery_exp",
+      "level": 0.65,
+      "delta_dps_mean": -0.032261425576557666,
+      "rank_corr": 0.9902503293807641,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    },
+    {
+      "param": "buildup_bonus_exp",
+      "level": 0.35,
+      "delta_dps_mean": 0.0,
+      "rank_corr": 0.9999999999999999,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    },
+    {
+      "param": "buildup_bonus_exp",
+      "level": 0.4,
+      "delta_dps_mean": 0.0,
+      "rank_corr": 0.9999999999999999,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    },
+    {
+      "param": "buildup_bonus_exp",
+      "level": 0.45,
+      "delta_dps_mean": 0.0,
+      "rank_corr": 0.9999999999999999,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    },
+    {
+      "param": "buildup_bonus_exp",
+      "level": 0.5,
+      "delta_dps_mean": 0.0,
+      "rank_corr": 0.9999999999999999,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    },
+    {
+      "param": "buildup_bonus_exp",
+      "level": 0.55,
+      "delta_dps_mean": 0.0,
+      "rank_corr": 0.9999999999999999,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    },
+    {
+      "param": "disorder_icd_sec",
+      "level": 2.5,
+      "delta_dps_mean": 0.0,
+      "rank_corr": 0.9999999999999999,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    },
+    {
+      "param": "disorder_icd_sec",
+      "level": 2.75,
+      "delta_dps_mean": 0.0,
+      "rank_corr": 0.9999999999999999,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    },
+    {
+      "param": "disorder_icd_sec",
+      "level": 3.0,
+      "delta_dps_mean": 0.0,
+      "rank_corr": 0.9999999999999999,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    },
+    {
+      "param": "disorder_icd_sec",
+      "level": 3.25,
+      "delta_dps_mean": 0.0,
+      "rank_corr": 0.9999999999999999,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    },
+    {
+      "param": "disorder_icd_sec",
+      "level": 3.5,
+      "delta_dps_mean": 0.0,
+      "rank_corr": 0.9999999999999999,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    },
+    {
+      "param": "daze_threshold",
+      "level": 3800.0,
+      "delta_dps_mean": 0.05329826847293565,
+      "rank_corr": 0.984584980237154,
+      "flip_rate": 0.0,
+      "delta_crossover": -4.547473508864641e-13
+    },
+    {
+      "param": "daze_threshold",
+      "level": 4000.0,
+      "delta_dps_mean": 0.002135423495311081,
+      "rank_corr": 0.9997364953886693,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    },
+    {
+      "param": "daze_threshold",
+      "level": 4200.0,
+      "delta_dps_mean": 0.0,
+      "rank_corr": 0.9999999999999999,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    },
+    {
+      "param": "daze_threshold",
+      "level": 4400.0,
+      "delta_dps_mean": -0.020881162000885013,
+      "rank_corr": 0.9992094861660078,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    },
+    {
+      "param": "daze_threshold",
+      "level": 4600.0,
+      "delta_dps_mean": -0.03362201433941934,
+      "rank_corr": 0.9974967061923582,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    },
+    {
+      "param": "armorer_lac_base",
+      "level": 1.45,
+      "delta_dps_mean": -0.00041078915586726663,
+      "rank_corr": 0.9999999999999999,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    },
+    {
+      "param": "armorer_lac_base",
+      "level": 1.475,
+      "delta_dps_mean": -0.00020539457793362597,
+      "rank_corr": 0.9999999999999999,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    },
+    {
+      "param": "armorer_lac_base",
+      "level": 1.5,
+      "delta_dps_mean": 0.0,
+      "rank_corr": 0.9999999999999999,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    },
+    {
+      "param": "armorer_lac_base",
+      "level": 1.525,
+      "delta_dps_mean": 0.00020539457793363535,
+      "rank_corr": 0.9999999999999999,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    },
+    {
+      "param": "armorer_lac_base",
+      "level": 1.55,
+      "delta_dps_mean": 0.0004107891558672767,
+      "rank_corr": 0.9999999999999999,
+      "flip_rate": 0.0,
+      "delta_crossover": 0.0
+    }
+  ],
+  "summary": [
+    {
+      "param": "anomaly_level_mult",
+      "max_abs_delta_dps": 0.022921448927275916,
+      "max_flip_rate": 0.0,
+      "max_abs_delta_crossover": 0.0,
+      "exercised": true,
+      "flagged": false
+    },
+    {
+      "param": "buildup_mastery_exp",
+      "max_abs_delta_dps": 0.032261425576557666,
+      "max_flip_rate": 0.0,
+      "max_abs_delta_crossover": 0.0,
+      "exercised": true,
+      "flagged": false
+    },
+    {
+      "param": "buildup_bonus_exp",
+      "max_abs_delta_dps": 0.0,
+      "max_flip_rate": 0.0,
+      "max_abs_delta_crossover": 0.0,
+      "exercised": false,
+      "flagged": false
+    },
+    {
+      "param": "disorder_icd_sec",
+      "max_abs_delta_dps": 0.0,
+      "max_flip_rate": 0.0,
+      "max_abs_delta_crossover": 0.0,
+      "exercised": false,
+      "flagged": false
+    },
+    {
+      "param": "daze_threshold",
+      "max_abs_delta_dps": 0.05329826847293565,
+      "max_flip_rate": 0.0,
+      "max_abs_delta_crossover": 0.0,
+      "exercised": true,
+      "flagged": false
+    },
+    {
+      "param": "armorer_lac_base",
+      "max_abs_delta_dps": 0.0004107891558672767,
+      "max_flip_rate": 0.0,
+      "max_abs_delta_crossover": 0.0,
+      "exercised": true,
+      "flagged": false
+    }
+  ]
+}

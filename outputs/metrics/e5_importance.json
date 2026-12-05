@@ -1,0 +1,177 @@
+[
+  {
+    "feature": "enemy_def",
+    "delta_mae": 5633.916546071176,
+    "delta_mae_std": 76.05790978571447
+  },
+  {
+    "feature": "anomaly_proficiency",
+    "delta_mae": 3652.797791410752,
+    "delta_mae_std": 41.14193334562152
+  },
+  {
+    "feature": "crit_dmg",
+    "delta_mae": 2554.683238805761,
+    "delta_mae_std": 57.45021821422498
+  },
+  {
+    "feature": "dmg_bonus",
+    "delta_mae": 1708.5569351069712,
+    "delta_mae_std": 30.69838283139754
+  },
+  {
+    "feature": "res_physical",
+    "delta_mae": 927.9153586505475,
+    "delta_mae_std": 55.34796966230378
+  },
+  {
+    "feature": "pen_ratio",
+    "delta_mae": 791.2328988535745,
+    "delta_mae_std": 29.068484864851285
+  },
+  {
+    "feature": "atk_pct",
+    "delta_mae": 790.607375459521,
+    "delta_mae_std": 21.602812135281187
+  },
+  {
+    "feature": "atk_panel",
+    "delta_mae": 598.709439696608,
+    "delta_mae_std": 10.868963318886294
+  },
+  {
+    "feature": "impact",
+    "delta_mae": 585.5634931715831,
+    "delta_mae_std": 17.622458103475285
+  },
+  {
+    "feature": "res_ice",
+    "delta_mae": 581.0043740101912,
+    "delta_mae_std": 18.56572249458051
+  },
+  {
+    "feature": "anomaly_mastery",
+    "delta_mae": 557.2650108935952,
+    "delta_mae_std": 19.49358028337201
+  },
+  {
+    "feature": "team_t_remielle",
+    "delta_mae": 472.44856053620805,
+    "delta_mae_std": 10.376528034684002
+  },
+  {
+    "feature": "res_ether",
+    "delta_mae": 442.1675348179475,
+    "delta_mae_std": 28.931277357645133
+  },
+  {
+    "feature": "dead_time_sec",
+    "delta_mae": 361.08537966100425,
+    "delta_mae_std": 6.077363240829934
+  },
+  {
+    "feature": "buff_uptime_mean",
+    "delta_mae": 357.4064951722172,
+    "delta_mae_std": 7.975116391865551
+  },
+  {
+    "feature": "crit_rate",
+    "delta_mae": 333.048490447127,
+    "delta_mae_std": 11.657363233422506
+  },
+  {
+    "feature": "res_fire",
+    "delta_mae": 323.75192601981496,
+    "delta_mae_std": 8.679099437370494
+  },
+  {
+    "feature": "team_t_yixuan",
+    "delta_mae": 306.54631521086907,
+    "delta_mae_std": 15.288745293501268
+  },
+  {
+    "feature": "element_fire",
+    "delta_mae": 302.3717257053243,
+    "delta_mae_std": 12.66949301361469
+  },
+  {
+    "feature": "field_time_share_carry",
+    "delta_mae": 291.31783019621525,
+    "delta_mae_std": 8.516283817844029
+  },
+  {
+    "feature": "element_physical",
+    "delta_mae": 268.3810970864818,
+    "delta_mae_std": 14.154606944776503
+  },
+  {
+    "feature": "hp_panel",
+    "delta_mae": 260.6719344160155,
+    "delta_mae_std": 14.786124836703491
+  },
+  {
+    "feature": "element_ether",
+    "delta_mae": 259.1439464499913,
+    "delta_mae_std": 9.197863108662759
+  },
+  {
+    "feature": "disorder_freq_per_cycle",
+    "delta_mae": 258.26688650984505,
+    "delta_mae_std": 10.325519107433017
+  },
+  {
+    "feature": "sheer_force",
+    "delta_mae": 252.08309208672708,
+    "delta_mae_std": 11.269647095851974
+  },
+  {
+    "feature": "res_lumiflux",
+    "delta_mae": 252.0124421426346,
+    "delta_mae_std": 13.10329380881577
+  },
+  {
+    "feature": "team_t_wanchang",
+    "delta_mae": 199.91138677954274,
+    "delta_mae_std": 10.13452212382121
+  },
+  {
+    "feature": "team_t_ye",
+    "delta_mae": 182.17791709296552,
+    "delta_mae_std": 9.83998363665061
+  },
+  {
+    "feature": "element_ice",
+    "delta_mae": 172.3994446424095,
+    "delta_mae_std": 5.128643377545941
+  },
+  {
+    "feature": "team_t_miyabi",
+    "delta_mae": 142.50617263333666,
+    "delta_mae_std": 6.82079354475059
+  },
+  {
+    "feature": "pen_flat",
+    "delta_mae": 0.0,
+    "delta_mae_std": 0.0
+  },
+  {
+    "feature": "energy_regen",
+    "delta_mae": 0.0,
+    "delta_mae_std": 0.0
+  },
+  {
+    "feature": "ult_count",
+    "delta_mae": 0.0,
+    "delta_mae_std": 0.0
+  },
+  {
+    "feature": "daze_threshold",
+    "delta_mae": 0.0,
+    "delta_mae_std": 0.0
+  },
+  {
+    "feature": "stun_duration_sec",
+    "delta_mae": 0.0,
+    "delta_mae_std": 0.0
+  }
+]
