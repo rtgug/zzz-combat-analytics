@@ -82,6 +82,11 @@ src/schema/
 | `carry_id` | `str` | 主 C（换 5 号盘的那一位） |
 | `rotation_id` | `str` | 指向 `data/rotations/{id}.yaml` |
 | `extra_ability` | `dict[str, bool]` | 显式登记额外能力是否点亮，禁止隐式推断 |
+| `bangboo` | `BangbooUnit \| None` | 邦布是**队伍配置**的一部分（02 §9.1）；`None` = 不带邦布，样本表 `bangboo_id` 落空串 |
+
+**队伍配置档**：同一支队伍（`team_id`）可以有两个配置档——专属邦布与不带邦布，二者共用成员 / 排轴 / 配装，
+只差 `bangboo`。派生标识 `team_config_id = "{team_id}#{bangboo_id}"`（不带邦布写 `none`），
+进 `sample_id` 与 `base_recipe_id`；`team_id` 本身仍只有 5 个取值（模型 one-hot 不变）。
 
 `RotationDef` 是排轴契约，字段：`actions[]`，每项含 `actor`、`move_id`、`tag`(SkillTag)、`duration_sec`、`mv`、`daze`、`buildup`、`energy_gain`、`energy_cost`、`decibel_gain`、`field_time_sec`、`assist_points_delta`。整轴输出 `cycle_sec` 与逐动作期望伤害；**动作序列一经冻结，采样期间不得变动**。
 
@@ -106,9 +111,11 @@ src/schema/
 | `anomaly_gauge_base` | `float` | 物理 1200，其余 1000 |
 | `buildup_resist_growth` | `float` | 每次异常后积蓄条膨胀率，见 02 §6.1 |
 | `weather_id` | `str` | 空串 = 无天气 |
-| `bangboo_id` | `str` | 空串 = 无邦布 |
 
 > 敌方 60 级后 `enemy_def` 不再随等级增长（952.8 即 60 级首领值）；`level` 仅影响其余口径，禁止用等级去推导防御。
+>
+> **邦布不在环境里**：`EnemyEnv` 与 `StageEnv` 都**不再**持有邦布（B4 重构，02 §9.1）。
+> `StageEnv` 现在只剩 `weather`；样本表的 `bangboo_id` 列改由队伍配置提供，空串 = 不带邦布。
 
 ### 4.5 标签 `SampleLabels`（三头输出）
 
@@ -131,7 +138,7 @@ src/schema/
 
 #### 4.6.1 代理人参数表 `data/params/agents.csv`
 
-`data/params/*.yaml` 之外唯一的 CSV 例外：14 名代理人的 Lv.60 面板，**逐字段手工摘录**（禁止脚本整表导出），
+`data/params/*.yaml` 之外唯一的 CSV 例外：21 名代理人的 Lv.60 面板，**逐字段手工摘录**（禁止脚本整表导出），
 由 `src.etl.params.load_agent_records()` 在 ETL 边界校验并转成 `AgentProfile` + `ParamProvenance`。
 
 | 列 | 类型 | 含义 |
@@ -182,6 +189,29 @@ src/schema/
 参数表是同一组数的**记录视图**；`tests/test_anomaly_params.py` 逐字段比对两边，单侧改动即变红。
 **故意不落盘**：02 §7.2 涡流表（5 支实验队伍无风属性）、§7.4 异放 `mv_per_10_ap`（进 `abloom.yaml`）、
 异常条附带的 debuff（畏缩/霜寒/冰焰）。
+
+#### 4.6.3 邦布参数表 `data/params/bangboos.yaml`
+
+邦布是**队伍配置**的一部分（02 §9.1），八条通道的数值全部落在这里，读取入口
+`src.etl.bangboos.load_bangboos()`，读入即 `model_validate()`。
+
+| 节点 | 字段 | 含义 |
+| :--- | :--- | :--- |
+| 根 | `schema_version` / `updated_on` | 整数版本 + 最后核对日期 |
+| 根 | `bangboos[]` | 一只邦布：`bangboo_id`、`name_zh`、`element`、`rank`、`camp` + 八个通道 + 溯源四件套 + `note` |
+| 通道 | `daze_bonus` / `team_dmg` | 比率小数（0.045 = +4.5%），02 §9.2 |
+| 通道 | `team_atk_flat` / `team_sheer` / `team_ap` / `er_flat` | 绝对值（固定攻击 / 贯穿力 / 精通 / 能量点） |
+| 通道 | `chain_mv` | **倍率小数**（参考仓记 510 → 本表 5.10，§5.5） |
+| 通道 | `elem_buildup` | `{Element: ratio}`，值是**条阈值的比例**（0.18 = 一条的 18%），02 §9.4 |
+
+硬约束（读取入口强制）：
+
+1. `bangboo_id` 唯一、非空；`chain_mv`、`daze_bonus` 等均为非负。
+2. `elem_buildup` 的比例 ∈ [0, 1]，且每条比例对应一个 `Element` 枚举值（不认 `frost`——霜灼是星见雅的专属条，不是属性）。
+3. 溯源四件套缺一即拒（`source` / `source_ref` / `verified_on` / `status`）。
+
+与引擎的关系：引擎保持纯函数、无 I/O（02 §1）；`BangbooUnit` 由 ETL 构造后随 `TeamComp` 传入，
+`src/sim/panel.py` 只读字段、不读文件。**五只邦布覆盖全部八个通道**是本表的设计要求（03 §8 的 E8 要用它做消融）。
 
 ### 4.7 机制扩展字段（按参考实现补齐）
 
@@ -250,26 +280,28 @@ src/schema/
 **特征矩阵白名单**（`specs/01` 冻结，新增需改本文）：
 
 - 面板组：`atk_panel`（派生：最终攻击）、`atk_pct`、`flat_atk`、`crit_rate`、`crit_dmg`、`pen_ratio`、`pen_flat`、`dmg_bonus`、`anomaly_mastery`、`anomaly_proficiency`、`impact`、`energy_regen`、`hp_panel`、`sheer_force`
-- 队伍组：`team_id`（one-hot）、`carry_id`、`effective_element`、`extra_ability_*`、`buff_uptime_*`
+- 队伍组：`team_id`（one-hot）、`carry_id`、`effective_element`、`extra_ability_*`、`buff_uptime_*`、`bangboo_id`（one-hot，来自队伍配置）
 - 轴组（2026-12-05 落地为具体列）：`rotation_id`、`field_time_share_carry`、`dead_time_sec`、`buff_uptime_mean`、`disorder_freq_per_cycle`、`ult_count`
-- 环境组：`enemy_def`、`res_*`、`daze_threshold`、`stun_duration_sec`、`weather_id`、`bangboo_id`
+- 环境组：`enemy_def`、`res_*`、`daze_threshold`、`stun_duration_sec`、`weather_id`
 
-**硬禁入特征**：`total_dmg`、任一槽位/技能伤害、`cycle_sec`、`direct_share`、`anomaly_share`、`first_stun_sec`、`best_slot5`、`dps_gap_vs_best`。违规由 `tests/test_no_leakage.py` 断言（按列名与相关性双向检查）。
+**硬禁入特征**：`total_dmg`、任一槽位/技能伤害（含 `bangboo_dmg`）、`cycle_sec`、`direct_share`、`anomaly_share`、`first_stun_sec`、`best_slot5`、`dps_gap_vs_best`。违规由 `tests/test_no_leakage.py` 断言（按列名与相关性双向检查）。
 
 ## 7. 采样计划
 
-固定 5 支队伍（见 03 §2），每队：
+固定 8 支队伍（见 03 §2），每队两个配置档（专属邦布 / 不带，02 §9.1）：
 
 ```
-5 队 × 3 种 5 号盘（属伤/穿透/攻击；命破队额外 HP%）
+8 队 × 2 队伍配置档（专属邦布 / 不带）
+    × 3 种 5 号盘（属伤/穿透/攻击；命破队额外 HP%）
     × 7 档敌防（600/953/1200/1588/2000/2500/3000）
-    × 3 种抗性剖面（弱点/中立/逆抗）
+    × 3 种抗性剖面（弱点/中立/逆抗，七种属性全列）
     × 2 天气（无/开）
-    × 2 邦布（带/不带）
-    = 约 1.3k 底稿
+    = 672 底稿（16 × 42）
 每底稿再抽 3 个扰动样本（受击/闪避导致的轴损、Buff 覆盖率抖动）
-    ≈ 3.8k 行
+    = 6 048 行
 ```
+
+> 邦布不进环境轴：环境只剩 `敌防 × 抗性 × 天气`（7×3×2 = 42 格），邦布在队伍配置档上二选一。
 
 **扰动必须进入仿真**（影响标签与特征双方），不得只给特征加噪声——否则标签与物理过程脱钩，模型学到的是假映射。
 
@@ -290,9 +322,10 @@ src/schema/
 
 **场景与数据集（2026-12-05 落地）**
 
-- 原始场景 `data/scenarios/`：`teams.yaml`（成员/主 C/排轴 + 队伍增益基线）、`loadouts.yaml`（14 套基础配装）、`environments.yaml`（敌防 7 档 × 抗性 3 剖面 × 天气 2 × 邦布 2），口径写在 `data/scenarios/README.md`。
+- 原始场景 `data/scenarios/`：`teams.yaml`（成员/主 C/排轴 + 队伍增益基线 + **邦布与消融档**）、`loadouts.yaml`（14 套基础配装）、`environments.yaml`（敌防 7 档 × 抗性 3 剖面 × 天气 2 = 42 格）、`perturbations.yaml`（3 档扰动），口径写在 `data/scenarios/README.md`；邦布数值在 `data/params/bangboos.yaml`（§4.6.3）。
 - 采样入口：`python -m src.sim`（`src/sim/__main__.py`）→ `data/processed/samples.csv` + `run_meta.json`（行数、网格、参数表哈希）。
-- 样本表列契约：`src.sim.dataset.DATASET_COLUMNS`（44 列：主键/特征/标签/溯源），改列必须同步本节与 `tests/test_dataset.py`。
+- 样本表列契约：`src.sim.dataset.DATASET_COLUMNS`（**53 列**：主键/特征/标签/溯源），改列必须同步本节与 `tests/test_dataset.py`；
+  邦布重构**不改列**——`bangboo_id` 仍在原位，只是取值改由队伍配置提供（空串 = 不带邦布）。
 - **队伍增益基线** `TeamBuff`：队友/套装/音擎里尚未逐角色建模的增益，用 `dmg_bonus` 与 `atk_pct` 两个括号表示，取校准值使 5 号盘反超点落在 02 §13 的 1000–1300；在三盘之间保持不变，只影响括号稀释程度，敏感性进 E13。
 - 缺失形态：未触发失衡的 `first_stun_sec` 落盘写空串（不插补），对应 03 §3.1 的掩码训练。
 

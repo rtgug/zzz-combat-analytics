@@ -202,6 +202,10 @@ DisorderMult = 4.50 + floor(rem / step) × tickMv + Σ 紊乱倍率加成
 
 ### 7.2 涡流
 
+> **实现状态（2026-12-05）**：**未实现**。B4 之后新增的 `t_clara`（洛克茜，风属性）让风第一次进入数据集，
+> 但 `src/sim/timeline.py` 仍按普通紊乱结算风属性；这是本数据集的**已知简化**，报告 5.2 必须点名，
+> 且风属性行的"紊乱"读数只能当上界看（涡流基数与窗口都不同）。补实现时按本节公式替换 `disorder_mult` 的入口即可。
+
 风属性覆盖时触发涡流而非紊乱，按**被注入属性**结算：`fire 9.0×1.0 / electric 6.5×1.25 / ether 6.5×1.25 / ice 13.0×0.075 / physical 8.0×0.075`，`window = 30s`。涡流的被替换条仍用 §7.1 的 `step/tickMv` 取整式，只是窗口换成 30s、基数换成上表。
 
 ### 7.3 耀化 / Refringe（蕾米埃尔）
@@ -262,8 +266,69 @@ PolarityMult = fraction × (4.50 + floor(rem / step) × tickMv + Σ 紊乱倍率
 
 ## 9. 邦布与天气
 
-- **邦布**：独立伤害与积蓄来源，不进入角色面板快照。字段：`daze_bonus`（如 0.045）、`elem_buildup`（按属性，如 0.08）、`chain_mv`（如 590）、`team_dmg`、`team_atk_flat`、`team_ap`、`team_sheer`、`er_flat`。邦布积蓄不稀释角色快照，单独记账。
-- **天气/舞台**：只能修改下列具名括号，禁止“整体乘一个系数”的黑箱实现——
+### 9.1 归属：邦布是队伍配置的一部分
+
+邦布有属性与阵营偏向，换队伍就该换邦布——它不是环境轴（2026-12-05 的 B4 重构）。
+
+- 契约：`TeamComp.bangboo: BangbooUnit | None`；`None` = 不带邦布，样本表 `bangboo_id` 落空串（01 §4.4）。
+- 每队两个配置档：**专属邦布** 与 **不带**（消融），共用同一套排轴 / 配装 / 环境网格；
+  队伍配置标识 `team_config_id = "{team_id}#{bangboo_id|none}"` 进 `sample_id` 与 `base_recipe_id`，`team_id` 仍是 5 个值。
+- `EnvironmentGrid` **去掉** `bangboos` 维度：环境只剩 `敌防 × 抗性 × 天气`（7×3×2 = 42 格，原 84 格）。
+- 规模不变：10 个队伍配置 × 42 环境 = **420 底稿**，× 3 盘 × 3 扰动 = **3 780 行**。
+- 数值来源：`data/params/bangboos.yaml`（逐条带 `source` / `status`），只取参考仓的数值与机制结论，不复制实现（AGENTS §4）。
+
+### 9.2 八个通道与落点
+
+| 字段 | 落点 | 口径 |
+| :--- | :--- | :--- |
+| `daze_bonus` | 失衡速率 | `Daze_hit = Impact × DazeMult × (1 + Σ Daze_bonus)`，与角色/天气的失衡加成同括号（§5） |
+| `team_dmg` | `DMG%` | 加性进 `dmg_bonus`，与天气、5 号属伤盘同括号，**不**开独立乘区 |
+| `team_sheer` | 贯穿力 | 加性进命破角色的 `sheer_force`：`SF = 0.30×ATK + conv×HP + Σ team_sheer`；非命破角色不参与结算 |
+| `team_atk_flat` | 固定攻击 | 加性进 `flat_atk`，**不吃** ATK%（§3.1） |
+| `team_ap` | 属性精通 | 加性进 `anomaly_proficiency`；AP 只影响异常伤害，不进 `atk_panel` |
+| `er_flat` | 能量 | 循环开始时三名角色各 +`er_flat`（单位：能量点，取自参考仓「折算等效回能」口径） |
+| `chain_mv` | 独立伤害 | 每循环结算一次，见 §9.3 |
+| `elem_buildup` | 积蓄条 | 循环开始时按条阈值比例捐赠，见 §9.4 |
+
+**四个面板通道**（`team_dmg` / `team_sheer` / `team_atk_flat` / `team_ap`）在 `build_panel` 里落到括号，
+因此**会出现在样本特征里**（`dmg_bonus` / `sheer_force` / `atk_panel` / `anomaly_proficiency`）；
+**四个时间轴通道**（`daze_bonus` / `chain_mv` / `elem_buildup` / `er_flat`）只在仿真里生效，**不进特征**
+（`bangboo_dmg` 是审计/标签侧量，01 §6 硬禁入）；`bangboo_id` 这列 one-hot 是模型区分两档的唯一线索。
+邦布积蓄不稀释角色快照，单独记账（§6.1）。
+
+### 9.3 连携伤害
+
+```
+DMG_bangboo = chain_mv × max_i(ATK_i) × DefMult × ResMult × (1 + DMG%_owner)
+```
+
+- `chain_mv` 存**倍率小数**（参考仓记 510，本表记 `5.10`，01 §5.5）；参考仓 21 只的取值区间为 240–650。
+- owner = 队伍中**面板攻击最高**的角色，所以 `DMG%` 与穿透率取该角色的括号。
+- **不吃暴击、不吃失衡乘区、不吃锐利/撕裂**（`crit = stun = sharp = 1`）：邦布不继承角色暴击面板，固定按一次直伤结算。
+- 抗性按邦布自己的 `element` 查（§4），天气的减防/抗性无视照常生效。
+- 每循环一次；时刻取循环中点——当前不建模邦布的动作时长，时刻只用于审计，不改变数值。
+- 计入 `total_dmg` 与 `direct_dmg`（它确实是一次直伤），同时单列 `RunResult.bangboo_dmg` 供审计；
+  因此 `direct_share + anomaly_share ≡ 1` 仍然成立。
+
+### 9.4 积蓄捐赠与能量捐赠
+
+```
+循环开始:
+  for (element, amount) in bangboo.elem_buildup:
+      gauge[bar(element)] += amount × threshold(bar)      # amount 是「条阈值的比例」
+  for each actor: energy += bangboo.er_flat
+```
+
+- `elem_buildup` 的数值是**条阈值的比例**（0.18 = 一条的 18%），不是「每次命中 +18%」；
+  写成后者时应乘在动作积蓄上，改法完全不同（见 [`docs/bangboo-refactor.md`](../docs/bangboo-refactor.md) §8 开放问题 3）。
+- `bar(element)`：主 C 对该属性有独立条时（星见雅霜灼，§6.1）进专属条，否则进该属性的普通条；
+  同属性多角色共用一条条、按贡献稀释的规则不变。
+- 捐赠只加条、**不立刻结算**；后续同属性动作把条打满时一并结算（§10 的事件顺序不变）。
+- `er_flat` 是能量点，循环开始一次性发放，不吃回能效率。
+
+### 9.5 天气/舞台
+
+只能修改下列具名括号，禁止“整体乘一个系数”的黑箱实现——
 
 | 字段 | 落点 |
 | :--- | :--- |
@@ -278,6 +343,7 @@ PolarityMult = fraction × (4.50 + floor(rem / step) × tickMv + Σ 紊乱倍率
 | `stun_dmg_bonus` | 加到 `stun_dmg_multiplier` 上（加性） |
 
 - 每条天气必须声明它落在上表哪一格；没有对应字段的效果一律进 `DMG%`，并在 `data/params/stages.yaml` 记录来源。
+- 天气与邦布**分属两轴**：天气是环境（`StageEnv.weather`），邦布是队伍配置（`TeamComp.bangboo`），两者不得互相替代。
 
 ## 10. 循环求解
 
@@ -372,3 +438,6 @@ PolarityMult = fraction × (4.50 + floor(rem / step) × tickMv + Σ 紊乱倍率
 - [ ] 常态训练使用幂律积蓄，线性近似仅在 E8 中作为对照出现
 - [ ] 循环级 oracle 对拍：排序一致率 100%，绝对误差 ≤ 8%
 - [ ] 同输入重复运行逐位一致（确定性）
+- [ ] 邦布：不带邦布时 `bangboo_dmg == 0`；带邦布时与手算一致（`tests/test_sim_bangboo.py`）
+- [ ] 邦布：`team_dmg` 只进 `DMG%` 括号、不改 `atk_panel`；`team_sheer` 只加成命破贯穿力
+- [ ] 邦布：八条通道在 `data/params/bangboos.yaml` 的五只实验邦布上全部被覆盖（§9.2）
