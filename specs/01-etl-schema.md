@@ -1,6 +1,6 @@
 # 01 · ETL 与字段契约
 
-> 状态：v0.1（待评审） · 上游依据：[AGENTS.md](../AGENTS.md) · [三仓核查](../docs/绝区零课程设计_三仓核查与开发建议.md)
+> 状态：v0.4（2026-12-05 新增 §4.6.1/§4.6.2 参数表字典；§4.3 排轴字段改单 `mv`） · 上游依据：[AGENTS.md](../AGENTS.md) · [三仓核查](../docs/绝区零课程设计_三仓核查与开发建议.md)
 > 本规格定义“什么数据可以进入项目、以什么形态进入、谁能读写”。`src/etl/` 与 `src/schema/` 必须逐条实现本文；口径冲突时改本文并留痕。
 
 ## 1. 范围
@@ -83,7 +83,14 @@ src/schema/
 | `rotation_id` | `str` | 指向 `data/rotations/{id}.yaml` |
 | `extra_ability` | `dict[str, bool]` | 显式登记额外能力是否点亮，禁止隐式推断 |
 
-`RotationDef` 是排轴契约，字段：`actions[]`，每项含 `actor`、`move_id`、`tag`(SkillTag)、`duration_sec`、`hits[]`（`mv` 与 `count`）、`daze`、`buildup`、`energy_gain`、`decibel_gain`、`field_time_sec`、`assist_points_delta`。整轴输出 `cycle_sec` 与逐动作期望伤害；**动作序列一经冻结，采样期间不得变动**。
+`RotationDef` 是排轴契约，字段：`actions[]`，每项含 `actor`、`move_id`、`tag`(SkillTag)、`duration_sec`、`mv`、`daze`、`buildup`、`energy_gain`、`energy_cost`、`decibel_gain`、`field_time_sec`、`assist_points_delta`。整轴输出 `cycle_sec` 与逐动作期望伤害；**动作序列一经冻结，采样期间不得变动**。
+
+**排轴文件**：一队一文件 `data/rotations/r_{team}.yaml`，由 `src.etl.rotations.load_rotations()` 读入；
+文件名必须与 `rotation_id` 一致，`team_id` 必须与 `TeamComp.team_id` 一致，动作里的 `actor` 必须属于该队。
+排轴是**自编数据**（非游戏实测、非参考仓导出），口径（时长取 `commitSec`、倍率按 `prof.shares` 分配、失衡/积蓄档位）
+写在 `data/rotations/README.md`；档位与排轴属 `provisional`，报告须声明。
+
+> 早期版本把倍率写成 `hits[]`（`mv` + `count`）。实际实现改为「单动作一段 `mv` + 动作级 `daze`/`buildup` 总量」：引擎是期望值口径、一个动作只对应一个 actor 面板，逐段拆分在数值上等价，留着反而产生未被使用的字段。等出现「同一动作内 Buff 变化或异常快照」的需求时再扩回 `hits[]`，届时按 §3 升 `schema_version`。
 
 ### 4.4 敌人与环境 `EnemyEnv` / `StageEnv`
 
@@ -121,6 +128,60 @@ src/schema/
 `source_commit`、`sim_version`、`engine_version`、`seed`、`schema_version`、`generator`（`sim`/`oracle`）、`created_at`。
 
 `data/params/*.yaml` 每条记录：`value`、`unit`、`source`（仓名+提交号或文档节号）、`verified_on`、`status` ∈ {`verified`, `provisional`, `unverified`}。
+
+#### 4.6.1 代理人参数表 `data/params/agents.csv`
+
+`data/params/*.yaml` 之外唯一的 CSV 例外：14 名代理人的 Lv.60 面板，**逐字段手工摘录**（禁止脚本整表导出），
+由 `src.etl.params.load_agent_records()` 在 ETL 边界校验并转成 `AgentProfile` + `ParamProvenance`。
+
+| 列 | 类型 | 含义 |
+| :--- | :--- | :--- |
+| `agent_id` | str | 优先与 `ZZZ_DMG_OPT` 的键对齐；该仓无数据的行用官方英文名小写下划线 |
+| `name_zh` / `name_en` | str | 仅用于图表与报告 |
+| `element` / `specialty` | enum | §4.1 的取值域 |
+| `faction` | str | 上游阵营键（`section_6`、`krampus`、`roscaelifer`…），不写中文全称 |
+| `level` / `core_rank` | int | 本实验固定 60 / 6（核心满级 F） |
+| `base_hp` / `base_atk` / `base_def` / `impact` | float | Lv.60 面板白字 |
+| `energy_regen` / `anomaly_mastery` / `anomaly_proficiency` | float | **面板值**（含上游已并入的核心加成） |
+| `core_base_atk_bonus` / `core_flat_atk` / `core_crit_rate` / `core_crit_dmg` / `core_hp_pct` | float | 一一映射 `CoreStats`；比率存 0–1 小数 |
+| `sheer_force_hp_conv` / `lac_dmg_base` / `polarity_fraction` | float | 命破 / 锋御 / 极性紊乱专属（§4.1、02 §3.2、§3.3、§7.5） |
+| `panel_basis` | enum | `explicit` = `base_atk` 为纯白字、核心白字单列；`merged` = 上游只公布合并面板，核心白字已含在 `base_atk` 里，此时 `core_base_atk_bonus` 必须为 0 |
+| `status` | enum | `ParamStatus`；`provisional` 行进 E13 敏感性扫描 |
+| `source` / `source_record_id` / `upstream_key` / `source_ref` / `verified_on` / `note` | str / date | 溯源：仓名+提交号、上游行 id、对拍键、文件行号、核对日期、机制备注 |
+
+约定：
+
+1. **面板 CR 不入表**：最终 CR = 0.05（游戏常量）+ `core_crit_rate` + 盘/增益，避免同一数值存两处。
+2. 两种 `panel_basis` 对 `atk_panel = (base_atk + 核心白字) × (1 + ATK%)` **数值等价**，差别只在口径可追溯性；
+   `merged` 行若再填 `core_base_atk_bonus` 会被读取入口拒绝（防重复计入）。
+3. 增删列 = 改本节 + `AGENT_COLUMNS` + `tests/test_params_agents.py` 三处同步，列顺序即契约。
+4. 取数只做**定点读取**：`_refs` 里只看 `src/data/defaults.ts` 的 `AgentDef` 行与 `zzz_dmg_calc/data/agents.json` 的对应键，
+   不做整表解析、导出或统计。
+
+#### 4.6.2 异常条参数表 `data/params/anomaly.yaml`
+
+八条属性异常条 + 异常/紊乱/极性紊乱/耀化的标量参数；一条记录 = 一条异常条规格或一个标量参数，
+两者都带 `source` / `source_ref` / `verified_on` / `status`。读取入口 `src.etl.anomaly.load_anomaly_params()`
+读入后立即 `model_validate()`。
+
+| 节点 | 字段 | 含义 |
+| :--- | :--- | :--- |
+| 根 | `schema_version` / `updated_on` | 整数版本 + 最后核对日期 |
+| 根 | `global_params[]` | 标量参数：`key`、`value`、`unit`、溯源四件套、`note` |
+| 根 | `bars[]` | 异常条：`bar`(枚举)、`zh_name`、`kind`(`instant`/`dot`)、`base_mv`、`base_gauge`、`base_duration_sec`、`tick_interval_sec`、`tick_mv`、`disorder_step_sec`、`disorder_tick_mv`、溯源四件套、`note` |
+
+硬约束（读取入口强制）：
+
+1. `bars` 必须覆盖 `AnomalyBar` 全部 8 个取值且不重复；`global_params` 的 `key` 不重复。
+2. `instant` 条不得带跳伤（`tick_interval_sec = tick_mv = 0`）；`dot` 条必须满足
+   `round(base_duration_sec / tick_interval_sec) × tick_mv == base_mv`（容差 1e-9）——
+   把「每跳 × 跳数 = 总倍率」的算术错误挡在 ETL 边界。
+3. 倍率存小数（792% → 7.92）；时间一律秒，后缀 `_sec`。
+
+与 `src/engine/constants.ANOMALY_BARS` 的关系：引擎保持纯函数、常量内联（02 §1「无 I/O」），
+参数表是同一组数的**记录视图**；`tests/test_anomaly_params.py` 逐字段比对两边，单侧改动即变红。
+**故意不落盘**：02 §7.2 涡流表（5 支实验队伍无风属性）、§7.4 异放 `mv_per_10_ap`（进 `abloom.yaml`）、
+异常条附带的 debuff（畏缩/霜寒/冰焰）。
 
 ### 4.7 机制扩展字段（按参考实现补齐）
 
@@ -190,7 +251,7 @@ src/schema/
 
 - 面板组：`atk_panel`（派生：最终攻击）、`atk_pct`、`flat_atk`、`crit_rate`、`crit_dmg`、`pen_ratio`、`pen_flat`、`dmg_bonus`、`anomaly_mastery`、`anomaly_proficiency`、`impact`、`energy_regen`、`hp_panel`、`sheer_force`
 - 队伍组：`team_id`（one-hot）、`carry_id`、`effective_element`、`extra_ability_*`、`buff_uptime_*`
-- 轴组：`rotation_id`、`field_time_share_*`、`disorder_freq_per_cycle`、`assist_count`、`ult_count`
+- 轴组（2026-12-05 落地为具体列）：`rotation_id`、`field_time_share_carry`、`dead_time_sec`、`buff_uptime_mean`、`disorder_freq_per_cycle`、`ult_count`
 - 环境组：`enemy_def`、`res_*`、`daze_threshold`、`stun_duration_sec`、`weather_id`、`bangboo_id`
 
 **硬禁入特征**：`total_dmg`、任一槽位/技能伤害、`cycle_sec`、`direct_share`、`anomaly_share`、`first_stun_sec`、`best_slot5`、`dps_gap_vs_best`。违规由 `tests/test_no_leakage.py` 断言（按列名与相关性双向检查）。
@@ -212,12 +273,28 @@ src/schema/
 
 **扰动必须进入仿真**（影响标签与特征双方），不得只给特征加噪声——否则标签与物理过程脱钩，模型学到的是假映射。
 
+**扰动落地口径**（2026-12-05）：
+
+- 三个档位写在 `data/scenarios/perturbations.yaml`（`p0` 无扰动 / `p1` 两次闪避+一次受击+覆盖率九成 / `p2` 四次闪避+三次受击+覆盖率七成五），均为自编档位。
+- **轴损**：每受击 +0.35 s、每闪避 +0.25 s 的空转时间（`DEAD_TIME_PER_HIT` / `DEAD_TIME_PER_DODGE`），直接加进 `cycle_sec` 且不产生伤害 → 特征 `dead_time_sec`、`field_time_share_carry` 与标签 `cycle_dps` 同步变化。
+- **覆盖率**：`team_buff` 的覆盖率缩放队伍增益基线（`dmg_bonus` 与 `atk_pct` 同缩）→ 特征 `dmg_bonus` / `atk_pct` / `buff_uptime_mean` 与标签同时变化。
+- **主键**：`sample_id = hash(team_id, loadout_id, enemy_env_id, disc5_choice, perturbation_id)`——扰动档位必须进主键，否则同一配装的三个扰动会撞 id。
+- `best_slot5` / `dps_gap_vs_best` 在**同一扰动档位内**比较三种盘得到；`base_recipe_id` 不含扰动，所以同一底稿的 3 盘 × 3 扰动仍同组（70/15/15 划分不泄漏）。
+
 ## 8. 落盘与校验
 
 - 主数据：`data/processed/samples.parquet` + `schema.json` + `dictionary.json`（列名、单位、范围、来源）。
 - 原始场景：`data/scenarios/*.yaml`（人可读，可 diff）。
 - 校验入口：`python -m src.etl.validate --strict`，检查：列类型、枚举合法、百分比 ∈[0,1]、`discs` 长度=6、外键存在、标签非负、禁止列不出现。
 - 划分：按 `base_recipe_id`（底稿）分组 70/15/15，`group_key` 必填；同一底稿的 3 种盘与 3 个扰动样本必须同组。
+
+**场景与数据集（2026-12-05 落地）**
+
+- 原始场景 `data/scenarios/`：`teams.yaml`（成员/主 C/排轴 + 队伍增益基线）、`loadouts.yaml`（14 套基础配装）、`environments.yaml`（敌防 7 档 × 抗性 3 剖面 × 天气 2 × 邦布 2），口径写在 `data/scenarios/README.md`。
+- 采样入口：`python -m src.sim`（`src/sim/__main__.py`）→ `data/processed/samples.csv` + `run_meta.json`（行数、网格、参数表哈希）。
+- 样本表列契约：`src.sim.dataset.DATASET_COLUMNS`（44 列：主键/特征/标签/溯源），改列必须同步本节与 `tests/test_dataset.py`。
+- **队伍增益基线** `TeamBuff`：队友/套装/音擎里尚未逐角色建模的增益，用 `dmg_bonus` 与 `atk_pct` 两个括号表示，取校准值使 5 号盘反超点落在 02 §13 的 1000–1300；在三盘之间保持不变，只影响括号稀释程度，敏感性进 E13。
+- 缺失形态：未触发失衡的 `first_stun_sec` 落盘写空串（不插补），对应 03 §3.1 的掩码训练。
 
 ## 9. 验收清单
 
@@ -227,3 +304,4 @@ src/schema/
 - [ ] 禁止列在特征矩阵中不存在（自动化测试）
 - [ ] `dictionary.json` 覆盖率 100%，每条常量有 `status`
 - [ ] 任一行都能追到 `data/params` 中的取值记录
+- [ ] 单队单盘冒烟能产出 3 行样本，且三行只差 5 号盘相关列（`tests/test_sim_sample.py`）

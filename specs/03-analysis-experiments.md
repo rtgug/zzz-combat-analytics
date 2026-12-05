@@ -207,7 +207,14 @@ Adam（lr 1e-3，cosine 衰减）、batch 64、最大 300 epoch、早停 patienc
 
 ## 13. 复现与验收
 
-- 一键链路：`python -m src.etl.build && python -m src.sim.sample && python -m src.models.train && python -m src.analysis.report`，四步各自幂等。
+- 一键链路（2026-12-05 落地）：
+
+```powershell
+& "D:\miniconda3\envs\visomaster\python.exe" -m src.sim            # 采样 → data/processed/samples.csv + run_meta.json
+& "D:\miniconda3\envs\visomaster\python.exe" -m src.models.train    # 划分 → outputs/splits.json；M0/M1 → outputs/metrics/metrics.json
+```
+
+  四步（etl / sim / models / analysis）各自幂等；`src/etl` 目前是参数表与场景的读取入口（不是独立 build 步骤），`src/analysis` 随 E1–E13 落地。
 - 每次运行写 `outputs/run_meta.json`：`git_commit`(若无 git 则记文件哈希)、`seed`、`sim_version`、`schema_version`、参数表哈希。
 - 验收：E1–E11 与 E13 必做、E12 选做；全部产出图表与指标 JSON；`top1_acc ≥ 0.75`；`R²(cycle_dps) ≥ 0.90`；反超点落在 1,000–1,300；E11 的 P10–P90 区间宽度按队伍报告；E13 的 `flip_rate ≤ 10%` 且 `|Δcrossover| ≤ 150`，超阈参数已进入“结论不确定来源”清单；所有结论可在同一命令下重跑复现。
 - 若未达标：先查数据（划分泄漏、扰动过强），再查引擎（02 §13 oracle 排序），最后才调模型。**不得**通过放宽划分或删样本达标。

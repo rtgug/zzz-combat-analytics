@@ -27,12 +27,13 @@
 | 路径 | 职责 | 边界（禁止） |
 | :--- | :--- | :--- |
 | `_refs/_refs/` | 三个参考仓的只读副本（注意是双层目录：`ZenlessData`、`ZZZ_DMG_OPT`、`zzz-dmg-calculator`） | 只读，规则见 §4 |
-| `docs/` | 调研与核查文档；`ARCHITECTURE.md` 记架构决策，`PROGRESS.md` 记进度与实验日志 | 不放代码、不放数据文件 |
+| `docs/` | 调研与核查文档；`ARCHITECTURE.md` 记架构决策，`PROGRESS.md` 记进度与实验日志，`HANDOFF.md` 记交接，`BACKLOG.md` 记**剩余工作与验收标准** | 不放代码、不放数据文件 |
 | `specs/` | 契约先行：`01-etl-schema.md`（字段字典与输入白名单）、`02-combat-engine.md`（乘区公式与验收数值）、`03-analysis-experiments.md`（实验矩阵、划分、指标） | 对应规格未写完不得开写实现 |
 | `src/` | 全部 Python 实现 | 不写报告文字，不散落一次性脚本 |
 | `data/` | ETL 产出的不可变数据快照 | 禁止手改；大文件（>50 MB）不入库 |
 | `outputs/` | 数据集、图表、指标 JSON、模型权重、采样日志 | 可整目录重建，不手工维护 |
 | `tests/` | 单元测试与数值回归（含与 `_refs` 输出的对齐断言） | 不依赖网络 |
+| `scripts/` | 编排脚本：`run_all.ps1` 一键复现（pytest → 采样 → 建模 → 分析 → 报告） | 只做调用编排，不放业务逻辑 |
 | `report/` | 《大数据分析》课程设计报告模板与最终稿 | `.doc` 模板保持原样，成稿另存新文件 |
 
 `src/` 目标布局（当前为空，按 `specs/` 逐步落地，依赖单向：`schema ← etl ← sim ← models ← analysis`）：
@@ -55,7 +56,7 @@ src/analysis/  # 反超点扫描、图表、指标汇总
 - **禁止裸 DataFrame 流转**：读取入口在 ETL 边界校验后返回模型（或模型列表），业务层不得再接收未校验的 `DataFrame`。
 - **单位与量纲**：比例/百分比一律存 0–1 小数（30% 写 `0.30`），字段名不带 `%`；时间为秒并加 `_sec` 后缀；攻击、防御等绝对值为 `float`。
 - **命名**：全 `snake_case`；每行必须带 `source_commit`、`sim_version`、`seed`、`schema_version` 以支持复算。
-- **主键与对照**：`sample_id = hash(team_id, loadout_id, enemy_env_id, disc5_choice)`；只换 5 号盘时其余字段逐字节不变。
+- **主键与对照**：`sample_id = hash(team_id, loadout_id, enemy_env_id, disc5_choice, perturbation_id)`（扰动档位进主键，见 01 §7）；只换 5 号盘时其余字段逐字节不变。
 - **输入白名单**冻结在 `specs/01-etl-schema.md`；新增特征须同时更新白名单、字段字典与测试。
 - **标签与泄漏**：`total_dmg`、逐槽位伤害、`sub_parts` 分项、`cycle_sec` 只能作标签或审计列，禁止进入特征矩阵。
 - **数据划分**：按“底稿”分组 70/15/15，同一底稿的三种盘与扰动版本必须同组；划分接口必须接收 `group_key`，禁止随机行切分。
