@@ -1,8 +1,10 @@
 [project]
-name = "zenless-combat-analytics"
+name = "zzz-combat-analytics"
 version = "0.1.0"
 description = "基于 PyTorch BPNN 的《绝区零》队伍循环 DPS 预测与驱动盘选择分析"
 requires-python = ">=3.12"
+license = { text = "MIT" }
+license-files = ["LICENSE"]
 
 # 仅为仓库元数据，不做打包发布（不提供 build-system）
 [tool.pytest.ini_options]

@@ -716,3 +716,24 @@ pwsh -NoProfile -File scripts\run_all.ps1
 - `pytest` 172 条全绿。
 
 **下一步**：A1 分提交入库（命令已给出，由用户执行）、A2 报告目录与封面信息。
+
+## 2026-12-05 · 仓库定名 zzz-combat-analytics
+
+- 仓库名最终定为 `zzz-combat-analytics`（此前一度写作 `zenless-combat-analytics`）。
+- 改动位置：`pyproject.toml` 的 `[project].name`、`README.md` 首行标题、`docs/绝区零课程设计_三仓核查与开发建议.md` 的路径注记；全仓已无 `zenless-combat-analytics` 残留。
+- 本地目录改名（`D:\大数据课程作业` → `D:\zzz-combat-analytics`）需在退出本会话后执行：目录被会话工作目录占用，进程未退出时 Windows 拒绝重命名。仓库内部无绝对路径依赖，改名后可直接打开。
+
+## 2026-12-05 · 补 MIT 许可与第三方声明
+
+**已完成**
+
+- `LICENSE`：MIT 全文（Copyright (c) 2026 zzz-combat-analytics contributors）。
+- `NOTICE.md`：逐条写清第三方来源与引用边界——`zzz-dmg-calculator`（GPL-3.0-only，只取数学关系/数值/机制结论，未复制源码）、`ZZZ_DMG_OPT`（MIT，公式对拍）、`ZenlessData`（无 LICENSE，仅字段核对、未搬运数据）、游戏商标归属，以及数据与结论的口径声明。
+- `pyproject.toml`：`license = { text = "MIT" }` + `license-files = ["LICENSE"]`。
+- `README.md`：许可段改为「MIT + NOTICE」的写法并列出四条来源边界。
+- `AGENTS.md` §4：写死「整体 MIT；一旦引入 GPL 衍生代码必须整体改 GPL-3.0」，防止未来静默改许可。
+- 报告附录的许可声明补一句「代码与文档以 MIT 发布（见 LICENSE 与 NOTICE.md）」，报告已重建（21 页）。
+
+**为什么 MIT 成立**：本仓库的 `src/` 是独立重写实现，未复制 `zzz-dmg-calculator` 的源码/结构/命名（AGENTS §4 的红线），`_refs/` 也不入库；GPL 是 copyleft，只约束「衍生作品」，不约束「读到数字后自己重写」。这是当前唯一站得住的组合——一旦有人把 GPL 代码搬进来，MIT 立刻失效。
+
+**验收**：`pytest` 172 条全绿；报告重建成功；`README`/`NOTICE`/`LICENSE`/`AGENTS` 四处口径一致。

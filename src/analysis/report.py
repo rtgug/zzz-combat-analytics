@@ -684,7 +684,8 @@ def _appendix(document) -> None:
     caption(document, "表 A-1　仓库结构与职责")
     para(
         document,
-        "许可声明：本文为非官方工具，游戏内容与商标归 miHoYo/HoYoverse 所有；数据为模拟生成，不是游戏实测。"
+        "许可声明：本仓库的代码与文档以 MIT 许可发布（见 LICENSE 与 NOTICE.md）；本文为非官方工具，"
+        "游戏内容与商标归 miHoYo/HoYoverse 所有；数据为模拟生成，不是游戏实测。"
         "参考仓中 zzz-dmg-calculator 为 GPL-3.0-only，本文只提取其数学关系、数值结果与机制结论，未复制源码；"
         "ZZZ_DMG_OPT 为 MIT，其面板拆分与公式实现用于对拍，版权归原作者。",
     )

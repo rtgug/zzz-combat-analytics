@@ -1,4 +1,4 @@
-# zenless-combat-analytics
+# zzz-combat-analytics
 
 基于 PyTorch BPNN 的《绝区零》队伍循环 DPS 预测与驱动盘选择分析（大数据分析课程设计）。
 
@@ -95,9 +95,12 @@ pwsh -NoProfile -File scripts\run_all.ps1
 - 排轴倍率按参考仓的 `prof.shares` 分配，是**预算值**，不是逐招解包倍率；
 - 持续型异常在触发瞬间一次结算总倍率，逐跳时序未建模；套装、音擎、邦布独立伤害未进面板。
 
-## 许可与合规
+## 许可
 
-- `zzz-dmg-calculator`（GPL-3.0-only）：只提取数学公式、数值结果与机制结论，未复制源码 / 结构 / 命名；
+本仓库以 [MIT](LICENSE) 许可发布；第三方来源、引用边界与商标声明见 [NOTICE.md](NOTICE.md)。
+
+- `zzz-dmg-calculator`（GPL-3.0-only）：只提取数学公式、数值结果与机制结论，未复制源码 / 结构 / 命名；若将来引入其代码，本仓库须整体改为 GPL-3.0；
 - `ZZZ_DMG_OPT`（MIT）：面板拆分与公式用于对拍，版权归原作者；
+- `ZenlessData`：仅做字段与身份核对，未搬运数据文件；
 - 本仓库不含 `_refs/`（2.7 GB 只读参考区，已 gitignore）；
-- 游戏内容与商标归 miHoYo/HoYoverse 所有。
+- 游戏内容与商标归 miHoYo / HoYoverse 所有，本项目为非官方工具。
