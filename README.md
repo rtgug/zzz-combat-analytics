@@ -85,7 +85,8 @@ pwsh -NoProfile -File scripts\run_all.ps1
 | `data/` | `params/`（面板、异常条与邦布）、`rotations/`（五队排轴）、`scenarios/`（队伍配置档、环境网格与扰动） |
 | `outputs/` | 指标 JSON、图表、模型产物（可整目录重建） |
 | `tests/` | 172 条：黄金值、契约、仿真、排轴、划分、建模、分析 |
-| `report/` | 课程设计报告成稿（模板 `.doc` 保持原样） |
+| `report/` | 课程设计报告成稿（模板 `.doc` 保持原样）——**只在本机留存、不入库** |
+| `paper/` | 对外发布的论文（中英双语）——入库；见 [paper/README.md](paper/README.md) |
 | `docs/` | [交接](docs/HANDOFF.md) · [进度](docs/PROGRESS.md) · [剩余工作](docs/BACKLOG.md) |
 
 ## 数据声明

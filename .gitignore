@@ -11,3 +11,6 @@ _refs/
 # 可由脚本重建的产物
 data/processed/
 outputs/models/
+# 课程报告只在本机留存，不入库（2026-12-05 决定）。
+# 对外发布走 paper/（中英双语论文，入库）；报告由 src/analysis/report.py 重建。
+report/

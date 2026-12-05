@@ -151,7 +151,7 @@ def _abstract(document) -> None:
         document,
         "本文以《绝区零》的「队伍单轮循环 DPS 预测与主 C 5 号驱动盘选择」为课题，构建了一条从"
         "静态配置解析、自研战斗引擎仿真、排轴采样到 PyTorch BPNN 建模与实验分析的完整链路。"
-        "数据不是玩家对局日志，而是解包配置与社区模拟器口径下的自编数据集：14 名代理人面板、8 条属性异常条、"
+        "数据不是玩家对局日志，而是解包配置与社区模拟器口径下的自编数据集：21 名代理人面板、8 条属性异常条、8 只邦布、"
         "8 支实验队伍 × 2 个队伍配置档（专属邦布 / 不带）× 12 个动作的排轴、"
         "7 档敌防 × 3 种抗性剖面 × 2 种天气 × 3 种 5 号盘 × 3 档扰动，"
         "共 672 个底稿、6 048 行样本，全部由固定种子的脚本复算。",
@@ -254,7 +254,7 @@ def _part3(document, metrics) -> None:
         document,
         ["层", "内容", "规模"],
         [
-            ["静态参数", "14 名代理人 Lv.60 面板、8 条属性异常条、紊乱与极性紊乱常量", "31 列 × 14 行 + 8 条 + 14 条标量"],
+            ["静态参数", "21 名代理人 Lv.60 面板、8 条属性异常条、8 只邦布、紊乱与极性紊乱常量", "31 列 × 21 行 + 8 条 + 14 条标量 + 8 只"],
             ["排轴", "8 支队伍 × 12 个动作，时长取参考仓 commitSec，倍率按 prof.shares 分配", "96 个动作"],
             ["采样网格", "7 档敌防 × 3 抗性剖面 × 2 天气（不含邦布）", "42 个环境"],
             ["队伍配置", "8 队 × 2 档（专属邦布 / 不带），只差 bangboo 字段", "16 个配置档"],
@@ -395,12 +395,24 @@ def _part4(document, metrics) -> None:
     )
     heading(document, "4.3 结果解读", level=2)
     comparison = metrics.get("e2e4_comparison") or []
+    # load_metrics() 的键是文件名（metrics / e6_crossover / ...），划分与指标都在 "metrics" 里
+    mine = metrics.get("metrics") or {}
+    test_rows = int((mine.get("rows") or {}).get("test") or 0)
+    test_groups = int(
+        round(
+            float(
+                ((mine.get("M1_bpnn") or {}).get("selection") or {})
+                .get("groups", {})
+                .get("mean", 0)
+            )
+        )
+    )
     ridge = _lookup(comparison, "M0 Ridge")
     bpnn = _lookup(comparison, "M1 64-32 Adam")
     if ridge and bpnn:
         para(
             document,
-            f"在 567 行测试集（189 个底稿组）上，线性基线 M0 的 R² 为 {ridge['r2_mean']:.4f}、"
+            f"在 {test_rows} 行测试集（{test_groups} 个底稿组）上，线性基线 M0 的 R² 为 {ridge['r2_mean']:.4f}、"
             f"MAE {ridge['mae_mean']:.1f}、选盘 top-1 仅 {ridge['top1_mean']:.3f}；"
             f"BPNN 的 M1 把 R² 提到 {bpnn['r2_mean']:.4f}、MAE 降到 {bpnn['mae_mean']:.1f}、"
             f"top-1 提到 {bpnn['top1_mean']:.3f}，平均后悔 {bpnn['regret_mean'] * 100:.2f}%。"
@@ -807,7 +819,7 @@ def _appendix(document) -> None:
     para(document, f"全部产物可由以下四条命令重算（解释器为 {interpreter}）：", indent=False)
     code_block(
         document,
-        f"& \"{interpreter}\" -m pytest tests -q        # 164 passed\n"
+        f"& \"{interpreter}\" -m pytest tests -q        # 219 passed\n"
         f"& \"{interpreter}\" -m src.sim            # 数据（6 048 行）\n"
         f"& \"{interpreter}\" -m src.models.train    # 划分 + M0/M1 + 产物\n"
         f"& \"{interpreter}\" -m src.analysis        # E1–E11、E13 与全部图表",
@@ -816,13 +828,13 @@ def _appendix(document) -> None:
         document,
         ["路径", "内容"],
         [
-            ["src/schema/", "数据契约层（14 个模型，frozen + extra=forbid）"],
+            ["src/schema/", "数据契约层（20 个模型，frozen + extra=forbid）"],
             ["src/etl/", "参数表、异常条、排轴、场景、样本表的读取入口"],
             ["src/engine/", "十组纯函数乘区实现（Z1–Z9）"],
             ["src/sim/", "面板装配、时间轴状态机、样本生成、数据集 CLI"],
             ["src/models/", "特征矩阵、分组划分、M1/M2、指标与产物"],
-            ["src/analysis/", "E1–E11、E13 实验与 F1–F15 图表"],
-            ["data/params/", "agents.csv、anomaly.yaml 及来源说明"],
+            ["src/analysis/", "E1–E11、E13 实验、F1–F20 图表与选盘 CLI"],
+            ["data/params/", "agents.csv、anomaly.yaml、bangboos.yaml 及来源说明"],
             ["data/scenarios/", "队伍、基础配装、扰动、环境网格"],
             ["outputs/figures/、outputs/metrics/", "图表（PNG+PDF+caption）与指标 JSON"],
         ],
