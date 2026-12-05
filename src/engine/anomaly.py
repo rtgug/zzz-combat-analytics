@@ -10,15 +10,23 @@ from .constants import (
 )
 
 
-def buildup_factor(mastery: float, threshold_scale: float = 1.0, bonus: float = 0.0) -> float:
-    """积蓄倍率：``(AM / (130 × scale))^0.55 × (1 + bonus)^0.45``。
+def buildup_factor(
+    mastery: float,
+    threshold_scale: float = 1.0,
+    bonus: float = 0.0,
+    *,
+    mastery_exp: float = BUILDUP_MASTERY_EXP,
+    bonus_exp: float = BUILDUP_BONUS_EXP,
+) -> float:
+    """积蓄倍率：``(AM / (130 × scale))^α × (1 + bonus)^β``。
 
     两个指数都小于 1，因此再堆积蓄加成的边际收益递减。
-    ``130`` 是归一化参考值，不是游戏内常数。
+    ``130`` 是归一化参考值，不是游戏内常数；α/β 默认取参考实现拟合值，
+    E13 会把它们扫成变量（03 §8.1），所以做成参数而不是硬编码。
     """
     scale = max(0.5, threshold_scale)
-    mastery_term = (mastery / (ANOMALY_MASTERY_PIVOT * scale)) ** BUILDUP_MASTERY_EXP
-    bonus_term = (1.0 + max(0.0, bonus)) ** BUILDUP_BONUS_EXP
+    mastery_term = (mastery / (ANOMALY_MASTERY_PIVOT * scale)) ** mastery_exp
+    bonus_term = (1.0 + max(0.0, bonus)) ** bonus_exp
     return mastery_term * bonus_term
 
 

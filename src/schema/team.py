@@ -4,7 +4,9 @@ from __future__ import annotations
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
+from .agent import AgentProfile
 from .enums import DecibelSync, SkillTag
+from .gear import Loadout
 
 
 class TeamComp(BaseModel):
@@ -57,3 +59,48 @@ class RotationDef(BaseModel):
     @property
     def duration_sec(self) -> float:
         return sum(a.duration_sec for a in self.actions)
+
+class TeamBuff(BaseModel):
+    """队伍增益基线：队友/套装/音擎里**尚未逐角色建模**的那部分增益。
+
+    只放两个已经确认会影响 5 号盘排序的括号：增伤与攻击%。数值是**校准值**
+    （02 §13 要求复现「953 属伤领先、1200 穿透反超」的排序），不是实测值；
+    等队友系统落地后，这里的值应被逐角色的真实增益替换。
+    """
+
+    model_config = ConfigDict(frozen=True, extra="forbid")
+
+    dmg_bonus: float = Field(default=0.0, ge=0.0)
+    atk_pct: float = Field(default=0.0, ge=0.0)
+    #: 校准依据（写进 manifest 与报告）
+    source: str = ""
+
+
+class TeamRecipe(BaseModel):
+    """一支队伍的静态底稿：队伍 + 三名角色 + 三套配装 + 排轴。
+
+    环境（敌防/抗性/天气/邦布）不在这里，由采样网格逐格给出，
+    这样同一份底稿可以被扫过整个环境矩阵，而底稿本身保持不变。
+    """
+
+    model_config = ConfigDict(frozen=True, extra="forbid")
+
+    team: TeamComp
+    agents: tuple[AgentProfile, AgentProfile, AgentProfile]
+    loadouts: tuple[Loadout, Loadout, Loadout]
+    rotation: RotationDef
+    buff: TeamBuff = Field(default_factory=TeamBuff)
+
+    @model_validator(mode="after")
+    def _check_consistency(self) -> TeamRecipe:
+        agent_ids = tuple(agent.agent_id for agent in self.agents)
+        if agent_ids != self.team.members:
+            raise ValueError(f"角色顺序 {agent_ids} 与队伍成员 {self.team.members} 不一致")
+        loadout_ids = tuple(loadout.agent_id for loadout in self.loadouts)
+        if loadout_ids != agent_ids:
+            raise ValueError(f"配装顺序 {loadout_ids} 与角色顺序 {agent_ids} 不一致")
+        if self.rotation.team_id != self.team.team_id:
+            raise ValueError(
+                f"排轴属于 {self.rotation.team_id}，与队伍 {self.team.team_id} 不符"
+            )
+        return self

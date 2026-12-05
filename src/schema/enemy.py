@@ -24,6 +24,8 @@ class EnemyEnv(BaseModel):
     stun_dmg_multiplier: float = Field(default=1.5, ge=1.0)
     anomaly_gauge_base: float = Field(default=1000.0, gt=0.0)
     anom_threshold_scale: float = Field(default=1.0, ge=0.5)
+    #: 每次异常后积蓄条膨胀率（02 §6.1）；0 = 不膨胀
+    buildup_resist_growth: float = Field(default=0.0, ge=0.0)
     weather_id: str = ""
     bangboo_id: str = ""
 

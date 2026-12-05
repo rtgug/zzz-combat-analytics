@@ -8,7 +8,12 @@ from __future__ import annotations
 from .constants import ARMORER_FLAT_DEF, CRIT_RATE_CAP_ARMORER
 
 
-def combat_def(base_def: float, def_pct: float = 0.0, core_coef: float = 1.0, flat_def: float = 0.0) -> float:
+def combat_def(
+    base_def: float,
+    def_pct: float = 0.0,
+    core_coef: float = 1.0,
+    flat_def: float = 0.0,
+) -> float:
     """``combat_def = base_def × (1 + def_pct) + 250 × 核心系数 + flat_def``。"""
     return base_def * (1.0 + def_pct) + ARMORER_FLAT_DEF * core_coef + flat_def
 
@@ -23,7 +28,8 @@ def armorer_mult(crit_rate: float, lac_dmg: float, cap: float = CRIT_RATE_CAP_AR
     """
     cr = min(max(crit_rate, 0.0), cap)
     cs1 = min(1.0, cr)
-    cs2 = min(1.0, cr - 1.0)
+    # cs2 = clamp(CR − 1, 0, 1)：CR < 100% 时必须是 0，否则第三项会变成负贡献
+    cs2 = min(1.0, max(0.0, cr - 1.0))
     one_plus_l = 1.0 + lac_dmg
     return (1.0 - cs1) + cs1 * (1.0 - cs2) * one_plus_l + cs1 * cs2 * one_plus_l * one_plus_l
 

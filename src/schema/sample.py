@@ -10,10 +10,14 @@ from .team import TeamComp
 
 
 class Perturbation(BaseModel):
-    """实战扰动：必须进入仿真，影响特征与标签双方。"""
+    """实战扰动：必须进入仿真，影响特征与标签双方（01 §7）。"""
 
     model_config = ConfigDict(frozen=True, extra="forbid")
 
+    #: 扰动档位标识，进 sample_id 与样本表（同一底稿的多个扰动靠它区分）
+    perturbation_id: str = Field(default="p0", min_length=1)
+    #: 人读标签（只用于报告与日志）
+    label: str = ""
     dodge_count: int = Field(default=0, ge=0)
     hit_taken: int = Field(default=0, ge=0)
     buff_uptime: dict[str, float] = Field(default_factory=dict)
@@ -58,6 +62,18 @@ class SampleFeatures(BaseModel):
     impact: float = Field(ge=0.0)
     energy_regen: float = Field(ge=0.0)
     sheer_force: float = Field(default=0.0, ge=0.0)
+
+    # --- 轴组（01 §6）：随排轴与扰动变化，标签类量不得混进来 ---
+    #: 主 C 的站场时间占比 = 主 C 动作时长 ÷ cycle_sec
+    field_time_share_carry: float = Field(default=0.0, ge=0.0, le=1.0)
+    #: 轴损秒数（受击/闪避导致的空转）
+    dead_time_sec: float = Field(default=0.0, ge=0.0)
+    #: 队伍增益的平均覆盖率（扰动档位决定）
+    buff_uptime_mean: float = Field(default=1.0, ge=0.0, le=1.0)
+    #: 一轮内紊乱触发次数
+    disorder_freq_per_cycle: float = Field(default=0.0, ge=0.0)
+    #: 一轮内终结技次数
+    ult_count: int = Field(default=0, ge=0)
 
     effective_element: Element
     enemy_def: float = Field(gt=0.0)
