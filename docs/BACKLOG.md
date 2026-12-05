@@ -162,7 +162,8 @@
   - 验收：推送/PR 触发后为绿；README 加 badge（可选）。**不要**在 CI 里跑 `src.analysis`（十几分钟），只跑到测试。
   - **结果**：`.github/workflows/tests.yml`（push main / pull_request / workflow_dispatch，`contents: read`，30 分钟超时，pip 缓存）。
     依赖步骤先装 `torch==2.11.0+cpu`（官方 CPU index）再装 `requirements.txt`，`pip check` 兜底；随后 `python -m src.sim` → `python -m pytest tests -q`；README 顶部加 badge。
-  - **验收**：本机按工作流步骤复演（删产物 → `src.sim` → `pytest`）**219 passed**；推送后 Actions 结果见 PROGRESS。
+  - **验收**：推送后 Actions **success**（[run 47533206269](https://github.com/rtgug/zzz-combat-analytics/actions/runs/47533206269)，
+    `pytest (Python 3.12)` 六步全绿）；本机按 CI 口径复演为 **213 passed / 6 skipped**（6 条是模型产物缺失时的 `skipif`）。
 
 ## 已决事项（不要重新讨论）
 

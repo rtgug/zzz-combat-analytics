@@ -868,4 +868,12 @@ pwsh -NoProfile -File scripts\run_all.ps1                          # 353 s 全�
 **执行环境备注**：本机 DSH 的 `workspace-write` 沙箱不允许 pytest 的 `tmp_path` 写 / 枚举系统临时目录，
 22 条用例会假报 `PermissionError`（WinError 5），与仓库无关；切 full-access 或普通终端即 219 passed。
 
-**下一步**：等首次推送后的 Actions 结果（见下方补记）。
+**CI 首次运行（推送 `f468348` 后）**
+
+- run [`47533206269`](https://github.com/rtgug/zzz-combat-analytics/actions/runs/47533206269)：**success**，
+  job `pytest (Python 3.12)` 六个步骤全绿（检出 / 装 Python / 装依赖 / `src.sim` / `pytest` / 收尾），首次触发即通过。
+- CI 口径的测试数：按同一条件在本机复演（隐藏 `outputs/models/` 与 `outputs/metrics/metrics.json`）为
+  **213 passed / 6 skipped**——6 条都是模型产物缺失时的 `skipif`，与 HANDOFF 坑 18 一致。
+- 也就是说 CI 验证的是「引擎 + 契约 + 仿真 + 数据 + 分析纯函数」这一层；训练与出图仍以本机 `run_all` 为准。
+
+**下一步**：P1 论文（`paper/`）仍是最大一块；A2 只动本机 docx。
