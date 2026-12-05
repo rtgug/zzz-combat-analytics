@@ -1,0 +1,114 @@
+# r_yixuan.yaml —— t_yixuan 的一轮循环排轴（自编；口径见 README.md）
+#
+# 队伍：t_yixuan（主 C yixuan）；命破：跳过防御，失衡窗口集中爆发
+# 时长 19.60s ｜ 失衡预算 4277 / 4200 ｜ 喧响 2050 + 初值 1950 ｜ 轮末能量 lucia=60.6 yixuan=69.5 dialyn=13.5
+# 时长取参考仓 swapProfile.commitSec；倍率按 prof.shares 分配（见 README §2）；失衡/积蓄/喧响为档位值。
+rotation_id: r_yixuan
+team_id: t_yixuan
+actions:
+  - actor: lucia
+    move_id: lucia_ex1
+    tag: ex_special
+    duration_sec: 1.35
+    mv: 5.33
+    daze: 1.5
+    buildup: 250
+    energy_cost: 40
+    decibel_gain: 120
+  - actor: yixuan
+    move_id: yixuan_basic1
+    tag: basic
+    duration_sec: 1.85
+    mv: 2.50
+    daze: 1.0
+    buildup: 400
+    energy_gain: 12
+    decibel_gain: 150
+  - actor: dialyn
+    move_id: dialyn_ex1
+    tag: ex_special
+    duration_sec: 1.45
+    mv: 5.87
+    daze: 10.0
+    buildup: 300
+    energy_cost: 45
+    decibel_gain: 180
+  - actor: yixuan
+    move_id: yixuan_ex1
+    tag: ex_special
+    duration_sec: 1.85
+    mv: 12.00
+    daze: 2.0
+    buildup: 700
+    energy_cost: 50
+    decibel_gain: 260
+  - actor: dialyn
+    move_id: dialyn_basic1
+    tag: basic
+    duration_sec: 1.45
+    mv: 2.13
+    daze: 3.0
+    buildup: 250
+    energy_gain: 10
+    decibel_gain: 120
+  - actor: yixuan
+    move_id: yixuan_chain1
+    tag: chain
+    duration_sec: 1.85
+    mv: 1.50
+    daze: 3.0
+    buildup: 500
+    decibel_gain: 200
+  - actor: dialyn
+    move_id: dialyn_ex2
+    tag: ex_special
+    duration_sec: 1.45
+    mv: 5.87
+    daze: 10.0
+    buildup: 300
+    energy_cost: 45
+    decibel_gain: 180
+  - actor: yixuan
+    move_id: yixuan_basic2
+    tag: basic
+    duration_sec: 1.85
+    mv: 2.50
+    daze: 1.0
+    buildup: 400
+    energy_gain: 12
+    decibel_gain: 150
+  - actor: lucia
+    move_id: lucia_basic1
+    tag: basic
+    duration_sec: 1.35
+    mv: 2.67
+    daze: 1.0
+    buildup: 250
+    energy_gain: 10
+    decibel_gain: 120
+  - actor: yixuan
+    move_id: yixuan_ult1
+    tag: ultimate
+    duration_sec: 1.85
+    mv: 9.00
+    daze: 5.0
+    buildup: 600
+    decibel_gain: 300
+  - actor: dialyn
+    move_id: dialyn_basic2
+    tag: basic
+    duration_sec: 1.45
+    mv: 2.13
+    daze: 3.0
+    buildup: 250
+    energy_gain: 10
+    decibel_gain: 120
+  - actor: yixuan
+    move_id: yixuan_basic3
+    tag: basic
+    duration_sec: 1.85
+    mv: 2.50
+    daze: 1.0
+    buildup: 400
+    energy_gain: 12
+    decibel_gain: 150

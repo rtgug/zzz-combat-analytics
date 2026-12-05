@@ -1,0 +1,115 @@
+# r_miyabi.yaml —— t_miyabi 的一轮循环排轴（自编；口径见 README.md）
+#
+# 队伍：t_miyabi（主 C miyabi）；异常主线：霜灼条 + 以太紊乱
+# 时长 18.30s ｜ 失衡预算 4281 / 4200 ｜ 喧响 1970 + 初值 1950 ｜ 轮末能量 yuzuha=62.0 nangong=12.0 miyabi=68.0
+# 时长取参考仓 swapProfile.commitSec；倍率按 prof.shares 分配（见 README §2）；失衡/积蓄/喧响为档位值。
+rotation_id: r_miyabi
+team_id: t_miyabi
+actions:
+  - actor: yuzuha
+    move_id: yuzuha_ex1
+    tag: ex_special
+    duration_sec: 1.4
+    mv: 3.00
+    daze: 1.5
+    buildup: 300
+    energy_cost: 40
+    decibel_gain: 120
+  - actor: nangong
+    move_id: nangong_ex1
+    tag: ex_special
+    duration_sec: 1.4
+    mv: 3.50
+    daze: 10.0
+    buildup: 350
+    energy_cost: 45
+    decibel_gain: 180
+  - actor: miyabi
+    move_id: miyabi_basic1
+    tag: basic
+    duration_sec: 1.4
+    mv: 5.79
+    daze: 1.0
+    buildup: 500
+    energy_gain: 12
+    decibel_gain: 150
+  - actor: miyabi
+    move_id: miyabi_basic2
+    tag: basic
+    duration_sec: 1.4
+    mv: 5.79
+    daze: 1.0
+    buildup: 500
+    energy_gain: 12
+    decibel_gain: 150
+  - actor: nangong
+    move_id: nangong_basic1
+    tag: basic
+    duration_sec: 1.4
+    mv: 4.50
+    daze: 3.0
+    buildup: 250
+    energy_gain: 10
+    decibel_gain: 120
+  - actor: miyabi
+    move_id: miyabi_ex1
+    tag: ex_special
+    duration_sec: 2.15
+    mv: 6.32
+    daze: 2.0
+    buildup: 900
+    energy_cost: 50
+    decibel_gain: 260
+  - actor: nangong
+    move_id: nangong_ex2
+    tag: ex_special
+    duration_sec: 1.4
+    mv: 3.50
+    daze: 10.0
+    buildup: 350
+    energy_cost: 45
+    decibel_gain: 180
+  - actor: yuzuha
+    move_id: yuzuha_basic1
+    tag: basic
+    duration_sec: 1.4
+    mv: 2.50
+    daze: 1.0
+    buildup: 300
+    energy_gain: 10
+    decibel_gain: 120
+  - actor: miyabi
+    move_id: miyabi_basic3
+    tag: basic
+    duration_sec: 1.4
+    mv: 5.79
+    daze: 1.0
+    buildup: 500
+    energy_gain: 12
+    decibel_gain: 150
+  - actor: miyabi
+    move_id: miyabi_ult1
+    tag: ultimate
+    duration_sec: 2.15
+    mv: 6.32
+    daze: 5.0
+    buildup: 600
+    decibel_gain: 300
+  - actor: nangong
+    move_id: nangong_basic2
+    tag: basic
+    duration_sec: 1.4
+    mv: 4.50
+    daze: 3.0
+    buildup: 250
+    energy_gain: 10
+    decibel_gain: 120
+  - actor: yuzuha
+    move_id: yuzuha_basic2
+    tag: basic
+    duration_sec: 1.4
+    mv: 2.50
+    daze: 1.0
+    buildup: 300
+    energy_gain: 10
+    decibel_gain: 120

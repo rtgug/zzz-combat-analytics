@@ -1,0 +1,32 @@
+# data/scenarios/perturbations.yaml
+# 实战扰动档位（specs/01 §7）：受击/闪避造成的轴损 + Buff 覆盖率抖动。
+#
+# 口径：
+#   - 轴损：每挨一次打 +0.35s、每闪避一次 +0.25s 的空转时间（src/sim/timeline.py 的
+#     DEAD_TIME_PER_HIT / DEAD_TIME_PER_DODGE），直接加进 cycle_sec，不产生伤害；
+#   - 覆盖率：team_buff 的覆盖率缩放队伍增益基线（dmg_bonus / atk_pct 同时缩），
+#     因此扰动会**同时**改变特征（面板、轴组）与标签。
+#
+# 三档都是自编档位（provisional），量级对应「打桩/普通/高压」三种手法。
+
+schema_version: 1
+updated_on: 2026-12-05
+
+perturbations:
+  - perturbation_id: p0
+    label: 无扰动（打桩）
+    dodge_count: 0
+    hit_taken: 0
+    buff_uptime: {team_buff: 1.00}
+
+  - perturbation_id: p1
+    label: 中度（两次闪避、挨一次打、覆盖率九成）
+    dodge_count: 2
+    hit_taken: 1
+    buff_uptime: {team_buff: 0.90}
+
+  - perturbation_id: p2
+    label: 重度（四次闪避、挨三次打、覆盖率七成五）
+    dodge_count: 4
+    hit_taken: 3
+    buff_uptime: {team_buff: 0.75}

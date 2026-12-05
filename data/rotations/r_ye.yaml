@@ -1,0 +1,114 @@
+# r_ye.yaml —— t_ye 的一轮循环排轴（自编；口径见 README.md）
+#
+# 队伍：t_ye（主 C ye_shunguang）；强攻轴：失衡窗口内集中倾泻
+# 时长 19.40s ｜ 失衡预算 4233 / 4200 ｜ 喧响 2050 + 初值 1950 ｜ 轮末能量 chinatsu=53.3 ye_shunguang=69.3 dialyn=13.3
+# 时长取参考仓 swapProfile.commitSec；倍率按 prof.shares 分配（见 README §2）；失衡/积蓄/喧响为档位值。
+rotation_id: r_ye
+team_id: t_ye
+actions:
+  - actor: chinatsu
+    move_id: chinatsu_ex1
+    tag: ex_special
+    duration_sec: 1.4
+    mv: 5.33
+    daze: 1.5
+    buildup: 250
+    energy_cost: 40
+    decibel_gain: 120
+  - actor: ye_shunguang
+    move_id: ye_basic1
+    tag: basic
+    duration_sec: 1.8
+    mv: 4.00
+    daze: 1.0
+    buildup: 350
+    energy_gain: 12
+    decibel_gain: 150
+  - actor: ye_shunguang
+    move_id: ye_basic2
+    tag: basic
+    duration_sec: 1.8
+    mv: 4.00
+    daze: 1.0
+    buildup: 350
+    energy_gain: 12
+    decibel_gain: 150
+  - actor: ye_shunguang
+    move_id: ye_ex1
+    tag: ex_special
+    duration_sec: 1.8
+    mv: 9.00
+    daze: 2.0
+    buildup: 700
+    energy_cost: 50
+    decibel_gain: 260
+  - actor: dialyn
+    move_id: dialyn_ex1
+    tag: ex_special
+    duration_sec: 1.45
+    mv: 5.87
+    daze: 10.0
+    buildup: 300
+    energy_cost: 45
+    decibel_gain: 180
+  - actor: dialyn
+    move_id: dialyn_basic1
+    tag: basic
+    duration_sec: 1.45
+    mv: 2.13
+    daze: 3.0
+    buildup: 250
+    energy_gain: 10
+    decibel_gain: 120
+  - actor: ye_shunguang
+    move_id: ye_basic3
+    tag: basic
+    duration_sec: 1.8
+    mv: 4.00
+    daze: 1.0
+    buildup: 350
+    energy_gain: 12
+    decibel_gain: 150
+  - actor: dialyn
+    move_id: dialyn_ex2
+    tag: ex_special
+    duration_sec: 1.45
+    mv: 5.87
+    daze: 10.0
+    buildup: 300
+    energy_cost: 45
+    decibel_gain: 180
+  - actor: chinatsu
+    move_id: chinatsu_basic1
+    tag: basic
+    duration_sec: 1.4
+    mv: 2.67
+    daze: 1.5
+    buildup: 250
+    energy_gain: 10
+    decibel_gain: 120
+  - actor: ye_shunguang
+    move_id: ye_ult1
+    tag: ultimate
+    duration_sec: 1.8
+    mv: 7.50
+    daze: 5.0
+    buildup: 500
+    decibel_gain: 300
+  - actor: dialyn
+    move_id: dialyn_basic2
+    tag: basic
+    duration_sec: 1.45
+    mv: 2.13
+    daze: 3.0
+    buildup: 250
+    energy_gain: 10
+    decibel_gain: 120
+  - actor: ye_shunguang
+    move_id: ye_chain1
+    tag: chain
+    duration_sec: 1.8
+    mv: 1.50
+    daze: 3.0
+    buildup: 450
+    decibel_gain: 200

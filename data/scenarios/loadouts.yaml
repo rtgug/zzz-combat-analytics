@@ -1,0 +1,140 @@
+# data/scenarios/loadouts.yaml
+# 五队 15 名角色的**基础配装**（一轮对照实验的不变量）。
+#
+# 规则见 README：
+#   - 1/2/3 号盘固定 固定生命 2200 / 固定攻击 316 / 固定防御 184；
+#   - 4 / 6 号盘按定位给（异常主C 暴伤、击破 暴击+冲击、支援 攻击%+回能、锋御 暴击+防御%、命破 暴伤+生命%）；
+#   - 5 号盘在主表里填属伤占位，采样时被「属伤 / 穿透率 / 攻击%」三选一替换；
+#   - 副词条按三仓核查 §5.1 的锁定词条折算：每件 {cr 0.04, cd 0.08, atk_pct 0.04}；
+#   - 套装效果**未建模**（DiscSetProfile 只有文案），set_id 只用来标记 4 件/2 件结构。
+
+schema_version: 1
+updated_on: 2026-12-05
+
+loadouts:
+  - agent_id: miyabi   # 异常主C：暴伤 + 攻击%
+    engine: null
+    discs:
+      - {slot: 1, set_id: unmodeled_4pc, main_stat: hp_flat, main_value: 2200.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 2, set_id: unmodeled_4pc, main_stat: atk_flat, main_value: 316.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 3, set_id: unmodeled_4pc, main_stat: def_flat, main_value: 184.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 4, set_id: unmodeled_4pc, main_stat: cd, main_value: 0.48, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 5, set_id: unmodeled_2pc, main_stat: elem, main_value: 0.30, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 6, set_id: unmodeled_2pc, main_stat: atk_pct, main_value: 0.3, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+  - agent_id: nangong   # 击破：暴击 + 冲击
+    engine: null
+    discs:
+      - {slot: 1, set_id: unmodeled_4pc, main_stat: hp_flat, main_value: 2200.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 2, set_id: unmodeled_4pc, main_stat: atk_flat, main_value: 316.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 3, set_id: unmodeled_4pc, main_stat: def_flat, main_value: 184.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 4, set_id: unmodeled_4pc, main_stat: cr, main_value: 0.24, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 5, set_id: unmodeled_2pc, main_stat: elem, main_value: 0.30, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 6, set_id: unmodeled_2pc, main_stat: imp, main_value: 0.18, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+  - agent_id: yuzuha   # 支援：攻击% + 回能
+    engine: null
+    discs:
+      - {slot: 1, set_id: unmodeled_4pc, main_stat: hp_flat, main_value: 2200.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 2, set_id: unmodeled_4pc, main_stat: atk_flat, main_value: 316.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 3, set_id: unmodeled_4pc, main_stat: def_flat, main_value: 184.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 4, set_id: unmodeled_4pc, main_stat: atk_pct, main_value: 0.3, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 5, set_id: unmodeled_2pc, main_stat: elem, main_value: 0.30, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 6, set_id: unmodeled_2pc, main_stat: er, main_value: 0.6, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+  - agent_id: yixuan   # 命破：暴伤 + 生命%（贯穿力吃 HP）
+    engine: null
+    discs:
+      - {slot: 1, set_id: unmodeled_4pc, main_stat: hp_flat, main_value: 2200.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 2, set_id: unmodeled_4pc, main_stat: atk_flat, main_value: 316.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 3, set_id: unmodeled_4pc, main_stat: def_flat, main_value: 184.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 4, set_id: unmodeled_4pc, main_stat: cd, main_value: 0.48, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 5, set_id: unmodeled_2pc, main_stat: elem, main_value: 0.30, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 6, set_id: unmodeled_2pc, main_stat: hp_pct, main_value: 0.3, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+  - agent_id: dialyn   # 击破：暴击 + 冲击
+    engine: null
+    discs:
+      - {slot: 1, set_id: unmodeled_4pc, main_stat: hp_flat, main_value: 2200.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 2, set_id: unmodeled_4pc, main_stat: atk_flat, main_value: 316.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 3, set_id: unmodeled_4pc, main_stat: def_flat, main_value: 184.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 4, set_id: unmodeled_4pc, main_stat: cr, main_value: 0.24, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 5, set_id: unmodeled_2pc, main_stat: elem, main_value: 0.30, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 6, set_id: unmodeled_2pc, main_stat: imp, main_value: 0.18, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+  - agent_id: lucia   # 支援：攻击% + 回能
+    engine: null
+    discs:
+      - {slot: 1, set_id: unmodeled_4pc, main_stat: hp_flat, main_value: 2200.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 2, set_id: unmodeled_4pc, main_stat: atk_flat, main_value: 316.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 3, set_id: unmodeled_4pc, main_stat: def_flat, main_value: 184.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 4, set_id: unmodeled_4pc, main_stat: atk_pct, main_value: 0.3, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 5, set_id: unmodeled_2pc, main_stat: elem, main_value: 0.30, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 6, set_id: unmodeled_2pc, main_stat: er, main_value: 0.6, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+  - agent_id: ye_shunguang   # 强攻：暴伤 + 攻击%
+    engine: null
+    discs:
+      - {slot: 1, set_id: unmodeled_4pc, main_stat: hp_flat, main_value: 2200.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 2, set_id: unmodeled_4pc, main_stat: atk_flat, main_value: 316.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 3, set_id: unmodeled_4pc, main_stat: def_flat, main_value: 184.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 4, set_id: unmodeled_4pc, main_stat: cd, main_value: 0.48, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 5, set_id: unmodeled_2pc, main_stat: elem, main_value: 0.30, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 6, set_id: unmodeled_2pc, main_stat: atk_pct, main_value: 0.3, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+  - agent_id: chinatsu   # 支援：攻击% + 回能
+    engine: null
+    discs:
+      - {slot: 1, set_id: unmodeled_4pc, main_stat: hp_flat, main_value: 2200.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 2, set_id: unmodeled_4pc, main_stat: atk_flat, main_value: 316.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 3, set_id: unmodeled_4pc, main_stat: def_flat, main_value: 184.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 4, set_id: unmodeled_4pc, main_stat: atk_pct, main_value: 0.3, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 5, set_id: unmodeled_2pc, main_stat: elem, main_value: 0.30, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 6, set_id: unmodeled_2pc, main_stat: er, main_value: 0.6, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+  - agent_id: remielle   # 异常主C：暴伤 + 攻击%
+    engine: null
+    discs:
+      - {slot: 1, set_id: unmodeled_4pc, main_stat: hp_flat, main_value: 2200.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 2, set_id: unmodeled_4pc, main_stat: atk_flat, main_value: 316.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 3, set_id: unmodeled_4pc, main_stat: def_flat, main_value: 184.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 4, set_id: unmodeled_4pc, main_stat: cd, main_value: 0.48, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 5, set_id: unmodeled_2pc, main_stat: elem, main_value: 0.30, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 6, set_id: unmodeled_2pc, main_stat: atk_pct, main_value: 0.3, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+  - agent_id: promia   # 异常副C：精通 + 攻击%
+    engine: null
+    discs:
+      - {slot: 1, set_id: unmodeled_4pc, main_stat: hp_flat, main_value: 2200.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 2, set_id: unmodeled_4pc, main_stat: atk_flat, main_value: 316.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 3, set_id: unmodeled_4pc, main_stat: def_flat, main_value: 184.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 4, set_id: unmodeled_4pc, main_stat: ap, main_value: 92, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 5, set_id: unmodeled_2pc, main_stat: elem, main_value: 0.30, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 6, set_id: unmodeled_2pc, main_stat: atk_pct, main_value: 0.3, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+  - agent_id: fione   # 异常副C：精通 + 攻击%
+    engine: null
+    discs:
+      - {slot: 1, set_id: unmodeled_4pc, main_stat: hp_flat, main_value: 2200.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 2, set_id: unmodeled_4pc, main_stat: atk_flat, main_value: 316.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 3, set_id: unmodeled_4pc, main_stat: def_flat, main_value: 184.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 4, set_id: unmodeled_4pc, main_stat: ap, main_value: 92, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 5, set_id: unmodeled_2pc, main_stat: elem, main_value: 0.30, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 6, set_id: unmodeled_2pc, main_stat: atk_pct, main_value: 0.3, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+  - agent_id: wanchang   # 锋御：暴击 + 防御%（伤害基数看局内防御）
+    engine: null
+    discs:
+      - {slot: 1, set_id: unmodeled_4pc, main_stat: hp_flat, main_value: 2200.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 2, set_id: unmodeled_4pc, main_stat: atk_flat, main_value: 316.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 3, set_id: unmodeled_4pc, main_stat: def_flat, main_value: 184.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 4, set_id: unmodeled_4pc, main_stat: cr, main_value: 0.24, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 5, set_id: unmodeled_2pc, main_stat: elem, main_value: 0.30, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 6, set_id: unmodeled_2pc, main_stat: def_pct, main_value: 0.48, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+  - agent_id: robin   # 防护：本 sim 按攻击结算（HP 转伤未实现），故给攻击型主词条
+    engine: null
+    discs:
+      - {slot: 1, set_id: unmodeled_4pc, main_stat: hp_flat, main_value: 2200.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 2, set_id: unmodeled_4pc, main_stat: atk_flat, main_value: 316.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 3, set_id: unmodeled_4pc, main_stat: def_flat, main_value: 184.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 4, set_id: unmodeled_4pc, main_stat: atk_pct, main_value: 0.3, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 5, set_id: unmodeled_2pc, main_stat: elem, main_value: 0.30, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 6, set_id: unmodeled_2pc, main_stat: atk_pct, main_value: 0.3, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+  - agent_id: norma   # 击破：暴击 + 冲击
+    engine: null
+    discs:
+      - {slot: 1, set_id: unmodeled_4pc, main_stat: hp_flat, main_value: 2200.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 2, set_id: unmodeled_4pc, main_stat: atk_flat, main_value: 316.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 3, set_id: unmodeled_4pc, main_stat: def_flat, main_value: 184.0, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 4, set_id: unmodeled_4pc, main_stat: cr, main_value: 0.24, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 5, set_id: unmodeled_2pc, main_stat: elem, main_value: 0.30, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}
+      - {slot: 6, set_id: unmodeled_2pc, main_stat: imp, main_value: 0.18, subs: {cr: 0.04, cd: 0.08, atk_pct: 0.04}}

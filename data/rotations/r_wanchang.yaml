@@ -1,0 +1,114 @@
+# r_wanchang.yaml —— t_wanchang 的一轮循环排轴（自编；口径见 README.md）
+#
+# 队伍：t_wanchang（主 C wanchang）；锋御：二次撕裂，暴击率堆到 100% 以上
+# 时长 18.80s ｜ 失衡预算 4290 / 4200 ｜ 喧响 2050 + 初值 1950 ｜ 轮末能量 robin=52.6 wanchang=68.6 norma=12.6
+# 时长取参考仓 swapProfile.commitSec；倍率按 prof.shares 分配（见 README §2）；失衡/积蓄/喧响为档位值。
+rotation_id: r_wanchang
+team_id: t_wanchang
+actions:
+  - actor: robin
+    move_id: robin_ex1
+    tag: ex_special
+    duration_sec: 1.45
+    mv: 5.33
+    daze: 1.5
+    buildup: 250
+    energy_cost: 40
+    decibel_gain: 120
+  - actor: wanchang
+    move_id: wanchang_basic1
+    tag: basic
+    duration_sec: 1.75
+    mv: 4.12
+    daze: 1.0
+    buildup: 300
+    energy_gain: 12
+    decibel_gain: 150
+  - actor: norma
+    move_id: norma_ex1
+    tag: ex_special
+    duration_sec: 1.35
+    mv: 4.27
+    daze: 10.0
+    buildup: 300
+    energy_cost: 45
+    decibel_gain: 180
+  - actor: wanchang
+    move_id: wanchang_ex1
+    tag: ex_special
+    duration_sec: 1.75
+    mv: 8.82
+    daze: 2.0
+    buildup: 500
+    energy_cost: 50
+    decibel_gain: 260
+  - actor: norma
+    move_id: norma_basic1
+    tag: basic
+    duration_sec: 1.35
+    mv: 3.73
+    daze: 3.0
+    buildup: 250
+    energy_gain: 10
+    decibel_gain: 120
+  - actor: wanchang
+    move_id: wanchang_chain1
+    tag: chain
+    duration_sec: 1.75
+    mv: 1.76
+    daze: 3.0
+    buildup: 400
+    decibel_gain: 200
+  - actor: norma
+    move_id: norma_ex2
+    tag: ex_special
+    duration_sec: 1.35
+    mv: 4.27
+    daze: 10.0
+    buildup: 300
+    energy_cost: 45
+    decibel_gain: 180
+  - actor: wanchang
+    move_id: wanchang_basic2
+    tag: basic
+    duration_sec: 1.75
+    mv: 4.12
+    daze: 1.0
+    buildup: 300
+    energy_gain: 12
+    decibel_gain: 150
+  - actor: robin
+    move_id: robin_basic1
+    tag: basic
+    duration_sec: 1.45
+    mv: 2.67
+    daze: 1.0
+    buildup: 250
+    energy_gain: 10
+    decibel_gain: 120
+  - actor: wanchang
+    move_id: wanchang_ult1
+    tag: ultimate
+    duration_sec: 1.75
+    mv: 7.06
+    daze: 5.5
+    buildup: 450
+    decibel_gain: 300
+  - actor: norma
+    move_id: norma_basic2
+    tag: basic
+    duration_sec: 1.35
+    mv: 3.73
+    daze: 3.5
+    buildup: 250
+    energy_gain: 10
+    decibel_gain: 120
+  - actor: wanchang
+    move_id: wanchang_basic3
+    tag: basic
+    duration_sec: 1.75
+    mv: 4.12
+    daze: 1.0
+    buildup: 300
+    energy_gain: 12
+    decibel_gain: 150

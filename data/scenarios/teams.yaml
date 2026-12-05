@@ -1,0 +1,60 @@
+# data/scenarios/teams.yaml
+# 五支实验队伍的静态定义（成员顺序固定，见 specs/03 §2）。
+# 名字对齐 data/params/agents.csv 的 agent_id；排轴对齐 data/rotations/。
+#
+# buff 是**队伍增益基线**：队友/套装/音擎里还没有逐角色建模的那部分增益，
+# 用两个括号（增伤、攻击%）表示。数值是校准值（依据写在 source 里），不是实测值。
+
+schema_version: 1
+updated_on: 2026-12-05
+
+teams:
+  - team_id: t_miyabi
+    members: [miyabi, nangong, yuzuha]
+    carry_id: miyabi
+    rotation_id: r_miyabi
+    decibel_sync: aligned
+    buff:
+      dmg_bonus: 0.78
+      atk_pct: 0.44
+      source: "校准值：使属伤/穿透反超点落在 02 §13 的 1000–1300（953 属伤领先、1200 穿透反超）；队友/套装/音擎增益尚未逐角色建模"
+
+  - team_id: t_yixuan
+    members: [yixuan, dialyn, lucia]
+    carry_id: yixuan
+    rotation_id: r_yixuan
+    decibel_sync: aligned
+    buff:
+      dmg_bonus: 0.78
+      atk_pct: 0.44
+      source: "校准值：使属伤/穿透反超点落在 02 §13 的 1000–1300（953 属伤领先、1200 穿透反超）；队友/套装/音擎增益尚未逐角色建模"
+
+  - team_id: t_ye
+    members: [ye_shunguang, dialyn, chinatsu]
+    carry_id: ye_shunguang
+    rotation_id: r_ye
+    decibel_sync: aligned
+    buff:
+      dmg_bonus: 0.78
+      atk_pct: 0.44
+      source: "校准值：使属伤/穿透反超点落在 02 §13 的 1000–1300（953 属伤领先、1200 穿透反超）；队友/套装/音擎增益尚未逐角色建模"
+
+  - team_id: t_remielle
+    members: [remielle, promia, fione]
+    carry_id: remielle
+    rotation_id: r_remielle
+    decibel_sync: aligned
+    buff:
+      dmg_bonus: 0.78
+      atk_pct: 0.44
+      source: "校准值：使属伤/穿透反超点落在 02 §13 的 1000–1300（953 属伤领先、1200 穿透反超）；队友/套装/音擎增益尚未逐角色建模"
+
+  - team_id: t_wanchang
+    members: [wanchang, robin, norma]
+    carry_id: wanchang
+    rotation_id: r_wanchang
+    decibel_sync: aligned
+    buff:
+      dmg_bonus: 0.78
+      atk_pct: 0.44
+      source: "校准值：使属伤/穿透反超点落在 02 §13 的 1000–1300（953 属伤领先、1200 穿透反超）；队友/套装/音擎增益尚未逐角色建模"

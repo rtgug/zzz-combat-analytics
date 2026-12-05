@@ -1,0 +1,272 @@
+# data/params/anomaly.yaml
+# 八条属性异常条的规格 + 异常/紊乱/极性紊乱/耀化的标量参数（specs/02 §6–§7）。
+#
+# 取数规则：
+#   - 手工摘录，一值一行带 source / source_ref / verified_on / status（AGENTS §4：禁止脚本整表导出）。
+#   - 结构约束由 src/etl/anomaly.py 在边界校验：dot 类必须满足「每跳倍率 × 跳数 = 总倍率」。
+#   - 八条异常条的总倍率与基础积蓄已与 zzz-dmg-calculator@ff2c063 的
+#     docs/reports/zzz-v3.4-dilution-data.json#anomBarSpecRows 对照（baseTotalMvPct = base_mv × 100，8/8 一致）。
+#
+# 故意未落盘：
+#   - §7.2 涡流表（5 支实验队伍无风属性，等 oracle 对拍或扩样时再补）。
+#   - §7.4 异放 mv_per_10_ap（按 01 §4.7 进 data/params/abloom.yaml）。
+#   - 异常条附带的 debuff（畏缩 +7.5% 失衡值、霜寒 +10% 暴伤、冰焰 +20% 积蓄）尚未建字段。
+
+schema_version: 1
+updated_on: 2026-12-05
+
+global_params:
+  - key: anomaly_level_mult_lv60
+    value: 2.0
+    unit: 'multiplier'
+    source: 'specs/02-combat-engine.md §6.2 / §11'
+    source_ref: '03 §8.1：社区曲线给 1.9971，参考实现取整为 2.0'
+    verified_on: 2026-12-05
+    status: provisional
+    note: 'Lv.60 异常等级系数；E13 扫描区间 1.90–2.10'
+
+  - key: buildup_mastery_pivot
+    value: 130.0
+    unit: 'anomaly_mastery'
+    source: 'specs/02-combat-engine.md §6.1'
+    source_ref: '参考实现的归一化参考值，不是游戏内常数'
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: 'AM 因子 = (AM / (pivot × threshold_scale))^0.55'
+
+  - key: buildup_mastery_exponent
+    value: 0.55
+    unit: 'exponent'
+    source: 'specs/02-combat-engine.md §6.1'
+    source_ref: 'zzz-dmg-calculator@ff2c063 积蓄拟合'
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: 'E13 扫描区间 0.45–0.65'
+
+  - key: buildup_bonus_exponent
+    value: 0.45
+    unit: 'exponent'
+    source: 'specs/02-combat-engine.md §6.1'
+    source_ref: 'zzz-dmg-calculator@ff2c063 积蓄拟合'
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: 'E13 扫描区间 0.35–0.55'
+
+  - key: buildup_threshold_scale_floor
+    value: 0.5
+    unit: 'ratio'
+    source: 'specs/02-combat-engine.md §6.1'
+    source_ref: 'anom_threshold_scale 的下限，防止低抗目标把阈值压到 0'
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: '触发 threshold_scale = max(0.5, 环境值)'
+
+  - key: disorder_base_mv
+    value: 4.5
+    unit: 'multiplier'
+    source: 'specs/02-combat-engine.md §7.1'
+    source_ref: 'zzz-dmg-calculator@ff2c063 紊乱常量'
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: 'DisorderMult = 基数 + floor(rem/step) × tickMv + Σ加成'
+
+  - key: disorder_icd_sec
+    value: 3.0
+    unit: 'sec'
+    source: 'specs/02-combat-engine.md §7.1'
+    source_ref: 'zzz-dmg-calculator@ff2c063 紊乱内置 CD'
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: '冷却内触发不产生爆发伤害；E13 扫描区间 2.5–3.5'
+
+  - key: polarity_ap_coeff_base
+    value: 0.05
+    unit: 'ratio'
+    source: 'specs/02-combat-engine.md §7.5'
+    source_ref: 'ZZZ_DMG_OPT@819b972 异常表（极性紊乱 AP 项）'
+    verified_on: 2026-12-05
+    status: provisional
+    note: 'AP 项 = (base + per_level × 技能等级) × AP / 100'
+
+  - key: polarity_ap_coeff_per_level
+    value: 0.0225
+    unit: 'ratio_per_skill_level'
+    source: 'specs/02-combat-engine.md §7.5'
+    source_ref: 'ZZZ_DMG_OPT@819b972 异常表（极性紊乱 AP 项）'
+    verified_on: 2026-12-05
+    status: provisional
+    note: '同上；技能等级取 12 时为 0.05 + 0.27'
+
+  - key: polarity_fraction_default
+    value: 0.15
+    unit: 'ratio'
+    source: 'specs/02-combat-engine.md §7.5 / specs/01-etl-schema.md §4.7'
+    source_ref: '角色覆盖值见 data/params/agents.csv（南宫羽 0.25）'
+    verified_on: 2026-12-05
+    status: provisional
+    note: '不指定角色时的默认极性紊乱比例'
+
+  - key: anomaly_crit_rate_cap
+    value: 1.0
+    unit: 'ratio'
+    source: 'specs/02-combat-engine.md §6.2'
+    source_ref: 'AnomalyCrit = 1 + min(ACR, cap) × ACD'
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: '菲欧妮类提供的异常双暴上限；无来源时乘区恒为 1'
+
+  - key: refringe_rate_per_ap
+    value: 0.0002
+    unit: 'ratio_per_anomaly_proficiency'
+    source: 'specs/02-combat-engine.md §7.3'
+    source_ref: '蕾米埃尔 耀化/Refringe：1200 AP → +24%'
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: 'RefringeMult = 1 + 0.0002 × AP + 追加百分点'
+
+  - key: refringe_bonus_three_anomaly
+    value: 0.1
+    unit: 'ratio'
+    source: 'specs/02-combat-engine.md §7.3'
+    source_ref: '三异常队伍追加 10 个百分点'
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: '基础项、三异常队伍项、2 影项三者相加'
+
+  - key: refringe_bonus_mindscape2
+    value: 0.2
+    unit: 'ratio'
+    source: 'specs/02-combat-engine.md §7.3'
+    source_ref: '2 影追加 20 个百分点'
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: '本实验统一零影画，该值为占位，不参与基线'
+
+bars:
+  - bar: physical
+    zh_name: '强击'
+    kind: instant
+    base_mv: 7.13
+    base_gauge: 1200.0
+    base_duration_sec: 10.0
+    tick_interval_sec: 0.0
+    tick_mv: 0.0
+    disorder_step_sec: 1.0
+    disorder_tick_mv: 0.075
+    source: 'specs/02-combat-engine.md §6.2 / §7.1'
+    source_ref: 'zzz-dmg-calculator@ff2c063 anomBarSpecRows（baseTotalMvPct 713 / baseGauge 1200）'
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: '单次结算，无覆盖损失；畏缩 +7.5% 失衡值 debuff 未入表'
+
+  - bar: fire
+    zh_name: '灼烧'
+    kind: dot
+    base_mv: 10.0
+    base_gauge: 1000.0
+    base_duration_sec: 10.0
+    tick_interval_sec: 0.5
+    tick_mv: 0.5
+    disorder_step_sec: 0.5
+    disorder_tick_mv: 0.5
+    source: 'specs/02-combat-engine.md §6.2 / §7.1'
+    source_ref: 'zzz-dmg-calculator@ff2c063 anomBarSpecRows（baseTotalMvPct 1000 / baseGauge 1000）'
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: '20 跳 × 0.50；未跳完被覆盖时进入紊乱结算'
+
+  - bar: ice
+    zh_name: '碎冰'
+    kind: instant
+    base_mv: 5.0
+    base_gauge: 1000.0
+    base_duration_sec: 10.0
+    tick_interval_sec: 0.0
+    tick_mv: 0.0
+    disorder_step_sec: 1.0
+    disorder_tick_mv: 0.075
+    source: 'specs/02-combat-engine.md §6.2 / §7.1'
+    source_ref: 'zzz-dmg-calculator@ff2c063 anomBarSpecRows（baseTotalMvPct 500 / baseGauge 1000）'
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: '单次结算；霜寒 +10% 暴伤 debuff 未入表'
+
+  - bar: frost
+    zh_name: '霜灼·破'
+    kind: instant
+    base_mv: 15.0
+    base_gauge: 1000.0
+    base_duration_sec: 10.0
+    tick_interval_sec: 0.0
+    tick_mv: 0.0
+    disorder_step_sec: 1.0
+    disorder_tick_mv: 0.075
+    source: 'specs/02-combat-engine.md §6.2 / §7.1'
+    source_ref: 'zzz-dmg-calculator@ff2c063 anomBarSpecRows（baseTotalMvPct 1500 / baseGauge 1000）'
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: '星见雅专属独立条，不参与同属性染色稀释（02 §6.1）'
+
+  - bar: electric
+    zh_name: '感电'
+    kind: dot
+    base_mv: 12.5
+    base_gauge: 1000.0
+    base_duration_sec: 10.0
+    tick_interval_sec: 1.0
+    tick_mv: 1.25
+    disorder_step_sec: 1.0
+    disorder_tick_mv: 1.25
+    source: 'specs/02-combat-engine.md §6.2 / §7.1'
+    source_ref: 'zzz-dmg-calculator@ff2c063 anomBarSpecRows（baseTotalMvPct 1250 / baseGauge 1000）'
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: '10 跳 × 1.25；本实验 5 队无电属性，仅供 oracle/扩样'
+
+  - bar: ether
+    zh_name: '侵蚀'
+    kind: dot
+    base_mv: 12.5
+    base_gauge: 1000.0
+    base_duration_sec: 10.0
+    tick_interval_sec: 0.5
+    tick_mv: 0.625
+    disorder_step_sec: 0.5
+    disorder_tick_mv: 0.625
+    source: 'specs/02-combat-engine.md §6.2 / §7.1'
+    source_ref: 'zzz-dmg-calculator@ff2c063 anomBarSpecRows（baseTotalMvPct 1250 / baseGauge 1000）'
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: '20 跳 × 0.625'
+
+  - bar: wind
+    zh_name: '风化'
+    kind: dot
+    base_mv: 11.5
+    base_gauge: 1000.0
+    base_duration_sec: 10.0
+    tick_interval_sec: 0.5
+    tick_mv: 0.575
+    disorder_step_sec: 0.5
+    disorder_tick_mv: 0.575
+    source: 'specs/02-combat-engine.md §6.2 / §7.1'
+    source_ref: 'zzz-dmg-calculator@ff2c063 anomBarSpecRows（baseTotalMvPct 1150 / baseGauge 1000）'
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: '20 跳 × 0.575；本实验 5 队无风属性，涡流表见 02 §7.2（未落盘）'
+
+  - bar: lumiflux
+    zh_name: '流明·耀化'
+    kind: dot
+    base_mv: 13.5
+    base_gauge: 1000.0
+    base_duration_sec: 10.0
+    tick_interval_sec: 1.0
+    tick_mv: 1.35
+    disorder_step_sec: 1.0
+    disorder_tick_mv: 1.35
+    source: 'specs/02-combat-engine.md §6.2 / §7.1'
+    source_ref: 'zzz-dmg-calculator@ff2c063 anomBarSpecRows（baseTotalMvPct 1350 / baseGauge 1000）'
+    verified_on: 2026-12-05
+    status: verified_by_ref
+    note: '蕾米埃尔；10 跳 × 1.35，与 Refringe 乘区独立'

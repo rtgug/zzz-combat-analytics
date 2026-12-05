@@ -1,0 +1,52 @@
+# data/scenarios/environments.yaml
+# 采样网格：敌防档位 × 抗性剖面 × 天气 × 邦布（specs/01 §7）。
+#
+# 取值说明：
+#   - 敌防 7 档取自 01 §7；952.8 是 60 级首领基准防御（02 §11），953 是它的取整。
+#   - 抗性剖面：弱点记负、抗性记正（02 §4）；只列本实验覆盖的 5 种属性。
+#   - 天气取自 zzz-dmg-calculator@ff2c063 的 STAGE_BUFFS「shiyu_33_3」：
+#     全伤 +30%、暴伤 +40%、无视 20% 抗性。
+#   - 邦布取自同仓 DEFAULT_BANGBOOS「b_robin」：失衡 +3.5%、团队精通 +20、以太/冰积蓄贡献。
+#     sim 目前只吃 daze_bonus / team_ap / team_atk_flat，邦布的独立伤害与积蓄尚未建模（02 §9）。
+
+schema_version: 1
+updated_on: 2026-12-05
+
+enemy_def_levels: [600.0, 952.8, 1200.0, 1588.0, 2000.0, 2500.0, 3000.0]
+daze_threshold: 4200.0
+stun_duration_sec: 12.0
+
+res_profiles:
+  - profile_id: weak
+    label: 弱点（全属性 −20%）
+    res: {physical: -0.2, fire: -0.2, ice: -0.2, ether: -0.2, lumiflux: -0.2}
+
+  - profile_id: neutral
+    label: 中立（全属性 0）
+    res: {}
+
+  - profile_id: resisted
+    label: 逆抗（全属性 +20%）
+    res: {physical: 0.2, fire: 0.2, ice: 0.2, ether: 0.2, lumiflux: 0.2}
+
+weathers:
+  - weather_id: none
+    name_zh: 无天气
+
+  - weather_id: shiyu_33_3
+    name_zh: 式舆剧变（全伤 +30%、暴伤 +40%、无视 20% 抗性）
+    dmg_bonus: 0.30
+    crit_dmg: 0.40
+    res_shred: 0.20
+
+bangboos:
+  - bangboo_id: none
+    name_zh: 不带邦布
+
+  - bangboo_id: b_robin
+    name_zh: 罗宾（失衡 +3.5%、团队精通 +20）
+    element: ether
+    daze_bonus: 0.035
+    team_ap: 20.0
+    chain_mv: 510.0
+    elem_buildup: {ether: 0.10, ice: 0.08}

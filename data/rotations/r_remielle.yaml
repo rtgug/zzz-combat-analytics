@@ -1,0 +1,115 @@
+# r_remielle.yaml —— t_remielle 的一轮循环排轴（自编；口径见 README.md）
+#
+# 队伍：t_remielle（主 C remielle）；三异常：流明继承 + 异放/耀化，本轮不触发失衡
+# 时长 19.50s ｜ 失衡预算 1601 / 4200 ｜ 喧响 1990 + 初值 1950 ｜ 轮末能量 promia=13.4 remielle=19.4 fione=13.4
+# 时长取参考仓 swapProfile.commitSec；倍率按 prof.shares 分配（见 README §2）；失衡/积蓄/喧响为档位值。
+rotation_id: r_remielle
+team_id: t_remielle
+actions:
+  - actor: promia
+    move_id: promia_ex1
+    tag: ex_special
+    duration_sec: 1.55
+    mv: 6.67
+    daze: 1.5
+    buildup: 450
+    energy_cost: 40
+    decibel_gain: 120
+  - actor: remielle
+    move_id: remielle_basic1
+    tag: basic
+    duration_sec: 1.7
+    mv: 5.50
+    daze: 1.0
+    buildup: 700
+    energy_gain: 12
+    decibel_gain: 150
+  - actor: fione
+    move_id: fione_ex1
+    tag: ex_special
+    duration_sec: 1.55
+    mv: 5.33
+    daze: 1.5
+    buildup: 450
+    energy_cost: 40
+    decibel_gain: 120
+  - actor: remielle
+    move_id: remielle_ex1
+    tag: ex_special
+    duration_sec: 1.7
+    mv: 3.75
+    daze: 2.0
+    buildup: 900
+    energy_cost: 50
+    decibel_gain: 260
+  - actor: promia
+    move_id: promia_basic1
+    tag: basic
+    duration_sec: 1.55
+    mv: 6.67
+    daze: 1.0
+    buildup: 450
+    energy_gain: 10
+    decibel_gain: 120
+  - actor: remielle
+    move_id: remielle_basic2
+    tag: basic
+    duration_sec: 1.7
+    mv: 5.50
+    daze: 1.0
+    buildup: 700
+    energy_gain: 12
+    decibel_gain: 150
+  - actor: fione
+    move_id: fione_basic1
+    tag: basic
+    duration_sec: 1.55
+    mv: 9.33
+    daze: 1.0
+    buildup: 450
+    energy_gain: 10
+    decibel_gain: 120
+  - actor: remielle
+    move_id: remielle_ult1
+    tag: ultimate
+    duration_sec: 1.7
+    mv: 6.00
+    daze: 4.0
+    buildup: 600
+    decibel_gain: 300
+  - actor: promia
+    move_id: promia_ex2
+    tag: ex_special
+    duration_sec: 1.55
+    mv: 6.67
+    daze: 1.5
+    buildup: 450
+    energy_cost: 40
+    decibel_gain: 120
+  - actor: remielle
+    move_id: remielle_basic3
+    tag: basic
+    duration_sec: 1.7
+    mv: 5.50
+    daze: 1.0
+    buildup: 700
+    energy_gain: 12
+    decibel_gain: 150
+  - actor: fione
+    move_id: fione_ex2
+    tag: ex_special
+    duration_sec: 1.55
+    mv: 5.33
+    daze: 1.5
+    buildup: 450
+    energy_cost: 40
+    decibel_gain: 120
+  - actor: remielle
+    move_id: remielle_ex2
+    tag: ex_special
+    duration_sec: 1.7
+    mv: 3.75
+    daze: 2.0
+    buildup: 900
+    energy_cost: 50
+    decibel_gain: 260
