@@ -24,15 +24,19 @@ has_metrics = pytest.mark.skipif(
 @has_artifact
 @has_metrics
 def test_selection_matches_train_metrics() -> None:
-    """E7 独立实现的结果必须与训练时 metrics.json 的 top-1 对得上。"""
+    """E7 独立实现的结果必须与**落盘产物模型**的 metrics 对得上。
+
+    注意比对对象是 `M1_artifact`（验证集最优的那个种子），不是 `M1_bpnn`（5 种子均值）——
+    两者本来就不是同一个量，拿均值比会随数据集版本时对时错。
+    """
     import json
 
     artifact = load_artifact(ARTIFACT)
     report = run_selection(artifact)
     metrics = json.loads((OUTPUT_DIR / "metrics" / "metrics.json").read_text(encoding="utf-8"))
-    expected = metrics["M1_bpnn"]["selection"]["top1_acc"]["mean"]
-    assert report.top1_acc == pytest.approx(expected, abs=1e-9)
-    assert report.groups == int(metrics["M1_bpnn"]["selection"]["groups"]["mean"])
+    expected = metrics["M1_artifact"]["selection"]["top1_acc"]
+    assert report.top1_acc == pytest.approx(expected, abs=1e-12)
+    assert report.groups == metrics["M1_artifact"]["selection"]["groups"]
 
 
 @has_artifact

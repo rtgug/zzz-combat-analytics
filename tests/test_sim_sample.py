@@ -47,6 +47,30 @@ def _recipe() -> BaseRecipe:
     )
 
 
+def test_bangboo_comes_from_team_config() -> None:
+    """邦布来自队伍配置，不是环境：换邦布 → 特征变、底稿指纹变（02 §9.1）。"""
+    from src.schema import BangbooUnit
+
+    plain = build_sample_rows(_recipe())
+    assert {row.features.bangboo_id for row in plain} == {""}
+
+    recipe = _recipe()
+    boosted = build_sample_rows(
+        recipe.model_copy(
+            update={
+                "team": recipe.team.model_copy(
+                    update={"bangboo": BangbooUnit(bangboo_id="b_test", team_dmg=0.05)}
+                )
+            }
+        )
+    )
+    assert {row.features.bangboo_id for row in boosted} == {"b_test"}
+    assert boosted[0].features.dmg_bonus == pytest.approx(
+        plain[0].features.dmg_bonus + 0.05
+    )
+    assert boosted[0].base_recipe_id != plain[0].base_recipe_id
+
+
 def test_three_rows_share_one_base_recipe() -> None:
     rows = build_sample_rows(_recipe())
     assert len(rows) == 3
@@ -123,23 +147,40 @@ def test_with_slot5_only_touches_slot5() -> None:
     assert loadout_id(loadout) != loadout_id(swapped)
 
 
-def test_sample_id_keyed_by_four_fields() -> None:
+def test_sample_id_keyed_by_five_fields() -> None:
+    """主键含队伍配置档（队伍 + 邦布）、配装、环境、5 号盘、扰动（01 §7、02 §9.1）。"""
     loadout = make_loadout("miyabi")
     base = make_sample_id(
-        team_id="t_miyabi", loadout=loadout, enemy_id="boss_953", disc5_choice=SlotMain.ELEM
+        team_config_id="t_miyabi#b_sharkboo",
+        loadout=loadout,
+        enemy_id="boss_953",
+        disc5_choice=SlotMain.ELEM,
     )
     same = make_sample_id(
-        team_id="t_miyabi",
+        team_config_id="t_miyabi#b_sharkboo",
         loadout=make_loadout("miyabi"),
         enemy_id="boss_953",
         disc5_choice=SlotMain.ELEM,
     )
     assert base == same
     assert base != make_sample_id(
-        team_id="t_miyabi", loadout=loadout, enemy_id="boss_953", disc5_choice=SlotMain.PEN
+        team_config_id="t_miyabi#b_sharkboo",
+        loadout=loadout,
+        enemy_id="boss_953",
+        disc5_choice=SlotMain.PEN,
     )
     assert base != make_sample_id(
-        team_id="t_yixuan", loadout=loadout, enemy_id="boss_953", disc5_choice=SlotMain.ELEM
+        team_config_id="t_yixuan#b_belion",
+        loadout=loadout,
+        enemy_id="boss_953",
+        disc5_choice=SlotMain.ELEM,
+    )
+    # 带邦布 / 不带邦布的配装完全相同，只有配置档不同——不能撞主键
+    assert base != make_sample_id(
+        team_config_id="t_miyabi#none",
+        loadout=loadout,
+        enemy_id="boss_953",
+        disc5_choice=SlotMain.ELEM,
     )
 
 

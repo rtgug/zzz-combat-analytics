@@ -16,13 +16,16 @@ from src.sim import BaseRecipe, build_actors, build_sample_rows, run_rotation
 
 pytestmark = pytest.mark.skipif(not ROTATIONS_DIR.exists(), reason="rotations 尚未生成")
 
-#: 五队的排轴文件名（与 rotation_id 一致）
+#: 八队的排轴文件名（与 rotation_id 一致）
 EXPECTED_ROTATIONS = {
     "t_miyabi": "r_miyabi",
     "t_yixuan": "r_yixuan",
     "t_ye": "r_ye",
     "t_remielle": "r_remielle",
     "t_wanchang": "r_wanchang",
+    "t_yixuan_fufu": "r_yixuan_fufu",
+    "t_evelyn": "r_evelyn",
+    "t_clara": "r_clara",
 }
 
 ENEMY = EnemyEnv(enemy_id="boss_953", enemy_def=952.8, daze_threshold=4200.0)
@@ -39,7 +42,7 @@ def _actors(team_id: str):
 
 def test_five_rotations_cover_five_teams() -> None:
     rotations = load_rotations()
-    assert len(rotations) == 5
+    assert len(rotations) == 8
     assert {rotation.rotation_id for rotation in rotations} == set(EXPECTED_ROTATIONS.values())
     assert {rotation.team_id for rotation in rotations} == set(EXPECTED_ROTATIONS)
     for rotation in rotations:

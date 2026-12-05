@@ -38,6 +38,7 @@ def save_artifact(path: Path | str, artifact: ModelArtifact) -> Path:
             "std": artifact.std,
             "teams": artifact.vocabulary.teams,
             "elements": artifact.vocabulary.elements,
+            "bangboos": artifact.vocabulary.bangboos,
             "feature_names": artifact.feature_names,
         },
         target,
@@ -62,6 +63,7 @@ def load_artifact(path: Path | str) -> ModelArtifact:
         vocabulary=Vocabulary(
             teams=tuple(payload["teams"]),
             elements=tuple(payload["elements"]),
+            bangboos=tuple(payload["bangboos"]),
         ),
         feature_names=tuple(payload["feature_names"]),
     )

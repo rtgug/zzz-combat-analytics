@@ -123,13 +123,16 @@ def smoke_rotation(daze: float | None = None) -> RotationDef:
 def smoke_stage() -> StageEnv:
     return StageEnv()
 
-#: 03 §2 的五支实验队伍（成员顺序固定）
+#: 03 §2 的八支实验队伍（成员顺序固定；琉音、橘福福分别在两队复用）
 TEAMS: dict[str, tuple[str, str, str]] = {
     "t_miyabi": ("miyabi", "nangong", "yuzuha"),
     "t_yixuan": ("yixuan", "dialyn", "lucia"),
     "t_ye": ("ye_shunguang", "dialyn", "chinatsu"),
     "t_remielle": ("remielle", "promia", "fione"),
     "t_wanchang": ("wanchang", "robin", "norma"),
+    "t_yixuan_fufu": ("yixuan", "fufu", "dapan"),
+    "t_evelyn": ("evelyn", "fufu", "astra"),
+    "t_clara": ("clara", "roxy", "rina"),
 }
 
 

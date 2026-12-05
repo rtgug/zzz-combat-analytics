@@ -63,6 +63,44 @@ class AgentParamRecord(BaseModel):
     def agent_id(self) -> str:
         return self.profile.agent_id
 
+
+class BangbooParamRecord(BaseModel):
+    """一只邦布 = 战斗数值（`BangbooUnit`）+ 溯源 + 评级/阵营（只用于报告与图表）。
+
+    字段顺序同 `AgentParamRecord`：先模型、后溯源，避免调用方把来源字段塞进物理模型。
+    """
+
+    model_config = ConfigDict(frozen=True, extra="forbid")
+
+    unit: BangbooUnit
+    #: 评级（S / A）与阵营，仅记录用，不参与结算
+    rank: str = ""
+    camp: str = ""
+    provenance: SourcedRecord
+    note: str = ""
+
+    @property
+    def bangboo_id(self) -> str:
+        return self.unit.bangboo_id
+
+
+class BangbooCatalog(BaseModel):
+    """`data/params/bangboos.yaml` 的根节点（01 §4.6.3）。"""
+
+    model_config = ConfigDict(frozen=True, extra="forbid")
+
+    schema_version: int = Field(ge=1)
+    updated_on: date
+    bangboos: tuple[BangbooParamRecord, ...] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def _check_unique(self) -> BangbooCatalog:
+        ids = [item.bangboo_id for item in self.bangboos]
+        if len(set(ids)) != len(ids):
+            raise ValueError(f"邦布 id 重复：{ids}")
+        return self
+
+
 class ResProfile(BaseModel):
     """一种抗性剖面：弱点记负、抗性记正（02 §4）。"""
 
@@ -81,7 +119,11 @@ class ResProfile(BaseModel):
 
 
 class EnvironmentGrid(BaseModel):
-    """采样网格：敌防档位 × 抗性剖面 × 天气 × 邦布（01 §7）。"""
+    """采样网格：敌防档位 × 抗性剖面 × 天气（01 §7）。
+
+    邦布**不在**环境里（02 §9.1）：它是队伍配置档（`teams.yaml` 的 `bangboo` / `bangboo_alt`），
+    所以 7 × 3 × 2 = 42 格（B4 重构前是 84 格）。
+    """
 
     model_config = ConfigDict(frozen=True, extra="forbid")
 
@@ -92,7 +134,6 @@ class EnvironmentGrid(BaseModel):
     stun_duration_sec: float = Field(default=12.0, gt=0.0)
     res_profiles: tuple[ResProfile, ...] = Field(min_length=1)
     weathers: tuple[WeatherBuff, ...] = Field(min_length=1)
-    bangboos: tuple[BangbooUnit, ...] = Field(min_length=1)
 
     @model_validator(mode="after")
     def _check_unique(self) -> EnvironmentGrid:
@@ -103,7 +144,6 @@ class EnvironmentGrid(BaseModel):
         for name, ids in (
             ("抗性剖面", [item.profile_id for item in self.res_profiles]),
             ("天气", [item.weather_id for item in self.weathers]),
-            ("邦布", [item.bangboo_id for item in self.bangboos]),
         ):
             if len(set(ids)) != len(ids):
                 raise ValueError(f"{name} id 重复：{ids}")

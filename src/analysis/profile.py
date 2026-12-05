@@ -37,7 +37,7 @@ def plot_team_distribution(samples=None, *, name: str = "F1_team_dps", perturbat
     axis.set_title("F1 五队单轮 DPS 分布（p0 扰动，全环境矩阵）")
     figure.tight_layout()
     caption = (
-        "F1 五队单轮 DPS 分布：每个点是同一队伍在 7 档敌防 × 3 抗性 × 2 天气 × 2 邦布 × 3 盘下的结果。"
+        "F1 五队单轮 DPS 分布：每个点是同一队伍在 7 档敌防 × 3 抗性 × 2 天气 × 2 队伍配置档（邦布带/不带）× 3 盘下的结果。"
         "数据来源：data/processed/samples.csv（420 底稿 × 3 盘 × 3 扰动）。"
     )
     return save_figure(figure, name, caption, font=font)

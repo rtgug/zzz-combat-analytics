@@ -94,14 +94,16 @@ def main() -> int:
     ridge_metrics = evaluate(y_test, predict_ridge(ridge, X_test), test_groups)
 
     runs: list[dict] = []
-    best: tuple[float, object] | None = None
+    #: 选中权重按**验证集**损失挑；它的测试集指标必须单列，
+    #: 否则下游（E7/E8）拿它跟 5 种子均值比就永远对不上（两者不是同一个量）
+    best: tuple[float, object, int, dict] | None = None
     for seed in SEEDS:
         config = BPNNConfig(seed=seed)
         trained = train_bpnn(X_train, y_train, X_val, y_val, config)
         prediction = predict_bpnn(trained, X_test)
         metrics = evaluate(y_test, prediction, test_groups)
         if best is None or trained.best_val_mse < best[0]:
-            best = (trained.best_val_mse, trained)
+            best = (trained.best_val_mse, trained, seed, metrics)
         runs.append(
             {
                 "seed": seed,
@@ -112,7 +114,7 @@ def main() -> int:
         )
 
     artifact = ModelArtifact(
-        trained=best[1],
+        trained=best[1],  # type: ignore[index]
         mean=mean,
         std=std,
         vocabulary=design.vocabulary,
@@ -126,6 +128,12 @@ def main() -> int:
         "artifact": str(saved),
         "M0_ridge": ridge_metrics,
         "M1_bpnn": _stack(runs),
+        #: 落盘产物（验证集最优种子）的测试集指标：E7/E8 与它逐位对拍
+        "M1_artifact": {
+            "seed": best[2],
+            "regression": best[3]["regression"],
+            "selection": best[3]["selection"],
+        },
     }
     (OUTPUT_DIR / "metrics" / "metrics.json").write_text(
         json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"

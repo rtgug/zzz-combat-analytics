@@ -18,13 +18,16 @@ from src.schema import AgentParamRecord, Element, ParamStatus, Specialty
 
 pytestmark = pytest.mark.skipif(not AGENTS_CSV.exists(), reason="agents.csv 尚未生成")
 
-#: 03 §2 的五支实验队伍（成员顺序固定；琉音同时属于 t_yixuan 与 t_ye）
+#: 03 §2 的八支实验队伍（成员顺序固定；琉音、橘福福在两队复用）
 TEAMS: dict[str, tuple[str, str, str]] = {
     "t_miyabi": ("miyabi", "nangong", "yuzuha"),
     "t_yixuan": ("yixuan", "dialyn", "lucia"),
     "t_ye": ("ye_shunguang", "dialyn", "chinatsu"),
     "t_remielle": ("remielle", "promia", "fione"),
     "t_wanchang": ("wanchang", "robin", "norma"),
+    "t_yixuan_fufu": ("yixuan", "fufu", "dapan"),
+    "t_evelyn": ("evelyn", "fufu", "astra"),
+    "t_clara": ("clara", "roxy", "rina"),
 }
 
 
@@ -57,6 +60,14 @@ REFERENCE_PANEL: dict[str, RefPanel] = {
     "wanchang": RefPanel("1601", 5736, 626, 441, 93, 78, 77, 1.2, 0.338),
     "robin": RefPanel("1661", 8754, 750, 706, 90, 96, 95, 1.2, 0.05),
     "norma": RefPanel("1571", 7799, 762, 582, 106, 99, 98, 1.2, 0.194),
+    # 2026-12-05 新增（B4 之后的配队扩容）：面板同样是默认核心并入的合并口径
+    "evelyn": RefPanel("1321", 7788, 929, 612, 93, 92, 90, 1.2, 0.194),
+    "fufu": RefPanel("1391", 8250, 765, 597, 118, 93, 96, 1.2, 0.194),
+    "roxy": RefPanel("1621", 8418, 741, 641, 100, 110, 63, 1.2, 0.194),
+    "rina": RefPanel("1211", 8609, 717, 600, 83, 93, 92, 1.2, 0.05),
+    "astra": RefPanel("1311", 8609, 715, 600, 83, 93, 92, 1.56, 0.05),
+    "dapan": RefPanel("1421", 8453, 661, 712, 94, 91, 90, 1.56, 0.05),
+    "clara": RefPanel("1611", 5651, 626, 441, 93, 80, 79, 1.2, 0.338),
 }
 
 #: 游戏常量：基础暴击率（02 §11）
@@ -80,20 +91,20 @@ def _tamper(tmp_path: Path, mutate: Callable[[list[dict[str, str]]], None]) -> P
     return target
 
 
-def test_fourteen_agents_with_unique_ids() -> None:
-    """01 §4.1 + 03 §2：5 队 15 个位置、琉音复用，去重后 14 名代理人。"""
+def test_all_agents_with_unique_ids() -> None:
+    """01 §4.1 + 03 §2：8 队 24 个位置、琉音与橘福福各复用一次，去重后 21 名代理人。"""
     records = load_agent_records()
-    assert len(records) == 14
+    assert len(records) == 21
     assert {record.agent_id for record in records} == set(REFERENCE_PANEL)
-    assert len(load_agents()) == 14
+    assert len(load_agents()) == 21
 
 
-def test_five_teams_are_fully_representable() -> None:
-    """03 §2：五支队伍都要能由这 14 行拼出来。"""
+def test_eight_teams_are_fully_representable() -> None:
+    """03 §2：八支队伍都要能由这 21 行拼出来。"""
     ids = {record.agent_id for record in load_agent_records()}
     members = [member for team in TEAMS.values() for member in team]
-    assert len(members) == 15
-    assert len(set(members)) == 14
+    assert len(members) == 24
+    assert len(set(members)) == 21
     assert set(members) <= ids
     for team_id, team in TEAMS.items():
         assert len(set(team)) == 3, f"{team_id} 有重复成员"
@@ -105,17 +116,10 @@ def test_all_seven_specialties_covered() -> None:
 
 
 def test_element_coverage_matches_spec() -> None:
-    """03 §2：只有 冰/以太/物理/火 + 流明，**没有**电与风。"""
+    """03 §2：新增的克拉蕾/丽娜（电）与洛克茜（风）让七种属性**全部**出现。"""
     elements = {record.profile.element for record in load_agent_records()}
-    assert elements == {
-        Element.ICE,
-        Element.ETHER,
-        Element.PHYSICAL,
-        Element.FIRE,
-        Element.LUMIFLUX,
-    }
-    assert Element.ELECTRIC not in elements
-    assert Element.WIND not in elements
+    assert elements == set(Element)
+    assert {Element.ELECTRIC, Element.WIND} <= elements
 
 
 @pytest.mark.parametrize("agent_id", sorted(REFERENCE_PANEL))
@@ -155,7 +159,7 @@ def test_mechanics_parameters_are_recorded() -> None:
     for record in records.values():
         if record.agent_id != "nangong":
             assert record.profile.polarity_fraction == pytest.approx(0.15), record.agent_id
-        if record.agent_id != "wanchang":
+        if record.agent_id not in ("wanchang", "clara"):
             assert record.profile.lac_dmg_base == 0.0, record.agent_id
         if record.agent_id != "yixuan":
             assert record.profile.sheer_force_hp_conv == 0.0, record.agent_id
@@ -175,7 +179,17 @@ def test_every_row_is_traceable() -> None:
         assert record.note, record.agent_id
         if provenance.status is ParamStatus.PROVISIONAL:
             provisional.add(record.agent_id)
-    assert provisional == {"chinatsu", "wanchang"}
+    # 2026-12-05 新增：橘福福（潜能未建模）、洛克茜（风属性/涡流未实现）、丽娜（核心穿透无字段）、
+    # 潘引壶（A 级/HP 转伤未实现）、克拉蕾（CR 与 L 未标定）都只能算 provisional
+    assert provisional == {
+        "chinatsu",
+        "wanchang",
+        "fufu",
+        "roxy",
+        "rina",
+        "dapan",
+        "clara",
+    }
 
 
 def test_csv_header_matches_column_dictionary() -> None:

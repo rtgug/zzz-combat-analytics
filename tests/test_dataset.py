@@ -24,9 +24,8 @@ def mini_grid(
     defs: tuple[float, ...] = (952.8, 1200.0),
     res: tuple[str, ...] = ("neutral",),
     weather: tuple[str, ...] = ("none",),
-    bangboo: tuple[str, ...] = ("none",),
 ) -> EnvironmentGrid:
-    """从真实网格里切一个小矩形，测试用。"""
+    """从真实网格里切一个小矩形，测试用（网格里没有邦布维度）。"""
     return EnvironmentGrid(
         schema_version=base.schema_version,
         updated_on=base.updated_on,
@@ -35,7 +34,6 @@ def mini_grid(
         stun_duration_sec=base.stun_duration_sec,
         res_profiles=tuple(item for item in base.res_profiles if item.profile_id in res),
         weathers=tuple(item for item in base.weathers if item.weather_id in weather),
-        bangboos=tuple(item for item in base.bangboos if item.bangboo_id in bangboo),
     )
 
 
@@ -49,7 +47,7 @@ def _read(path: Path) -> tuple[list[str], list[dict[str, str]]]:
 @pytest.fixture(scope="module")
 def dataset(tmp_path_factory) -> tuple[Path, dict]:
     out = tmp_path_factory.mktemp("dataset")
-    recipes = load_team_recipes()
+    recipes = load_team_recipes(variants="all")
     grid = mini_grid(load_environment_grid())
     digest = digest_param_tables(
         tuple(path for path in (DATA_DIR / "params").glob("*") if path.is_file())
@@ -66,7 +64,9 @@ def dataset(tmp_path_factory) -> tuple[Path, dict]:
 
 def test_row_and_group_counts(dataset) -> None:
     out, summary = dataset
-    assert summary["groups"] == 5 * 2  # 5 队 × 2 档敌防
+    # 10 个队伍配置（5 队 × 专属/不带邦布）× 2 档敌防
+    assert summary["groups"] == 16 * 2
+    assert len(summary["team_configs"]) == 16
     assert summary["perturbations"] == ("p0", "p1", "p2")
     assert summary["rows"] == summary["groups"] * 3 * 3  # × 3 盘 × 3 扰动
     _, rows = _read(out / "samples.csv")
@@ -163,7 +163,7 @@ def test_perturbation_moves_features_and_labels(dataset) -> None:
             and row["disc5_choice"] == "elem"
             and row["res_physical"] == "0.0"
             and row["weather_id"] == "none"
-            and row["bangboo_id"] == "none"
+            and row["bangboo_id"] == "b_butler"
         ):
             picked[row["perturbation_id"]] = row
     assert set(picked) == {"p0", "p1", "p2"}
@@ -180,6 +180,31 @@ def test_perturbation_moves_features_and_labels(dataset) -> None:
     # 标签侧：同样的盘，DPS 与 cycle_sec 都要跟着动
     assert float(heavy["cycle_dps"]) < float(medium["cycle_dps"]) < float(quiet["cycle_dps"])
     assert float(heavy["cycle_sec"]) > float(quiet["cycle_sec"])
+
+
+def test_bangboo_is_a_team_config_column(dataset) -> None:
+    """bangboo_id 来自队伍配置档：每队一条专属、一条空串（不带邦布），各占一半行。"""
+    out, summary = dataset
+    _, rows = _read(out / "samples.csv")
+    by_team: dict[str, set[str]] = {}
+    for row in rows:
+        by_team.setdefault(row["team_id"], set()).add(row["bangboo_id"])
+    for team_id, ids in by_team.items():
+        assert len(ids) == 2, team_id
+        assert "" in ids, team_id
+        assert len([item for item in ids if item]) == 1, team_id
+    # 带邦布与不带邦布是两组不同的底稿（不会并成一组）
+    recipes = {row["base_recipe_id"] for row in rows}
+    assert len(recipes) == summary["groups"]
+    assert set(summary["bangboos"]) == {
+        "",
+        "b_belion",
+        "b_butler",
+        "b_prism",
+        "b_rocketboo",
+        "b_sleepwalker",
+        "b_snap",
+    }
 
 
 def test_sample_ids_include_perturbation(dataset) -> None:

@@ -39,8 +39,16 @@ FEATURE_NUMERIC: tuple[str, ...] = (
     "stun_duration_sec",
 )
 
-#: 本实验覆盖的属性（电/风两支队伍没有，恒为 0，不进矩阵）
-RES_ELEMENTS: tuple[str, ...] = ("physical", "fire", "ice", "ether", "lumiflux")
+#: 本实验覆盖的属性：新增的克拉蕾/丽娜（电）与洛克茜（风）让七种属性全部进矩阵
+RES_ELEMENTS: tuple[str, ...] = (
+    "physical",
+    "fire",
+    "ice",
+    "electric",
+    "ether",
+    "wind",
+    "lumiflux",
+)
 
 #: 量纲差异大的两个特征取 log1p（03 §3.2）
 LOG1P_FEATURES: tuple[str, ...] = ("atk_panel", "enemy_def")
@@ -48,10 +56,15 @@ LOG1P_FEATURES: tuple[str, ...] = ("atk_panel", "enemy_def")
 
 @dataclass(frozen=True)
 class Vocabulary:
-    """类别特征词表。必须由训练集定死，预测时复用，否则 one-hot 列会错位。"""
+    """类别特征词表。必须由训练集定死，预测时复用，否则 one-hot 列会错位。
+
+    `bangboos` 是队伍配置档的邦布（02 §9.1）：邦布的连携/积蓄/能量三个通道不进面板特征，
+    只靠这几列 one-hot 才能把「同一面板、不同邦布」的两条样本分开。
+    """
 
     teams: tuple[str, ...]
     elements: tuple[str, ...]
+    bangboos: tuple[str, ...]
 
 
 @dataclass(frozen=True)
@@ -71,6 +84,7 @@ def feature_vocabulary(samples: tuple[TabularSample, ...]) -> Vocabulary:
     return Vocabulary(
         teams=tuple(sorted({sample.team_id for sample in samples})),
         elements=tuple(sorted({sample.features.effective_element.value for sample in samples})),
+        bangboos=tuple(sorted({sample.features.bangboo_id for sample in samples})),
     )
 
 
@@ -82,11 +96,13 @@ def build_design(
     vocab = vocabulary if vocabulary is not None else feature_vocabulary(samples)
     teams = vocab.teams
     elements = vocab.elements
+    bangboos = vocab.bangboos
     names = [
         *FEATURE_NUMERIC,
         *(f"res_{element}" for element in RES_ELEMENTS),
         *(f"team_{team}" for team in teams),
         *(f"element_{element}" for element in elements),
+        *(f"bangboo_{bangboo or 'none'}" for bangboo in bangboos),
     ]
     rows: list[list[float]] = []
     targets: list[float] = []
@@ -103,6 +119,9 @@ def build_design(
         row.extend(
             1.0 if sample.features.effective_element.value == element else 0.0
             for element in elements
+        )
+        row.extend(
+            1.0 if sample.features.bangboo_id == bangboo else 0.0 for bangboo in bangboos
         )
         rows.append(row)
         targets.append(float(sample.labels.cycle_dps))

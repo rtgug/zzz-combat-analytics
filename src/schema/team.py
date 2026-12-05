@@ -5,6 +5,7 @@ from __future__ import annotations
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 from .agent import AgentProfile
+from .enemy import BangbooUnit
 from .enums import DecibelSync, SkillTag
 from .gear import Loadout
 
@@ -20,6 +21,18 @@ class TeamComp(BaseModel):
     rotation_id: str = Field(min_length=1)
     extra_ability: dict[str, bool] = Field(default_factory=dict)
     decibel_sync: DecibelSync = DecibelSync.ALIGNED
+    #: 邦布是**队伍配置**的一部分（02 §9.1）；None = 不带邦布（消融档，样本表落空串）
+    bangboo: BangbooUnit | None = None
+
+    @property
+    def team_config_id(self) -> str:
+        """队伍配置档标识：`t_miyabi#b_sharkboo` / `t_miyabi#none`。
+
+        进 `sample_id` 与 `base_recipe_id`，这样「带邦布 / 不带」是两组不同的底稿；
+        `team_id` 本身仍是 5 个值，模型的队伍 one-hot 不受影响。
+        """
+        suffix = self.bangboo.bangboo_id if self.bangboo is not None else "none"
+        return f"{self.team_id}#{suffix}"
 
     @model_validator(mode="after")
     def _check_carry(self) -> TeamComp:
@@ -77,10 +90,11 @@ class TeamBuff(BaseModel):
 
 
 class TeamRecipe(BaseModel):
-    """一支队伍的静态底稿：队伍 + 三名角色 + 三套配装 + 排轴。
+    """一支队伍的静态底稿：队伍（含邦布）+ 三名角色 + 三套配装 + 排轴。
 
-    环境（敌防/抗性/天气/邦布）不在这里，由采样网格逐格给出，
+    环境（敌防/抗性/天气）不在这里，由采样网格逐格给出，
     这样同一份底稿可以被扫过整个环境矩阵，而底稿本身保持不变。
+    邦布在 `team.bangboo` 里：每队两个配置档 = 两份 TeamRecipe（02 §9.1）。
     """
 
     model_config = ConfigDict(frozen=True, extra="forbid")

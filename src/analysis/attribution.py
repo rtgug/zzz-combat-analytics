@@ -110,7 +110,8 @@ FEATURE_GROUPS: dict[str, tuple[str, ...]] = {
         "daze_threshold",
         "stun_duration_sec",
     ),
-    "队伍": (),  # 由 team_* 与 element_* 前缀动态匹配
+    # 空元组 = 按前缀动态匹配：team_* / element_* / bangboo_* 三个 one-hot 都属于「队伍组」
+    "队伍": (),
 }
 
 
@@ -151,7 +152,7 @@ def grouped_permutation_importance(
             indices = [
                 index
                 for index, name in enumerate(names)
-                if name.startswith("team_") or name.startswith("element_")
+                if name.startswith(("team_", "element_", "bangboo_"))
             ]
         else:
             indices = [index for index, name in enumerate(names) if name in columns]
@@ -194,7 +195,8 @@ def plot_group_importance(
     axis.set_title("F7 分组置换重要性（面板 / 队伍 / 轴 / 环境）")
     figure.tight_layout()
     caption = (
-        "F7 分组置换重要性：按 03 §3.2 的四组输入特征整组打乱（组内相关性保留），"
+        "F7 分组置换重要性：按 03 §3.2 的四组输入特征整组打乱（组内相关性保留）；"
+        "「队伍」组含 team_/element_/bangboo_ 三类 one-hot（邦布属于队伍配置档），"
         "看哪一组信息最不可替代；做法与 group-SHAP 近似，免去 shap/numba 依赖。"
         "数据来源：outputs/metrics/e5_group_importance.json。"
     )

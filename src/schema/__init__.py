@@ -20,6 +20,8 @@ from .gear import DiscSetProfile, DiscSlot, Loadout, WEngineProfile
 from .params import (
     DEFAULT_SIM_PARAMS,
     AgentParamRecord,
+    BangbooCatalog,
+    BangbooParamRecord,
     EnvironmentGrid,
     SimParams,
     PanelBasis,
@@ -45,6 +47,8 @@ __all__ = [
     "AnomalyBarParam",
     "AnomalyGlobalParam",
     "AnomalyParams",
+    "BangbooCatalog",
+    "BangbooParamRecord",
     "BangbooUnit",
     "CoreStats",
     "DatasetMeta",

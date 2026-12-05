@@ -1,4 +1,8 @@
-"""敌人、邦布与天气模型（对应 01 §4.4）。"""
+"""敌人、邦布与天气模型（对应 01 §4.4）。
+
+邦布（`BangbooUnit`）属于**队伍配置**（`TeamComp.bangboo`，02 §9.1），不属于环境；
+本模块只定义它的数值结构，落点（哪个括号、哪个时刻）由 02 §9 与 `sim` 层决定。
+"""
 
 from __future__ import annotations
 
@@ -27,7 +31,6 @@ class EnemyEnv(BaseModel):
     #: 每次异常后积蓄条膨胀率（02 §6.1）；0 = 不膨胀
     buildup_resist_growth: float = Field(default=0.0, ge=0.0)
     weather_id: str = ""
-    bangboo_id: str = ""
 
     @model_validator(mode="after")
     def _check_res(self) -> EnemyEnv:
@@ -38,17 +41,38 @@ class EnemyEnv(BaseModel):
 
 
 class BangbooUnit(BaseModel):
+    """一只邦布的八个通道（02 §9.2）：字段只承载数值，不描述落点。"""
+
     model_config = ConfigDict(frozen=True, extra="forbid")
 
     bangboo_id: str = Field(min_length=1)
     name_zh: str = ""
     element: Element = Element.PHYSICAL
+    #: 失衡速率：加性进 `Daze_hit = Impact × DazeMult × (1 + Σ Daze_bonus)`（02 §5）
     daze_bonus: float = Field(default=0.0, ge=0.0)
+    #: 增伤：加性进 `DMG%` 括号，不另开乘区
+    team_dmg: float = Field(default=0.0, ge=0.0)
+    #: 贯穿协同：加性进命破角色的 `sheer_force`
+    team_sheer: float = Field(default=0.0, ge=0.0)
+    #: {属性: 条阈值比例}；循环开始时按条阈值捐赠（02 §9.4）
     elem_buildup: dict[Element, float] = Field(default_factory=dict)
+    #: 每循环一次的独立伤害倍率，存小数（上游 510% → 5.10，01 §5.5）
     chain_mv: float = Field(default=0.0, ge=0.0)
+    #: 固定攻击：加性进 `flat_atk`，不吃 ATK%
     team_atk_flat: float = Field(default=0.0, ge=0.0)
+    #: 属性精通：加性进 `anomaly_proficiency`
     team_ap: float = Field(default=0.0, ge=0.0)
+    #: 循环开始时每名角色 +er_flat 能量
     er_flat: float = Field(default=0.0, ge=0.0)
+
+    @model_validator(mode="after")
+    def _check_buildup(self) -> BangbooUnit:
+        for element, ratio in self.elem_buildup.items():
+            if not 0.0 <= ratio <= 1.0:
+                raise ValueError(
+                    f"{self.bangboo_id} 的 {element.value} 积蓄比例 {ratio} 超出 [0, 1]"
+                )
+        return self
 
 
 class WeatherBuff(BaseModel):
@@ -75,7 +99,8 @@ class WeatherBuff(BaseModel):
 
 
 class StageEnv(BaseModel):
+    """场地：只承载天气/舞台。**邦布不在这里**——它是队伍配置（02 §9.1）。"""
+
     model_config = ConfigDict(frozen=True, extra="forbid")
 
     weather: WeatherBuff | None = None
-    bangboo: BangbooUnit | None = None

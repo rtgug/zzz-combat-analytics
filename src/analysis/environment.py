@@ -1,7 +1,10 @@
-"""E8 环境敏感性（F5 分面）：天气、邦布、扰动与积蓄模型的对照（03 §8）。
+"""E8 环境敏感性（F5 分面）：天气、队伍配置档（邦布）、扰动与积蓄模型的对照（03 §8）。
 
-前三条直接用数据集里的分组统计（同一格内换装备/换环境后最优盘的分布会不会变），
+前三条直接用数据集里的分组统计（同一格内换环境 / 换队伍配置后最优盘的分布会不会变），
 积蓄模型（幂律 vs 线性近似）需要重跑仿真——它是 02 §6.1 明确要求量化的对照。
+
+**邦布不再是环境轴**（02 §9.1）：数据里同一支队伍有两个配置档，差值就是邦布对本队的贡献，
+覆盖八个通道（02 §9.2），不是只有精通与失衡两项。
 """
 
 from __future__ import annotations
@@ -38,12 +41,28 @@ class EnvEffect(BaseModel):
     atk_share: float
 
 
+class BangbooGain(BaseModel):
+    """一队的「带专属邦布 / 不带」配对对比（同一环境、同一盘、同一扰动）。"""
+
+    model_config = ConfigDict(frozen=True, extra="forbid")
+
+    team_id: str
+    bangboo_id: str
+    dps_without: float
+    dps_with: float
+    #: （带 − 不带）/ 不带
+    gain_pct: float
+
+
 class EnvironmentReport(BaseModel):
     model_config = ConfigDict(frozen=True, extra="forbid")
 
     perturbation: tuple[EnvEffect, ...]
     weather: tuple[EnvEffect, ...]
+    #: 两个配置档的汇总（不带 / 带专属邦布）
     bangboo: tuple[EnvEffect, ...]
+    #: 逐队配对增益（03 §8 的新「邦布」一行）
+    bangboo_by_team: tuple[BangbooGain, ...]
     buildup: tuple[EnvEffect, ...]
 
 
@@ -67,6 +86,58 @@ def _summarise(samples: tuple[TabularSample, ...], key, label: str) -> EnvEffect
         pen_share=shares["pen"] / total,
         atk_share=shares["atk_pct"] / total,
     )
+
+
+def _bangboo_pair_key(sample: TabularSample) -> tuple:
+    """配对键：除「配置档」以外的一切（同一环境、同一盘、同一扰动）。
+
+    `base_recipe_id` 含 `team_config_id`（带/不带邦布不同组），所以不能用它配对。
+    """
+    return (
+        sample.team_id,
+        sample.perturbation_id,
+        sample.disc5_choice.value,
+        round(sample.features.enemy_def, 6),
+        tuple(sorted((element.value, value) for element, value in sample.features.res.items())),
+        sample.features.weather_id,
+    )
+
+
+def bangboo_gains(samples: tuple[TabularSample, ...]) -> tuple[BangbooGain, ...]:
+    """逐队配对比较「不带邦布」与「带专属邦布」的 DPS（02 §9.1 的消融口径）。"""
+    with_bangboo = {_bangboo_pair_key(sample): sample for sample in samples if sample.features.bangboo_id}
+    without = {_bangboo_pair_key(sample): sample for sample in samples if not sample.features.bangboo_id}
+    paired = [
+        (key, without[key], with_bangboo[key])
+        for key in without
+        if key in with_bangboo
+    ]
+    if not paired:
+        raise ValueError("数据集里没有成对的『带 / 不带邦布』样本，先重跑 python -m src.sim")
+    by_team: dict[str, list[tuple[float, float, str]]] = {}
+    for _key, without_sample, with_sample in paired:
+        by_team.setdefault(without_sample.team_id, []).append(
+            (
+                without_sample.labels.cycle_dps,
+                with_sample.labels.cycle_dps,
+                with_sample.features.bangboo_id,
+            )
+        )
+    gains: list[BangbooGain] = []
+    for team_id in sorted(by_team):
+        rows = by_team[team_id]
+        base = float(np.mean([row[0] for row in rows]))
+        top = float(np.mean([row[1] for row in rows]))
+        gains.append(
+            BangbooGain(
+                team_id=team_id,
+                bangboo_id=rows[0][2],
+                dps_without=base,
+                dps_with=top,
+                gain_pct=(top - base) / base if base else 0.0,
+            )
+        )
+    return tuple(gains)
 
 
 def _buildup_effect(model: str, label: str) -> EnvEffect:
@@ -125,20 +196,29 @@ def run_environment() -> EnvironmentReport:
         )
         for key in ("none", "shiyu_33_3")
     )
-    bangboos = tuple(
+    # 邦布是队伍配置档（02 §9.1）：同一支队伍的两档对比，而不是环境轴上的两个取值
+    bangboos = (
         _summarise(
-            tuple(sample for sample in samples if sample.features.bangboo_id == key),
-            key,
-            "不带邦布" if key == "none" else "带罗宾",
-        )
-        for key in ("none", "b_robin")
+            tuple(sample for sample in samples if not sample.features.bangboo_id),
+            "none",
+            "不带邦布",
+        ),
+        _summarise(
+            tuple(sample for sample in samples if sample.features.bangboo_id),
+            "dedicated",
+            "带专属邦布",
+        ),
     )
     buildup = (
         _buildup_effect("power", "幂律（默认）"),
         _buildup_effect("linear", "线性近似 AM/115"),
     )
     return EnvironmentReport(
-        perturbation=perturbations, weather=weathers, bangboo=bangboos, buildup=buildup
+        perturbation=perturbations,
+        weather=weathers,
+        bangboo=bangboos,
+        bangboo_by_team=bangboo_gains(samples),
+        buildup=buildup,
     )
 
 

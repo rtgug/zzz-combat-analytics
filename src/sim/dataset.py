@@ -1,7 +1,9 @@
 """数据集生成：TeamRecipe × 环境网格 → 样本表（对应 01 §7、§8）。
 
-一层循环 = 一支队伍 × 一个环境格子 × 三种 5 号盘；每个底稿产出三行，
+一层循环 = 一个**队伍配置档**（含邦布）× 一个环境格子 × 三种 5 号盘；每个底稿产出三行，
 `best_slot5` / `dps_gap_vs_best` 由组内比较得到，所以行必须成组写入。
+
+邦布在**队伍配置**上（02 §9.1）：10 个配置 × 42 个环境 = 420 底稿（重构前的 5 队 × 84 环境等价）。
 """
 
 from __future__ import annotations
@@ -84,6 +86,8 @@ class DatasetSummary(BaseModel):
     rows: int
     groups: int
     teams: tuple[str, ...]
+    #: 队伍配置档（`team_id#bangboo_id`，不带邦布写 none），每次生成 10 条
+    team_configs: tuple[str, ...]
     enemy_def_levels: tuple[float, ...]
     res_profiles: tuple[str, ...]
     weathers: tuple[str, ...]
@@ -95,26 +99,24 @@ class DatasetSummary(BaseModel):
 
 
 def environment_cells(grid: EnvironmentGrid) -> tuple[tuple[EnemyEnv, StageEnv], ...]:
-    """把网格展开成 (敌人, 场地) 的笛卡尔积；顺序固定，保证可复算。"""
+    """把网格展开成 (敌人, 场地) 的笛卡尔积；顺序固定，保证可复算。
+
+    网格里**没有邦布**（02 §9.1）：它属于队伍配置档，由 `TeamRecipe.team.bangboo` 带进来。
+    """
     cells: list[tuple[EnemyEnv, StageEnv]] = []
     for level in grid.enemy_def_levels:
         for profile in grid.res_profiles:
             for weather in grid.weathers:
-                for bangboo in grid.bangboos:
-                    enemy_id = (
-                        f"boss_{level:.1f}_{profile.profile_id}"
-                        f"_{weather.weather_id}_{bangboo.bangboo_id}"
-                    )
-                    enemy = EnemyEnv(
-                        enemy_id=enemy_id,
-                        enemy_def=level,
-                        res=dict(profile.res),
-                        daze_threshold=grid.daze_threshold,
-                        stun_duration_sec=grid.stun_duration_sec,
-                        weather_id=weather.weather_id,
-                        bangboo_id=bangboo.bangboo_id,
-                    )
-                    cells.append((enemy, StageEnv(weather=weather, bangboo=bangboo)))
+                enemy_id = f"boss_{level:.1f}_{profile.profile_id}_{weather.weather_id}"
+                enemy = EnemyEnv(
+                    enemy_id=enemy_id,
+                    enemy_def=level,
+                    res=dict(profile.res),
+                    daze_threshold=grid.daze_threshold,
+                    stun_duration_sec=grid.stun_duration_sec,
+                    weather_id=weather.weather_id,
+                )
+                cells.append((enemy, StageEnv(weather=weather)))
     return tuple(cells)
 
 
@@ -162,11 +164,22 @@ def generate_dataset(
     summary = DatasetSummary(
         rows=len(rows),
         groups=groups,
-        teams=tuple(recipe.team.team_id for recipe in recipes),
+        teams=tuple(dict.fromkeys(recipe.team.team_id for recipe in recipes)),
+        team_configs=tuple(recipe.team.team_config_id for recipe in recipes),
         enemy_def_levels=grid.enemy_def_levels,
         res_profiles=tuple(profile.profile_id for profile in grid.res_profiles),
         weathers=tuple(weather.weather_id for weather in grid.weathers),
-        bangboos=tuple(bangboo.bangboo_id for bangboo in grid.bangboos),
+        #: 用到的邦布（空串 = 不带邦布），按队伍配置档统计，不再来自环境网格
+        bangboos=tuple(
+            sorted(
+                {
+                    recipe.team.bangboo.bangboo_id
+                    if recipe.team.bangboo is not None
+                    else ""
+                    for recipe in recipes
+                }
+            )
+        ),
         disc5_choices=tuple(sorted({row.scenario.disc5_choice.value for row in rows})),
         perturbations=tuple(item.perturbation_id for item in perturbations),
         param_digest=param_digest,

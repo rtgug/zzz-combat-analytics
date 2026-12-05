@@ -42,6 +42,7 @@ from src.engine.constants import (
 from src.schema import (
     DEFAULT_SIM_PARAMS,
     AnomalyBar,
+    BangbooUnit,
     DecibelSync,
     Element,
     EnemyEnv,
@@ -124,6 +125,8 @@ class RunResult(BaseModel):
     dead_time_sec: float = 0.0
     #: 本轮真正释放的终结技次数
     ult_count: int = 0
+    #: 邦布连携的独立伤害（已计入 `direct_dmg` 与 `total_dmg`，这里单列供审计，02 §9.3）
+    bangboo_dmg: float = 0.0
 
 
 def anomaly_bar_for(actor: Actor, element: Element) -> AnomalyBar:
@@ -131,6 +134,45 @@ def anomaly_bar_for(actor: Actor, element: Element) -> AnomalyBar:
     if element is Element.ICE and actor.agent.agent_id in FROST_BAR_AGENTS:
         return AnomalyBar.FROST
     return AnomalyBar(element.value)
+
+
+def _donation_bar(element: Element, carry: Actor) -> AnomalyBar:
+    """邦布积蓄落到「该属性在本队的主条」（02 §9.4）。
+
+    主 C 对该属性有独立条时（星见雅冰 → 霜灼）进专属条，否则进该属性的普通条；
+    这样 18% 冰积蓄不会捐进一条本队没人打的空条里。
+    """
+    if element is carry.effective_element:
+        return anomaly_bar_for(carry, element)
+    return AnomalyBar(element.value)
+
+
+def _bangboo_chain_damage(
+    *,
+    actors: tuple[Actor, Actor, Actor],
+    bangboo: BangbooUnit,
+    enemy: EnemyEnv,
+    def_red: float,
+    res_ignore: float,
+) -> float:
+    """一次邦布连携：MV × 队伍最高面板攻击 × 防御区 × 抗性区 × (1 + DMG%)。
+
+    不吃暴击、不吃失衡乘区、不吃锐利/撕裂（02 §9.3）：邦布不继承角色暴击面板。
+    owner 取面板攻击最高的角色，所以 DMG% 与穿透率用的是该角色的括号。
+    """
+    owner = max(actors, key=lambda actor: actor.panel.atk_panel)
+    panel = owner.panel
+    eff_def = effective_def(enemy.enemy_def, def_red, panel.pen_ratio, panel.pen_flat)
+    return direct_dmg(
+        panel.atk_panel,
+        bangboo.chain_mv,
+        1.0,
+        panel.dmg_bonus,
+        def_mult(LEVEL_COEFF_LV60, eff_def),
+        res_mult(enemy.res.get(bangboo.element, 0.0), res_ignore),
+        0.0,
+        1.0,
+    )
 
 
 def run_rotation(
@@ -174,8 +216,10 @@ def run_rotation(
     #: 天气的异常/紊乱增伤落在同一个括号（01 §4.7）
     anomaly_bonus = weather.dmg_anom if weather is not None else 0.0
     disorder_bonus = anomaly_bonus + (weather.dmg_disorder if weather is not None else 0.0)
-    #: 邦布的失衡加成加在失衡速率上（02 §5、§9）
-    daze_bonus = stage.bangboo.daze_bonus if stage is not None and stage.bangboo else 0.0
+    # 邦布是**队伍配置档**（02 §9.1），不是环境轴：四个通道在面板里、四个通道在本层
+    bangboo = team.bangboo
+    #: 邦布的失衡加成加在失衡速率上（02 §5、§9.2）
+    daze_bonus = bangboo.daze_bonus if bangboo is not None else 0.0
 
     dead_time = 0.0
     if perturbation is not None:
@@ -201,6 +245,14 @@ def run_rotation(
     assist_points = ASSIST_BUDGET_PER_CYCLE
     warnings: list[str] = []
     ult_count = 0
+
+    # 邦布：循环开始的能量与积蓄捐赠（02 §9.4）。只加条、不立刻结算。
+    if bangboo is not None:
+        for position in range(len(actors)):
+            energy[position] += bangboo.er_flat
+        for element, ratio in bangboo.elem_buildup.items():
+            code = _donation_bar(element, by_id[team.carry_id]).value
+            gauges[code] += ratio * _threshold(ANOMALY_BARS[code].base_gauge, enemy, triggers[code])
 
     for index, action in enumerate(rotation.actions):
         actor = by_id.get(action.actor)
@@ -334,7 +386,19 @@ def run_rotation(
             f"支援点净值 {assist_points:.2f} < -0.6，下一轮起红光无法招架（02 §8）"
         )
 
-    direct_sum = sum(item.direct_dmg for item in outcomes)
+    # 邦布连携：每循环一次，时刻取中点（不建模动作时长）；不吃暴击/失衡/锐利（02 §9.3）
+    bangboo_dmg = 0.0
+    if bangboo is not None and bangboo.chain_mv > 0.0:
+        bangboo_dmg = _bangboo_chain_damage(
+            actors=actors,
+            bangboo=bangboo,
+            enemy=enemy,
+            def_red=def_red,
+            res_ignore=res_ignore,
+        )
+
+    # 连携是一次直伤：计入 direct_sum，因此 direct_share + anomaly_share ≡ 1 仍然成立
+    direct_sum = sum(item.direct_dmg for item in outcomes) + bangboo_dmg
     anomaly_sum = sum(item.anomaly_dmg for item in outcomes)
     disorder_sum = sum(item.disorder_dmg for item in outcomes)
     return RunResult(
@@ -354,6 +418,7 @@ def run_rotation(
         warnings=tuple(warnings),
         dead_time_sec=dead_time,
         ult_count=ult_count,
+        bangboo_dmg=bangboo_dmg,
     )
 
 

@@ -1,6 +1,6 @@
 """样本生成：底稿 → 三种 5 号盘 × 扰动档位 → SampleRow（01 §4.5、§7、§8）。
 
-一个「底稿」= 队伍 + 其余五件盘 + 环境 + 排轴；只换 5 号盘与扰动档位。
+一个「底稿」= 队伍配置档（含邦布）+ 其余五件盘 + 环境 + 排轴；只换 5 号盘与扰动档位。
 标签（best_slot5 / dps_gap_vs_best）在**同一扰动档位内**比较三种盘得到，
 所以单跑一条配装是产不出合法标签的——这是 01 §9 那条验收的由来。
 
@@ -81,9 +81,13 @@ class BaseRecipe(BaseModel):
 
     @property
     def base_recipe_id(self) -> str:
-        """底稿指纹：队伍/环境/排轴/其余五件盘。**不含** 5 号盘与扰动（同组）。"""
+        """底稿指纹：队伍配置档/环境/排轴/其余五件盘。**不含** 5 号盘与扰动（同组）。
+
+        `team_config_id` 含邦布（`t_miyabi#b_sharkboo` / `t_miyabi#none`），
+        所以「带邦布」与「不带」是两个不同的底稿，划分时不会被并成一组。
+        """
         parts = [
-            self.team.team_id,
+            self.team.team_config_id,
             self.team.carry_id,
             self.rotation.rotation_id,
             self.enemy.enemy_id,
@@ -91,7 +95,6 @@ class BaseRecipe(BaseModel):
             f"{self.enemy.daze_threshold:.1f}",
             f"{self.enemy.stun_duration_sec:.1f}",
             self.enemy.weather_id,
-            self.enemy.bangboo_id,
             str(self.seed),
         ]
         for loadout in self.loadouts:
@@ -120,17 +123,23 @@ def loadout_id(loadout: Loadout) -> str:
 
 def make_sample_id(
     *,
-    team_id: str,
+    team_config_id: str,
     loadout: Loadout,
     enemy_id: str,
     disc5_choice: SlotMain,
     perturbation_id: str = "p0",
 ) -> str:
-    """主键 = hash(team_id, loadout_id, enemy_env_id, disc5_choice, perturbation_id)。
+    """主键 = hash(team_config_id, loadout_id, enemy_env_id, disc5_choice, perturbation_id)。
 
-    扰动档位必须进主键：同一配装在不同扰动下是两条不同的样本。
+    两个约束都在这里：
+
+    - 扰动档位必须进主键：同一配装在不同扰动下是两条不同的样本；
+    - 队伍配置档（含邦布）必须进主键：带邦布与不带邦布的配装完全相同，
+      只用 `team_id` 会把它们撞成同一个 id（02 §9.1）。
     """
-    raw = "|".join([team_id, loadout_id(loadout), enemy_id, disc5_choice.value, perturbation_id])
+    raw = "|".join(
+        [team_config_id, loadout_id(loadout), enemy_id, disc5_choice.value, perturbation_id]
+    )
     return hashlib.sha1(raw.encode("utf-8")).hexdigest()[:20]
 
 
@@ -213,6 +222,7 @@ def build_sample_rows(
                 loadouts=loadouts,
                 stage=recipe.stage,
                 buff=buff,
+                bangboo=recipe.team.bangboo,
             )
             result = run_rotation(
                 team=recipe.team,
@@ -257,6 +267,11 @@ def build_sample_rows(
                 result=run.result,
                 perturbation=perturbation,
                 carry=carry,
+                bangboo_id=(
+                    recipe.team.bangboo.bangboo_id
+                    if recipe.team.bangboo is not None
+                    else ""
+                ),
             )
             labels = SampleLabels(
                 cycle_dps=run.dps,
@@ -270,7 +285,7 @@ def build_sample_rows(
             rows.append(
                 SampleRow(
                     sample_id=make_sample_id(
-                        team_id=recipe.team.team_id,
+                        team_config_id=recipe.team.team_config_id,
                         loadout=run.loadout,
                         enemy_id=recipe.enemy.enemy_id,
                         disc5_choice=run.choice,
@@ -312,6 +327,7 @@ def _features(
     result: RunResult,
     perturbation: Perturbation,
     carry: str,
+    bangboo_id: str = "",
 ) -> SampleFeatures:
     """只填 01 §6 白名单里的字段；标签类量一律不进。"""
     carry_sec = sum(
@@ -342,7 +358,8 @@ def _features(
         daze_threshold=enemy.daze_threshold,
         stun_duration_sec=enemy.stun_duration_sec,
         weather_id=stage.weather.weather_id if stage.weather is not None else "",
-        bangboo_id=stage.bangboo.bangboo_id if stage.bangboo is not None else "",
+        # 邦布来自**队伍配置**（02 §9.1），不是环境；不带邦布时落空串
+        bangboo_id=bangboo_id,
     )
 
 def to_tabular(row: SampleRow) -> TabularSample:

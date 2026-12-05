@@ -14,7 +14,8 @@ _DIGEST_DIRS = ("params", "rotations", "scenarios")
 
 def main() -> int:
     DATA = DATA_DIR
-    recipes = load_team_recipes()
+    # 数据集要 10 个队伍配置档（5 队 × 专属/不带邦布），分析层默认只取专属档
+    recipes = load_team_recipes(variants="all")
     grid = load_environment_grid()
     perturbations = load_perturbations()
     paths = tuple(
@@ -30,7 +31,10 @@ def main() -> int:
         out_dir=DATA / "processed",
         param_digest=digest_param_tables(paths),
     )
-    print(f"rows={summary.rows} groups={summary.groups} csv={summary.samples_csv}")
+    print(
+        f"rows={summary.rows} groups={summary.groups} "
+        f"configs={len(summary.team_configs)} csv={summary.samples_csv}"
+    )
     return 0
 
 

@@ -1,6 +1,6 @@
 """`python -m src.analysis`：E6 反超点扫描（03 §8），落 JSON 与 F8。
 
-固定环境：中立抗性、无天气、无邦布、p0 扰动；敌防 600→3000，步长 100。
+固定环境：中立抗性、无天气、**每队专属邦布**（02 §9.1）、p0 扰动；敌防 600→3000，步长 100。
 """
 
 from __future__ import annotations
@@ -29,6 +29,7 @@ from .substats import plot_allocation, scan_allocations, summarize_allocations
 from .profile import plot_correlation, plot_team_distribution
 from .sensitivity import plot_sensitivity, run_sensitivity, summarize
 from .figures import OUTPUT_DIR
+from .figures_extra import run_all as run_extra_figures
 
 #: E6 的扫描区间（03 §8：敌防 600→3000，步长 100）
 SCAN_DEFS: tuple[float, ...] = tuple(float(level) for level in range(600, 3001, 100))
@@ -38,6 +39,10 @@ def main() -> int:
     artifact = load_artifact(OUTPUT_DIR / "models" / "m1_bpnn.pt")
     metrics_dir = OUTPUT_DIR / "metrics"
     metrics_dir.mkdir(parents=True, exist_ok=True)
+
+    # --- 补充图（F16、F17、F19）：流水线示意、环境主效应、划分检查 ---
+    run_extra_figures()
+    print("补图 -> F16_pipeline, F17_environment_heatmap, F19_split_distribution, F18, F20")
 
     # --- E1 数据画像（F1、F2） ---
     plot_team_distribution()
@@ -160,6 +165,11 @@ def main() -> int:
             f"  {item.label:16s} mean={item.mean_dps:8.0f} "
             f"elem={item.elem_share:.3f} pen={item.pen_share:.3f}"
         )
+    for gain in environment.bangboo_by_team:
+        print(
+            f"  邦布 {gain.team_id:12s} {gain.bangboo_id:14s} "
+            f"{gain.dps_without:8.0f} → {gain.dps_with:8.0f}（{gain.gain_pct * 100:+.2f}%）"
+        )
 
     # --- E9 边际收益（F11） ---
     curves = run_marginal()
@@ -178,8 +188,7 @@ def main() -> int:
     p0 = next(item for item in load_perturbations() if item.perturbation_id == "p0")
     neutral = next(item for item in grid.res_profiles if item.profile_id == "neutral")
     weather = next(item for item in grid.weathers if item.weather_id == "none")
-    bangboo = next(item for item in grid.bangboos if item.bangboo_id == "none")
-    stage = StageEnv(weather=weather, bangboo=bangboo)
+    stage = StageEnv(weather=weather)
 
     scans = tuple(
         scan_team(
@@ -195,7 +204,11 @@ def main() -> int:
 
     payload = {
         "defs": list(SCAN_DEFS),
-        "environment": {"res_profile": "neutral", "weather": "none", "bangboo": "none"},
+        "environment": {
+            "res_profile": "neutral",
+            "weather": "none",
+            "team_config": "dedicated（每队专属邦布）",
+        },
         "teams": [
             {
                 "team_id": scan.team_id,

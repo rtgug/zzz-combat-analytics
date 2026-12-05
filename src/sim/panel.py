@@ -6,6 +6,8 @@
 - 暴击率 / 暴伤从游戏常量 0.05 / 0.50 起算，核心与驱动盘加进同一个括号。
 - 5 号盘属伤进 DMG% 括号，穿透率进防御区，两者不可互换（所以 Panel 分列 dmg_bonus / pen_ratio）。
 - 锋御的基础区是**局内防御**：def_panel = base_def × (1 + def_pct) + 250 × 核心系数 + 固定防御。
+- 邦布是**队伍配置档**（02 §9.1），只有四个通道落在面板括号里：`team_dmg` → DMG%、`team_atk_flat` → 固定攻击、
+  `team_ap` → 属性精通、`team_sheer` → 命破贯穿力；其余四个通道（失衡/连携/积蓄/能量）只在时间轴里生效。
 """
 
 from __future__ import annotations
@@ -18,6 +20,7 @@ from src.engine import atk_panel, combat_def, sheer_force
 from src.engine.constants import BASE_CRIT_DMG, BASE_CRIT_RATE
 from src.schema import (
     AgentProfile,
+    BangbooUnit,
     Element,
     Loadout,
     SlotMain,
@@ -159,7 +162,11 @@ def _accumulate_sub(bucket: _Buckets, stat: SubStat, value: float) -> None:
         raise ValueError(f"未处理的副词条 {stat.value}")
 
 
-def _collect(loadout: Loadout, stage: StageEnv | None) -> _Buckets:
+def _collect(
+    loadout: Loadout,
+    stage: StageEnv | None,
+    bangboo: BangbooUnit | None = None,
+) -> _Buckets:
     bucket = _Buckets()
     for disc in loadout.discs:
         _accumulate(bucket, disc.main_stat, disc.main_value)
@@ -176,10 +183,11 @@ def _collect(loadout: Loadout, stage: StageEnv | None) -> _Buckets:
         bucket.crit_dmg += weather.crit_dmg
         bucket.ap += weather.ap
         bucket.dmg_bonus += weather.dmg_bonus
-    bangboo = stage.bangboo if stage is not None else None
+    # 邦布属于队伍配置（02 §9.1）：固定攻击不吃 ATK%、精通只进异常伤害、增伤进 DMG% 括号
     if bangboo is not None:
         bucket.flat_atk += bangboo.team_atk_flat
         bucket.ap += bangboo.team_ap
+        bucket.dmg_bonus += bangboo.team_dmg
     return bucket
 
 
@@ -188,15 +196,19 @@ def build_panel(
     loadout: Loadout,
     stage: StageEnv | None = None,
     buff: TeamBuff | None = None,
+    bangboo: BangbooUnit | None = None,
 ) -> Panel:
     """装配面板。只做「加总到括号」，不做任何伤害结算。
 
     ``buff`` 是**队伍增益基线**（队友/套装/音擎里尚未逐角色建模的部分），
     加进攻击% 与增伤两个括号；它的来源与校准依据写在 teams.yaml。
+
+    `bangboo` 是队伍配置档的邦布（02 §9.1）：`team_dmg` / `team_atk_flat` / `team_ap` 落到括号，
+    `team_sheer` 只加在命破角色的贯穿力上。
     """
     if loadout.agent_id != agent.agent_id:
         raise ValueError(f"配装属于 {loadout.agent_id}，与角色 {agent.agent_id} 不符")
-    bucket = _collect(loadout, stage)
+    bucket = _collect(loadout, stage, bangboo)
     core = agent.core_stats
 
     atk_pct = bucket.atk_pct + (buff.atk_pct if buff is not None else 0.0)
@@ -218,6 +230,9 @@ def build_panel(
     sheer = 0.0
     if agent.is_rupture:
         sheer = sheer_force(atk_value, hp_panel_value, agent.sheer_force_hp_conv)
+        # 邦布的贯穿协同是加性的（02 §9.2）；非命破角色没有贯穿力，不参与结算
+        if bangboo is not None:
+            sheer += bangboo.team_sheer
 
     return Panel(
         agent_id=agent.agent_id,
@@ -252,6 +267,7 @@ def build_actors(
     loadouts: tuple[Loadout, Loadout, Loadout],
     stage: StageEnv | None = None,
     buff: TeamBuff | None = None,
+    bangboo: BangbooUnit | None = None,
 ) -> tuple[Actor, Actor, Actor]:
     """按队伍顺序装配三名角色，并把流明属性按「下一位」解析成 effective_element。"""
     panels: list[Panel] = []
@@ -262,7 +278,7 @@ def build_actors(
             )
         if loadouts[index].agent_id != agent.agent_id:
             raise ValueError(f"第 {index} 位配装属于 {loadouts[index].agent_id}")
-        panels.append(build_panel(agent, loadouts[index], stage, buff))
+        panels.append(build_panel(agent, loadouts[index], stage, buff, bangboo))
 
     actors: list[Actor] = []
     for index, agent in enumerate(agents):
