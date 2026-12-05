@@ -10,9 +10,11 @@ import json
 from pathlib import Path
 
 from docx import Document
+from docx.enum.table import WD_ALIGN_VERTICAL, WD_ROW_HEIGHT_RULE, WD_TABLE_ALIGNMENT
 from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
-from docx.shared import Cm, Inches, Pt
+from docx.shared import Cm, Emu, Inches, Pt
 
 ROOT = Path(__file__).resolve().parents[2]
 METRICS = ROOT / "outputs" / "metrics"
@@ -57,6 +59,7 @@ def heading(document, text: str, *, level: int = 1) -> None:
     paragraph.paragraph_format.space_before = Pt(6)
     paragraph.paragraph_format.space_after = Pt(6)
     paragraph.paragraph_format.line_spacing = Pt(24)
+    paragraph.paragraph_format.keep_with_next = True
 
 
 def para(document, text: str, *, size: float = 12.0, indent: bool = True) -> None:
@@ -65,28 +68,164 @@ def para(document, text: str, *, size: float = 12.0, indent: bool = True) -> Non
     _style_paragraph(paragraph, size=size, indent=indent)
 
 
+#: A4 版心宽 = 21 − 2.5 − 2.5 − 0.5（装订线）= 15.5 cm = 8788 twips
+TABLE_WIDTH_TWIPS = 8788
+TWIP_TO_EMU = 635
+
+
+def _display_width(text: str) -> int:
+    """按「中日韩字符 = 2、其余 = 1」估算显示宽度，用来分配列宽。"""
+    return sum(2 if ord(ch) > 0x2E80 else 1 for ch in text)
+
+
+def _column_widths(headers: list[str], rows: list[list[str]]) -> list[int]:
+    """按每列最长内容分配列宽，最小 1150 twips（约 2 cm）。"""
+    weights = []
+    for col in range(len(headers)):
+        cells = [headers[col]] + [row[col] for row in rows]
+        weights.append(min(max(_display_width(str(cell)) for cell in cells), 48))
+    total = sum(weights)
+    widths = [max(1150, TABLE_WIDTH_TWIPS * weight // total) for weight in weights]
+    widest = max(range(len(widths)), key=lambda index: widths[index])
+    widths[widest] += TABLE_WIDTH_TWIPS - sum(widths)
+    return widths
+
+
+def _three_line_borders(grid) -> None:
+    """三线表：顶线 / 底线 1.5 磅，表头下线 0.75 磅，其余不画线。"""
+    tbl_pr = grid._tbl.tblPr
+    for old in tbl_pr.findall(qn("w:tblBorders")):
+        tbl_pr.remove(old)
+    borders = OxmlElement("w:tblBorders")
+    for side, size in (
+        ("top", 12),
+        ("left", 0),
+        ("bottom", 12),
+        ("right", 0),
+        ("insideH", 0),
+        ("insideV", 0),
+    ):
+        edge = OxmlElement(f"w:{side}")
+        edge.set(qn("w:val"), "single" if size else "none")
+        edge.set(qn("w:sz"), str(size))
+        edge.set(qn("w:space"), "0")
+        edge.set(qn("w:color"), "000000")
+        borders.append(edge)
+    layout = tbl_pr.find(qn("w:tblLayout"))
+    if layout is not None:
+        layout.addprevious(borders)
+    else:
+        tbl_pr.append(borders)
+
+
+def _header_rule(cell) -> None:
+    """表头单元格的下框线（0.75 磅）。"""
+    tc_pr = cell._tc.get_or_add_tcPr()
+    for old in tc_pr.findall(qn("w:tcBorders")):
+        tc_pr.remove(old)
+    borders = OxmlElement("w:tcBorders")
+    bottom = OxmlElement("w:bottom")
+    bottom.set(qn("w:val"), "single")
+    bottom.set(qn("w:sz"), "6")
+    bottom.set(qn("w:space"), "0")
+    bottom.set(qn("w:color"), "000000")
+    borders.append(bottom)
+    tc_pr.append(borders)
+
+
+def _cell_margins(grid) -> None:
+    """单元格内边距：上下 0.05 cm、左右 0.16 cm，避免文字贴线。"""
+    tbl_pr = grid._tbl.tblPr
+    for old in tbl_pr.findall(qn("w:tblCellMar")):
+        tbl_pr.remove(old)
+    margins = OxmlElement("w:tblCellMar")
+    for side, width in (("top", 30), ("left", 90), ("bottom", 30), ("right", 90)):
+        edge = OxmlElement(f"w:{side}")
+        edge.set(qn("w:w"), str(width))
+        edge.set(qn("w:type"), "dxa")
+        margins.append(edge)
+    look = tbl_pr.find(qn("w:tblLook"))
+    if look is not None:
+        look.addprevious(margins)
+    else:
+        tbl_pr.append(margins)
+
+
+def _cell_paragraph(cell, *, centered: bool) -> None:
+    paragraph = cell.paragraphs[0]
+    paragraph.alignment = WD_ALIGN_PARAGRAPH.CENTER if centered else WD_ALIGN_PARAGRAPH.LEFT
+    paragraph.paragraph_format.line_spacing = Pt(16)
+    paragraph.paragraph_format.space_before = Pt(1)
+    paragraph.paragraph_format.space_after = Pt(1)
+
+
 def caption(document, text: str) -> None:
     paragraph = document.add_paragraph()
     paragraph.alignment = WD_ALIGN_PARAGRAPH.CENTER
     paragraph.add_run(text)
     _style_paragraph(paragraph, size=10.5, indent=False)
+    if text.startswith("表 "):
+        # GB/T 7713.1：表题在表上方、图题在图下方；表题不能与表分页
+        paragraph.paragraph_format.space_before = Pt(6)
+        paragraph.paragraph_format.space_after = Pt(3)
+        paragraph.paragraph_format.keep_with_next = True
+        document.tables[-1]._tbl.addprevious(paragraph._p)
 
 
 def table(document, headers: list[str], rows: list[list[str]]) -> None:
     grid = document.add_table(rows=1, cols=len(headers))
+    # 先套网格样式，再用显式 tblBorders 覆盖成三线表
     grid.style = "Table Grid"
+    grid.alignment = WD_TABLE_ALIGNMENT.CENTER
+    grid.autofit = False
+
+    widths = _column_widths(headers, rows)
+    for index, width in enumerate(widths):
+        grid.columns[index].width = Emu(width * TWIP_TO_EMU)
+
     for index, text in enumerate(headers):
         cell = grid.rows[0].cells[index]
         cell.text = ""
+        cell.width = Emu(widths[index] * TWIP_TO_EMU)
         run = cell.paragraphs[0].add_run(text)
         _set_run_font(run, 10.5, bold=True)
+        _cell_paragraph(cell, centered=True)
+        _header_rule(cell)
+        cell.vertical_alignment = WD_ALIGN_VERTICAL.CENTER
+
     for row in rows:
         cells = grid.add_row().cells
         for index, text in enumerate(row):
-            run = cells[index].paragraphs[0].add_run(text)
+            cell = cells[index]
+            cell.width = Emu(widths[index] * TWIP_TO_EMU)
+            run = cell.paragraphs[0].add_run(text)
             _set_run_font(run, 10.5)
-    paragraph = document.add_paragraph()
-    _style_paragraph(paragraph, size=10.5, indent=False)
+            _cell_paragraph(cell, centered=_display_width(str(text)) <= 16)
+            cell.vertical_alignment = WD_ALIGN_VERTICAL.CENTER
+
+    # 表头跨页重复；单行不跨页拆开；行高至少 0.62 cm
+    header_tr_pr = grid.rows[0]._tr.get_or_add_trPr()
+    tbl_header = OxmlElement("w:tblHeader")
+    tbl_header.set(qn("w:val"), "true")
+    header_tr_pr.append(tbl_header)
+    keep_together = len(rows) <= 8  # 小表整表不拆页；大表允许拆并重复表头
+    for index, row in enumerate(grid.rows):
+        row.height = Cm(0.62)
+        row.height_rule = WD_ROW_HEIGHT_RULE.AT_LEAST
+        cant_split = OxmlElement("w:cantSplit")
+        cant_split.set(qn("w:val"), "true")
+        row._tr.get_or_add_trPr().insert(0, cant_split)
+        if keep_together and index < len(grid.rows) - 1:
+            for cell in row.cells:
+                for cell_paragraph in cell.paragraphs:
+                    cell_paragraph.paragraph_format.keep_with_next = True
+
+    _three_line_borders(grid)
+    _cell_margins(grid)
+
+    spacer = document.add_paragraph()
+    _style_paragraph(spacer, size=6.0, indent=False)
+    spacer.paragraph_format.line_spacing = Pt(8)
 
 
 def figure(document, name: str, cap: str, *, width: float = 6.0) -> None:

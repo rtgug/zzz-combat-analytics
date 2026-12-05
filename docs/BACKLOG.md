@@ -180,7 +180,7 @@
 & "D:\miniconda3\envs\visomaster\python.exe" -m src.sim                # 数据（6 048 行）
 & "D:\miniconda3\envs\visomaster\python.exe" -m src.models.train       # 划分 + M0/M1 + 产物
 & "D:\miniconda3\envs\visomaster\python.exe" -m src.analysis           # 实验与图表（约 7 分钟）
-& "D:\miniconda3\envs\visomaster\python.exe" -m src.analysis.report    # 报告（25 页）
+& "D:\miniconda3\envs\visomaster\python.exe" -m src.analysis.report    # 报告（27 页）
 ```
 
 > 只改文档/图表的，可跳过前两步；只改报告排版的，只需最后一条。
